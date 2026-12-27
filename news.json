@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-27T16:27:23.202912+00:00",
+  "updated": "2026-12-27T17:00:02.394863+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "pubDate": "2026-12-27T16:40:59+00:00",
+      "description": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "Rogers warns of data breach impacting internet and TV customers",
       "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
@@ -289,13 +296,6 @@
       "pubDate": "2026-12-24T10:30:00+00:00",
       "description": "Over 5000 suspects identified in crackdown on cyber-enabled financial crime, known as HAECHI VII",
       "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "pubDate": "2026-12-24T09:49:51+00:00",
-      "description": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "source": "BleepingComputer"
     },
     {
       "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
