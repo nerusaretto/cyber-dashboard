@@ -21,8 +21,8 @@
       var btn = document.getElementById('theme-toggle');
       if (!btn) return;
       var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      btn.textContent = isLight ? '🌙 របៀបងងឹត' : '☀️ របៀបភ្លឺ';
-      btn.setAttribute('aria-label', isLight ? 'ប្តូរទៅរបៀបងងឹត' : 'ប្តូរទៅរបៀបភ្លឺ');
+      btn.textContent = isLight ? '🌙 ផ្ទៃងងឹត' : '☀️ ផ្ទៃភ្លឺ';
+      btn.setAttribute('aria-label', isLight ? 'ប្តូរទៅផ្ទៃងងឹត' : 'ប្តូរទៅផ្ទៃភ្លឺ');
     }
     function toggleTheme() {
       var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
@@ -44,7 +44,7 @@
         </div>
       </div>
       <div class="header-actions">
-        <button id="theme-toggle" class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="ប្តូរទៅរបៀបភ្លឺ">☀️ របៀបភ្លឺ</button>
+        <button id="theme-toggle" class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="ប្តូរទៅផ្ទៃភ្លឺ">☀️ ផ្ទៃភ្លឺ</button>
         <button id="refresh-btn" aria-label="ធ្វើបច្ចុប្បន្នភាព">🔄</button>
       </div>
     </div>
