@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-27T15:24:38.295817+00:00",
+  "updated": "2026-12-27T15:57:26.263249+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "pubDate": "2026-12-27T15:37:46+00:00",
+      "description": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
@@ -352,13 +359,6 @@
       "pubDate": "2026-12-23T21:25:00+00:00",
       "description": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
       "source": "The Record"
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "pubDate": "2026-12-23T20:56:29+00:00",
-      "description": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "source": "BleepingComputer"
     },
     {
       "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
