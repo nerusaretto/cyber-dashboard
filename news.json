@@ -1,8 +1,43 @@
 {
-  "updated": "2026-12-28T11:36:22.717550+00:00",
-  "sources_ok": 9,
+  "updated": "2026-12-28T12:40:07.461909+00:00",
+  "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "pubDate": "2026-12-28T12:23:41+00:00",
+      "description": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "pubDate": "2026-12-28T12:15:22+00:00",
+      "description": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Anthropic’s Claude Desktop Device Check Collects Hardware IDs, Network Details and Security Settings",
+      "link": "https://cyberpress.org/anthropics-claude-desktop-device/",
+      "pubDate": "2026-12-28T11:21:57+00:00",
+      "description": "Anthropic has disabled a Claude Desktop experiment that collected Windows device telemetry from some accounts to identify account farms and unauthorized resellers. Addy Osmani said on December 27 that the test did not read chats and that Anthropic would explain how it works if the company adopts it ",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Critical Cacti Flaw Enables Remote Admin Account Creation Without Authentication",
+      "link": "https://cyberpress.org/critical-cacti-flaw/",
+      "pubDate": "2026-12-28T10:27:39+00:00",
+      "description": "A critical authentication bypass in Cacti allows unauthenticated remote attackers to provision persistent administrator accounts on servers running nginx with PHP-FPM. Tracked as GHSA-qpc4-4j9q-wc9g and published on December 27, 2026, the flaw carries a CVSS 3.1 score of 9.8. No patched release is a",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Unleash AI Agents to Scan 9,378 Servers and Infiltrate Government Networks",
+      "link": "https://cyberpress.org/ai-agents-breach-government/",
+      "pubDate": "2026-12-28T10:04:03+00:00",
+      "description": "A threat actor tracked as CaravanCrawler used AI agents to survey Uzbekistan’s internet-facing infrastructure in about 16 hours. The agents recorded 9,378 hosts and logged access to 37 systems across government, finance, telecommunications, hosting, and other businesses. One of those systems was lat",
+      "source": "CyberPress"
+    },
     {
       "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
       "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
@@ -18,6 +53,41 @@
       "source": "SecurityWeek"
     },
     {
+      "title": "Halo2Shell Zero-Day Lets Hackers Execute Arbitrary Code on HaloPSA Servers",
+      "link": "https://cyberpress.org/halo2shell-zero-day/",
+      "pubDate": "2026-12-28T08:54:41+00:00",
+      "description": "Halo2Shell is a reported pre-authentication remote code execution chain that gave testers a Windows NT AUTHORITY\\SYSTEM shell on a HaloPSA server and let them reset a linked HaloPSA Administrator password. The supplied proof-of-concept notes describe end-to-end validation against HaloPSA 2.250.112 w",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Samsung Semiconductor Employee Data Leaked Following Third-Party Supplier Cyberattack",
+      "link": "https://cyberpress.org/samsung-semiconductor-employee-data-leaked/",
+      "pubDate": "2026-12-28T08:25:02+00:00",
+      "description": "Samsung Electronics disclosed a personal data breach at its Device Solutions division after an attacker compromised a supplier’s source code repository and obtained an authentication certificate used to access Samsung work systems. The attacker downloaded files from an internal document-sharing plat",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Use Fake Telegram Messages to Infect Windows PCs With Remote Access Malware",
+      "link": "https://cyberpress.org/fake-telegram-messages-spread-malware/",
+      "pubDate": "2026-12-28T08:24:51+00:00",
+      "description": "A phishing message sent over Telegram led to the installation of ValleyRAT on a Windows computer at an organization in Belarus. Kaspersky researchers spotted the attack in October 2026 and linked it to the Silver Fox threat group with medium confidence. The malware, also known as Winos 4.0, gives at",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Hide Android Spyware Inside Fake File Manager App to Steal SMS Verification Codes",
+      "link": "https://cyberpress.org/android-spyware-steals-otps/",
+      "pubDate": "2026-12-28T08:17:24+00:00",
+      "description": "Threat hunting uncovered Android spyware disguised as a File Manager app. The malicious installation package, named CoreServices.apk, contains a remote access trojan (RAT) that can read and send text messages. That access could expose one-time passwords (OTPs) sent by banks and other online services",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Vim Modeline Vulnerability Lets Hackers Execute Arbitrary OS Commands via Crafted Files",
+      "link": "https://cyberpress.org/vim-modeline-vulnerability/",
+      "pubDate": "2026-12-28T08:12:58+00:00",
+      "description": "The Vim project has patched a high-severity input validation flaw that allows a crafted text file to trigger arbitrary operating-system commands when opened in terminal Vim. Tracked as CVE-2026-160591, the issue affects versions before 9.2.1608 and carries a CVSS 4.0 score of 8.5. Vim published the ",
+      "source": "CyberPress"
+    },
+    {
       "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
       "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
       "pubDate": "2026-12-28T07:50:08+00:00",
@@ -30,6 +100,20 @@
       "pubDate": "2026-12-28T07:27:09+00:00",
       "description": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
       "source": "SecurityWeek"
+    },
+    {
+      "title": "Top 10 Best AI Coding Agents in 2027",
+      "link": "https://cyberpress.org/top-10-best-ai-coding-agents/",
+      "pubDate": "2026-12-28T07:11:54+00:00",
+      "description": "Two years ago an AI coding tool finished your line. Today it reads the ticket, explores the repository, edits a dozen files, runs the tests, and opens a pull request while you review something else. That jump from autocomplete to delegated, multi-step work is what separates an AI coding agent from a",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Launch Nearly 1 Billion Exploit Requests Against WordPress Core RCE Flaw",
+      "link": "https://cyberpress.org/wordpress-faces-billion-request-onslaught/",
+      "pubDate": "2026-12-28T07:03:12+00:00",
+      "description": "Blocked 999,713,493 requests targeting a remote code execution flaw core during the third quarter of 2026. The vulnerability, reported in WordPress versions 6.9 through 7.0.1, ranked first among the flaws tracked in the company’s quarterly report. The figure counts blocked requests, not unique attac",
+      "source": "CyberPress"
     },
     {
       "title": "Free open-source scanner finds AWS roles that can make themselves admin",
@@ -277,13 +361,6 @@
       "source": "Infosecurity Magazine"
     },
     {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "pubDate": "2026-12-24T10:50:25+00:00",
-      "description": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "HAECHI VII Operation Yields $142m in Seized Assets",
       "link": "https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m/",
       "pubDate": "2026-12-24T10:30:00+00:00",
@@ -303,13 +380,6 @@
       "pubDate": "2026-12-24T09:00:00+00:00",
       "description": "A fake Adobe page checked its own code before sending people to a bogus Microsoft login",
       "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-      "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-      "pubDate": "2026-12-24T08:59:53+00:00",
-      "description": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
     },
     {
       "title": "Cybercriminals find new ways to weaponize AI in Android malware",
