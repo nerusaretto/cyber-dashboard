@@ -1,8 +1,36 @@
 {
-  "updated": "2026-12-28T08:19:20.049511+00:00",
+  "updated": "2026-12-28T09:31:16.491330+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "pubDate": "2026-12-28T09:04:53+00:00",
+      "description": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Halo2Shell Zero-Day Lets Hackers Execute Arbitrary Code on HaloPSA Servers",
+      "link": "https://cyberpress.org/halo2shell-zero-day/",
+      "pubDate": "2026-12-28T08:54:41+00:00",
+      "description": "Halo2Shell is a reported pre-authentication remote code execution chain that gave testers a Windows NT AUTHORITY\\SYSTEM shell on a HaloPSA server and let them reset a linked HaloPSA Administrator password. The supplied proof-of-concept notes describe end-to-end validation against HaloPSA 2.250.112 w",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Samsung Semiconductor Employee Data Leaked Following Third-Party Supplier Cyberattack",
+      "link": "https://cyberpress.org/samsung-semiconductor-employee-data-leaked/",
+      "pubDate": "2026-12-28T08:25:02+00:00",
+      "description": "Samsung Electronics disclosed a personal data breach at its Device Solutions division after an attacker compromised a supplier’s source code repository and obtained an authentication certificate used to access Samsung work systems. The attacker downloaded files from an internal document-sharing plat",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Use Fake Telegram Messages to Infect Windows PCs With Remote Access Malware",
+      "link": "https://cyberpress.org/fake-telegram-messages-spread-malware/",
+      "pubDate": "2026-12-28T08:24:51+00:00",
+      "description": "A phishing message sent over Telegram led to the installation of ValleyRAT on a Windows computer at an organization in Belarus. Kaspersky researchers spotted the attack in October 2026 and linked it to the Silver Fox threat group with medium confidence. The malware, also known as Winos 4.0, gives at",
+      "source": "CyberPress"
+    },
     {
       "title": "Hackers Hide Android Spyware Inside Fake File Manager App to Steal SMS Verification Codes",
       "link": "https://cyberpress.org/android-spyware-steals-otps/",
@@ -88,13 +116,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Axis Bank Confirms Cybersecurity Incident With No Disruption to Digital Banking Services",
-      "link": "https://cyberpress.org/axis-bank-confirms-cybersecurity-incident/",
-      "pubDate": "2026-12-28T05:41:35+00:00",
-      "description": "Axis Bank Limited has disclosed that it detected a cyber security incident. It says digital banking and payment services are still running without interruption. The bank made the disclosure on December 27, 2026, in a filing to the National Stock Exchange of India and BSE Limited under Regulation 30 ",
-      "source": "CyberPress"
-    },
-    {
       "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
       "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
       "pubDate": "2026-12-28T05:41:08+00:00",
@@ -102,25 +123,11 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Vodafone Data Breach Exposes Customers’ Bank Account Details and Partial Payment Card Information",
-      "link": "https://cyberpress.org/vodafone-data-breach/",
-      "pubDate": "2026-12-28T05:33:38+00:00",
-      "description": "Vodafone UK has confirmed that an unauthorised third party accessed limited customer data in its digital environment. The intrusion affected fewer than 25,000 UK customers, and the data included bank account numbers, sort codes and partial payment card details. Vodafone identified the unauthorised a",
-      "source": "CyberPress"
-    },
-    {
       "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
       "link": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
       "pubDate": "2026-12-28T05:30:31+00:00",
       "description": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybers",
       "source": "Help Net Security"
-    },
-    {
-      "title": "Kali Linux 2026.4 Launches With 5 New Penetration Testing Tools and Major Updates",
-      "link": "https://cyberpress.org/kali-linux-penetration-testing-tools/",
-      "pubDate": "2026-12-28T05:14:22+00:00",
-      "description": "Kali Linux 2026.4, released on December 24, closes the year with five offensive security tools, GNOME 51, refreshed kernels, and expanded Kali NetHunter capabilities. The release delivers 148 package updates and advances the primary Kali kernel from 7.1.5 to 7.2.15. Although largely an incremental r",
-      "source": "CyberPress"
     },
     {
       "title": "The old data you delete today could be what AI needs tomorrow",
@@ -471,13 +478,6 @@
       "pubDate": "2026-12-23T14:00:00+00:00",
       "description": "Agencies must fix the critical flaw by December 25 and check whether attackers got in first",
       "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-      "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-      "pubDate": "2026-12-23T13:49:52+00:00",
-      "description": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
     },
     {
       "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
