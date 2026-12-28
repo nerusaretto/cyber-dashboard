@@ -1,8 +1,57 @@
 {
-  "updated": "2026-12-28T06:52:26.156833+00:00",
+  "updated": "2026-12-28T08:19:20.049511+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Hackers Hide Android Spyware Inside Fake File Manager App to Steal SMS Verification Codes",
+      "link": "https://cyberpress.org/android-spyware-steals-otps/",
+      "pubDate": "2026-12-28T08:17:24+00:00",
+      "description": "Threat hunting uncovered Android spyware disguised as a File Manager app. The malicious installation package, named CoreServices.apk, contains a remote access trojan (RAT) that can read and send text messages. That access could expose one-time passwords (OTPs) sent by banks and other online services",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Vim Modeline Vulnerability Lets Hackers Execute Arbitrary OS Commands via Crafted Files",
+      "link": "https://cyberpress.org/vim-modeline-vulnerability/",
+      "pubDate": "2026-12-28T08:12:58+00:00",
+      "description": "The Vim project has patched a high-severity input validation flaw that allows a crafted text file to trigger arbitrary operating-system commands when opened in terminal Vim. Tracked as CVE-2026-160591, the issue affects versions before 9.2.1608 and carries a CVSS 4.0 score of 8.5. Vim published the ",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "pubDate": "2026-12-28T07:50:08+00:00",
+      "description": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "pubDate": "2026-12-28T07:27:09+00:00",
+      "description": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Top 10 Best AI Coding Agents in 2027",
+      "link": "https://cyberpress.org/top-10-best-ai-coding-agents/",
+      "pubDate": "2026-12-28T07:11:54+00:00",
+      "description": "Two years ago an AI coding tool finished your line. Today it reads the ticket, explores the repository, edits a dozen files, runs the tests, and opens a pull request while you review something else. That jump from autocomplete to delegated, multi-step work is what separates an AI coding agent from a",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Launch Nearly 1 Billion Exploit Requests Against WordPress Core RCE Flaw",
+      "link": "https://cyberpress.org/wordpress-faces-billion-request-onslaught/",
+      "pubDate": "2026-12-28T07:03:12+00:00",
+      "description": "Blocked 999,713,493 requests targeting a remote code execution flaw core during the third quarter of 2026. The vulnerability, reported in WordPress versions 6.9 through 7.0.1, ranked first among the flaws tracked in the company’s quarterly report. The figure counts blocked requests, not unique attac",
+      "source": "CyberPress"
+    },
+    {
+      "title": "New AmcaStealer Malware Bypasses Chrome Encryption to Steal Passwords and Crypto Wallets",
+      "link": "https://cyberpress.org/amcastealer-bypasses-chrome-encryption/",
+      "pubDate": "2026-12-28T06:56:04+00:00",
+      "description": "A Windows infostealer named AmcaStealer poses as a Microsoft system service and bypasses Chrome’s App-Bound Encryption to steal browser data. The malware collects saved passwords and session cookies and also targets cryptocurrency wallets, payment details, and messaging accounts. Researchers examine",
+      "source": "CyberPress"
+    },
     {
       "title": "HYFLOCK Ransomware Threatens Mexico’s Energy Systems as Researchers Uncover Attack Tools",
       "link": "https://cyberpress.org/hyflock-threatens-mexicos-energy/",
@@ -151,46 +200,11 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers Leverage AI-Powered Offensive Frameworks to Accelerate Cyberattacks",
-      "link": "https://cyberpress.org/ai-powered-offensive-frameworks/",
-      "pubDate": "2026-12-26T07:57:13+00:00",
-      "description": "Internet-facing infrastructure associated with agentic offensive frameworks (AOFs) is staging established post-exploitation tradecraft, including Nmap, Nuclei, Mimikatz, and Cobalt Strike. ExtraHop Threat Labs analyzed Hunt.io open-directory telemetry captured between October 31 and November 30, 202",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Critical Adminer Vulnerability Allows Unauthenticated Attackers to Execute Remote Code on Servers",
-      "link": "https://cyberpress.org/critical-adminer-vulnerability/",
-      "pubDate": "2026-12-26T07:56:10+00:00",
-      "description": "Adminer, the PHP-based database management console, has patched a critical pre-authentication remote code execution (RCE) flaw that lets anyone who can reach its login page run arbitrary code on the underlying web server. Tracked as GHSA-ppcf-545x-q33p and rated 9.8 under CVSS 3.1, the NUL-byte inje",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Coinbase Deposit Processing Bug Exploited to Steal an Estimated $85.6 Million",
-      "link": "https://cyberpress.org/coinbase-deposit-processing-bug/",
-      "pubDate": "2026-12-26T06:50:13+00:00",
-      "description": "Coinbase confirmed on December 25 that a threat actor exploited a defect in its deposit-processing software to siphon corporate funds. Chief Security Officer Jeff Lunglhofer said the exchange detected the anomaly on Christmas morning and deployed a patch. The company stated that the attacker did not",
-      "source": "CyberPress"
-    },
-    {
       "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
       "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
       "pubDate": "2026-12-26T06:46:11+00:00",
       "description": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10",
       "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft IIS Vulnerability Exploited to Compromise Over 110 Servers in Just 34 Hours",
-      "link": "https://cyberpress.org/microsoft-iis-vulnerability-2/",
-      "pubDate": "2026-12-26T06:32:42+00:00",
-      "description": "Multiple threat clusters breached 115 Microsoft Internet Information Services (IIS) servers across more than 80 organizations within 34 hours, weaponizing CVE-2026-142748, a pre-authentication remote code execution (RCE) flaw dubbed NemesIIS. Check Point Research telemetry recorded the first malicio",
-      "source": "CyberPress"
-    },
-    {
-      "title": "New Rekoobe Linux Backdoor Variant Uses Stealth Techniques for Encrypted Remote Access",
-      "link": "https://cyberpress.org/new-rekoobe-linux-backdoor/",
-      "pubDate": "2026-12-26T06:17:12+00:00",
-      "description": "A newly discovered Rekoobe variant has been dissected during a Linux incident response engagement. The implant is a 64-bit Executable and Linkable Format (ELF) binary derived from the open-source Tiny SHell backdoor. Its section header table has been stripped, probably to hinder disassembly. The mal",
-      "source": "CyberPress"
     },
     {
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -466,13 +480,6 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-      "pubDate": "2026-12-23T11:49:58+00:00",
-      "description": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
       "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
       "link": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/",
       "pubDate": "2026-12-23T10:00:00+00:00",
@@ -485,13 +492,6 @@
       "pubDate": "2026-12-23T09:58:27+00:00",
       "description": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecu",
       "source": "Help Net Security"
-    },
-    {
-      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-      "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-      "pubDate": "2026-12-23T09:22:29+00:00",
-      "description": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
     },
     {
       "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
