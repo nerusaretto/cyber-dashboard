@@ -1,8 +1,64 @@
 {
-  "updated": "2026-12-28T04:53:53.803304+00:00",
+  "updated": "2026-12-28T05:48:13.393458+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Axis Bank Confirms Cybersecurity Incident With No Disruption to Digital Banking Services",
+      "link": "https://cyberpress.org/axis-bank-confirms-cybersecurity-incident/",
+      "pubDate": "2026-12-28T05:41:35+00:00",
+      "description": "Axis Bank Limited has disclosed that it detected a cyber security incident. It says digital banking and payment services are still running without interruption. The bank made the disclosure on December 27, 2026, in a filing to the National Stock Exchange of India and BSE Limited under Regulation 30 ",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Vodafone Data Breach Exposes Customers’ Bank Account Details and Partial Payment Card Information",
+      "link": "https://cyberpress.org/vodafone-data-breach/",
+      "pubDate": "2026-12-28T05:33:38+00:00",
+      "description": "Vodafone UK has confirmed that an unauthorised third party accessed limited customer data in its digital environment. The intrusion affected fewer than 25,000 UK customers, and the data included bank account numbers, sort codes and partial payment card details. Vodafone identified the unauthorised a",
+      "source": "CyberPress"
+    },
+    {
+      "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+      "link": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+      "pubDate": "2026-12-28T05:30:31+00:00",
+      "description": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybers",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "Kali Linux 2026.4 Launches With 5 New Penetration Testing Tools and Major Updates",
+      "link": "https://cyberpress.org/kali-linux-penetration-testing-tools/",
+      "pubDate": "2026-12-28T05:14:22+00:00",
+      "description": "Kali Linux 2026.4, released on December 24, closes the year with five offensive security tools, GNOME 51, refreshed kernels, and expanded Kali NetHunter capabilities. The release delivers 148 package updates and advances the primary Kali kernel from 7.1.5 to 7.2.15. Although largely an incremental r",
+      "source": "CyberPress"
+    },
+    {
+      "title": "The old data you delete today could be what AI needs tomorrow",
+      "link": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+      "pubDate": "2026-12-28T05:00:31+00:00",
+      "description": "Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others were left with a bill ",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "pubDate": "2026-12-28T04:34:56+00:00",
+      "description": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected ",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "pubDate": "2026-12-28T04:16:20+00:00",
+      "description": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alon",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "pubDate": "2026-12-28T03:49:24+00:00",
+      "description": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers",
+      "source": "The Hacker News"
+    },
     {
       "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
       "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
@@ -149,48 +205,6 @@
       "pubDate": "2026-12-25T11:20:22+00:00",
       "description": "Lazarus hackers deployed a rewritten BLINDINGCAN backdoor on a Windows machine in Japan in November 2026, using a persistent Windows service to run the malware in memory. Gen Threat Labs traced the intrusion from the service that loaded the backdoor to the tools it deployed to record keystrokes, cap",
       "source": "CyberPress"
-    },
-    {
-      "title": "KFC Japan Data Breach May Expose 17.45 Million Customers’ Personal Data and Prepaid Card PINs",
-      "link": "https://cyberpress.org/kfc-japan-data-breach/",
-      "pubDate": "2026-12-25T10:43:32+00:00",
-      "description": "KFC Japan says personal information belonging to up to 17.45 million KFC app members may have been exposed after an unauthorized party accessed a cloud analytics service operated by an external vendor. The figure represents the approximate number of members whose information is under review, not a c",
-      "source": "CyberPress"
-    },
-    {
-      "title": "The Cabal Teenage Hackers Leverage AI to Launch Sophisticated Cyberattacks",
-      "link": "https://cyberpress.org/the-cabal-teenage-hackers-leverage-ai/",
-      "pubDate": "2026-12-25T10:35:17+00:00",
-      "description": "A data extortion group calling itself The Cabal claimed responsibility for attacks on DoorDash, Bell Canada, Komatsu, Nestlé and Fnatic within weeks of surfacing in late November 2026. Security researchers at KELA assess that two of the group’s operators are teenagers and that AI-assisted automation",
-      "source": "CyberPress"
-    },
-    {
-      "title": "PartyLine Hackers Target 300+ Payment Pages in Global Card-Skimming Campaign",
-      "link": "https://cyberpress.org/partyline-hackers-target-300-payment-pages/",
-      "pubDate": "2026-12-25T10:23:08+00:00",
-      "description": "A card-skimming operation dubbed PartyLine planted malicious JavaScript on more than 300 payment pages across eight countries, according to a Guardio Labs investigation published December 24, 2026. The campaign reached portals that collect parking fines, utility bills, property taxes and social secu",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "pubDate": "2026-12-25T10:01:01+00:00",
-      "description": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its co",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "pubDate": "2026-12-25T09:15:38+00:00",
-      "description": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get pa",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "pubDate": "2026-12-25T06:53:34+00:00",
-      "description": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The ad",
-      "source": "The Hacker News"
     },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -498,20 +512,6 @@
       "link": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
       "pubDate": "2026-12-23T07:00:10+00:00",
       "description": "In this interview with Help Net Security, Chris Newton-Smith, CEO of IO, explains how security teams can deal with unapproved AI tools at work. He says companies should start with their own records when tracing what data an AI connection touched, since vendors often share little. Newton-Smith sets o",
-      "source": "Help Net Security"
-    },
-    {
-      "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
-      "pubDate": "2026-12-23T06:30:17+00:00",
-      "description": "GHOSTS (General Human-Oriented Synthetic Teammates and Systems) is a free, open-source framework that fills a computer network with simulated people. Carnegie Mellon University’s Software Engineering Institute built it for cyber training, exercises, and research. Its fake users work in Office applic",
-      "source": "Help Net Security"
-    },
-    {
-      "title": "A 90-day plan for securing enterprise AI",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
-      "pubDate": "2026-12-23T06:00:30+00:00",
-      "description": "In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security. Pietrabella covers four parts",
       "source": "Help Net Security"
     },
     {
