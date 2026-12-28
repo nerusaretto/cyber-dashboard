@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cyber-dashboard-v13';
+const CACHE_NAME = 'cyber-dashboard-v14';
 const ASSETS = [
   './',
   './index.html',
