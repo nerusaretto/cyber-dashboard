@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-28T16:38:23.313167+00:00",
+  "updated": "2026-12-28T17:34:36.750166+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "pubDate": "2026-12-28T17:15:00+00:00",
+      "description": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
+      "source": "The Record"
+    },
+    {
+      "title": "Google is putting crypto-cracking guardrails on Gemini",
+      "link": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+      "pubDate": "2026-12-28T16:59:13+00:00",
+      "description": "Google is restricting how its newest Gemini models can be used against the cryptography that protects most of the internet. The post Google is putting crypto-cracking guardrails on Gemini appeared first on CyberScoop .",
+      "source": "CyberScoop"
+    },
+    {
+      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+      "link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "pubDate": "2026-12-28T16:45:00+00:00",
+      "description": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.",
+      "source": "The Record"
+    },
     {
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
       "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
@@ -60,6 +81,13 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "pubDate": "2026-12-28T14:00:00+00:00",
+      "description": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
+      "source": "Dark Reading"
+    },
+    {
       "title": "Microsoft Teams now lets admins block custom file extensions",
       "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
       "pubDate": "2026-12-28T13:28:56+00:00",
@@ -74,7 +102,7 @@
       "source": "CyberPress"
     },
     {
-      "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+      "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
       "link": "https://therecord.media/krakow-poland-cyberattack-outages",
       "pubDate": "2026-12-28T13:00:00+00:00",
       "description": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.",
@@ -382,13 +410,6 @@
       "source": "Infosecurity Magazine"
     },
     {
-      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-      "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-      "pubDate": "2026-12-24T09:30:00+00:00",
-      "description": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
-      "source": "The Record"
-    },
-    {
       "title": "Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365",
       "link": "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/",
       "pubDate": "2026-12-24T09:00:00+00:00",
@@ -422,13 +443,6 @@
       "pubDate": "2026-12-23T22:51:14+00:00",
       "description": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
       "source": "Dark Reading"
-    },
-    {
-      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-      "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-      "pubDate": "2026-12-23T21:25:00+00:00",
-      "description": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
-      "source": "The Record"
     },
     {
       "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
@@ -536,13 +550,6 @@
       "source": "CyberScoop"
     },
     {
-      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-      "pubDate": "2026-12-22T19:22:06+00:00",
-      "description": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-      "source": "Dark Reading"
-    },
-    {
       "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
       "link": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
       "pubDate": "2026-12-22T17:49:30+00:00",
@@ -576,13 +583,6 @@
       "pubDate": "2026-12-22T14:00:00+00:00",
       "description": "Fake skills topped the skills.sh Hot list and told AI coding agents to install a Windows stealer",
       "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "Beijing is recruiting the engineers behind American AI",
-      "link": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/",
-      "pubDate": "2026-12-22T11:00:00+00:00",
-      "description": "Sanctions against MiraclePlus reveal how Beijing operates a systemic talent-recruitment pipeline targeting American AI engineers, forcing U.S. companies to look beyond individual employees and scrutinize the backers behind them. The post Beijing is recruiting the engineers behind American AI appeare",
-      "source": "CyberScoop"
     },
     {
       "title": "Windows Updates Left Unpatched Weeks After Release",
