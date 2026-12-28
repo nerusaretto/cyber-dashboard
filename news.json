@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-28T18:31:46.167801+00:00",
-  "sources_ok": 10,
+  "updated": "2026-12-28T19:37:44.647769+00:00",
+  "sources_ok": 9,
   "sources_total": 10,
   "items": [
+    {
+      "title": "University of Arizona delays classes after cyberattack",
+      "link": "https://therecord.media/arizona-cyberattack-university-ai",
+      "pubDate": "2026-12-28T19:15:00+00:00",
+      "description": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+      "source": "The Record"
+    },
+    {
+      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "pubDate": "2026-12-28T18:59:00+00:00",
+      "description": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+      "source": "The Record"
+    },
     {
       "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
       "link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
@@ -102,20 +116,6 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "New Linux TCP RCE Exploit Enables Pre-Authentication Root Access on Unpatched Servers",
-      "link": "https://cyberpress.org/linux-tcp-rce-exploit/",
-      "pubDate": "2026-12-28T13:01:28+00:00",
-      "description": "A newly disclosed an exploit chain on December 24 that reached privileged Linux kernel execution through an ordinary TCP listener before application authentication. The proof of concept created a root-owned /pwn file on Debian 9.1 “Stretch,” running kernel 4.12.13-1~bpo9+1 and Nginx in its default c",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
-      "link": "https://therecord.media/krakow-poland-cyberattack-outages",
-      "pubDate": "2026-12-28T13:00:00+00:00",
-      "description": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.",
-      "source": "The Record"
-    },
-    {
       "title": "Academic publishing giant Springer Nature hit by cyberattack",
       "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
       "pubDate": "2026-12-28T12:23:41+00:00",
@@ -128,27 +128,6 @@
       "pubDate": "2026-12-28T12:15:22+00:00",
       "description": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
       "source": "SecurityWeek"
-    },
-    {
-      "title": "Anthropic’s Claude Desktop Device Check Collects Hardware IDs, Network Details and Security Settings",
-      "link": "https://cyberpress.org/anthropics-claude-desktop-device/",
-      "pubDate": "2026-12-28T11:21:57+00:00",
-      "description": "Anthropic has disabled a Claude Desktop experiment that collected Windows device telemetry from some accounts to identify account farms and unauthorized resellers. Addy Osmani said on December 27 that the test did not read chats and that Anthropic would explain how it works if the company adopts it ",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Critical Cacti Flaw Enables Remote Admin Account Creation Without Authentication",
-      "link": "https://cyberpress.org/critical-cacti-flaw/",
-      "pubDate": "2026-12-28T10:27:39+00:00",
-      "description": "A critical authentication bypass in Cacti allows unauthenticated remote attackers to provision persistent administrator accounts on servers running nginx with PHP-FPM. Tracked as GHSA-qpc4-4j9q-wc9g and published on December 27, 2026, the flaw carries a CVSS 3.1 score of 9.8. No patched release is a",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Unleash AI Agents to Scan 9,378 Servers and Infiltrate Government Networks",
-      "link": "https://cyberpress.org/ai-agents-breach-government/",
-      "pubDate": "2026-12-28T10:04:03+00:00",
-      "description": "A threat actor tracked as CaravanCrawler used AI agents to survey Uzbekistan’s internet-facing infrastructure in about 16 hours. The agents recorded 9,378 hosts and logged access to 37 systems across government, finance, telecommunications, hosting, and other businesses. One of those systems was lat",
-      "source": "CyberPress"
     },
     {
       "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
@@ -165,41 +144,6 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Halo2Shell Zero-Day Lets Hackers Execute Arbitrary Code on HaloPSA Servers",
-      "link": "https://cyberpress.org/halo2shell-zero-day/",
-      "pubDate": "2026-12-28T08:54:41+00:00",
-      "description": "Halo2Shell is a reported pre-authentication remote code execution chain that gave testers a Windows NT AUTHORITY\\SYSTEM shell on a HaloPSA server and let them reset a linked HaloPSA Administrator password. The supplied proof-of-concept notes describe end-to-end validation against HaloPSA 2.250.112 w",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Samsung Semiconductor Employee Data Leaked Following Third-Party Supplier Cyberattack",
-      "link": "https://cyberpress.org/samsung-semiconductor-employee-data-leaked/",
-      "pubDate": "2026-12-28T08:25:02+00:00",
-      "description": "Samsung Electronics disclosed a personal data breach at its Device Solutions division after an attacker compromised a supplier’s source code repository and obtained an authentication certificate used to access Samsung work systems. The attacker downloaded files from an internal document-sharing plat",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Use Fake Telegram Messages to Infect Windows PCs With Remote Access Malware",
-      "link": "https://cyberpress.org/fake-telegram-messages-spread-malware/",
-      "pubDate": "2026-12-28T08:24:51+00:00",
-      "description": "A phishing message sent over Telegram led to the installation of ValleyRAT on a Windows computer at an organization in Belarus. Kaspersky researchers spotted the attack in October 2026 and linked it to the Silver Fox threat group with medium confidence. The malware, also known as Winos 4.0, gives at",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Hide Android Spyware Inside Fake File Manager App to Steal SMS Verification Codes",
-      "link": "https://cyberpress.org/android-spyware-steals-otps/",
-      "pubDate": "2026-12-28T08:17:24+00:00",
-      "description": "Threat hunting uncovered Android spyware disguised as a File Manager app. The malicious installation package, named CoreServices.apk, contains a remote access trojan (RAT) that can read and send text messages. That access could expose one-time passwords (OTPs) sent by banks and other online services",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Vim Modeline Vulnerability Lets Hackers Execute Arbitrary OS Commands via Crafted Files",
-      "link": "https://cyberpress.org/vim-modeline-vulnerability/",
-      "pubDate": "2026-12-28T08:12:58+00:00",
-      "description": "The Vim project has patched a high-severity input validation flaw that allows a crafted text file to trigger arbitrary operating-system commands when opened in terminal Vim. Tracked as CVE-2026-160591, the issue affects versions before 9.2.1608 and carries a CVSS 4.0 score of 8.5. Vim published the ",
-      "source": "CyberPress"
-    },
-    {
       "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
       "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
       "pubDate": "2026-12-28T07:50:08+00:00",
@@ -212,13 +156,6 @@
       "pubDate": "2026-12-28T07:27:09+00:00",
       "description": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
       "source": "SecurityWeek"
-    },
-    {
-      "title": "Top 10 Best AI Coding Agents in 2027",
-      "link": "https://cyberpress.org/top-10-best-ai-coding-agents/",
-      "pubDate": "2026-12-28T07:11:54+00:00",
-      "description": "Two years ago an AI coding tool finished your line. Today it reads the ticket, explores the repository, edits a dozen files, runs the tests, and opens a pull request while you review something else. That jump from autocomplete to delegated, multi-step work is what separates an AI coding agent from a",
-      "source": "CyberPress"
     },
     {
       "title": "Free open-source scanner finds AWS roles that can make themselves admin",
@@ -345,13 +282,6 @@
       "pubDate": "2026-12-24T17:36:29+00:00",
       "description": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth. The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop .",
       "source": "CyberScoop"
-    },
-    {
-      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
-      "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
-      "pubDate": "2026-12-24T15:00:00+00:00",
-      "description": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
-      "source": "The Record"
     },
     {
       "title": "Trump’s AI task force tells agencies to address risks with existing laws",
