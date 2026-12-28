@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-28T02:40:48.052878+00:00",
+  "updated": "2026-12-28T03:44:22.469293+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "pubDate": "2026-12-28T03:04:29+00:00",
+      "description": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it.",
+      "source": "The Hacker News"
+    },
     {
       "title": "Vodafone data breach exposes banking details of some UK customers",
       "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
@@ -183,13 +190,6 @@
       "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
       "pubDate": "2026-12-25T06:53:34+00:00",
       "description": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The ad",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "pubDate": "2026-12-25T06:09:38+00:00",
-      "description": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against",
       "source": "The Hacker News"
     },
     {
