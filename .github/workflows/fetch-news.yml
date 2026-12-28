@@ -16,7 +16,7 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Fetch feeds and write news.json
         run: python3 scripts/fetch-news.py
       - name: Commit news.json if changed
