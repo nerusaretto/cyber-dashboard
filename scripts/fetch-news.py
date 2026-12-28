@@ -55,7 +55,17 @@ def fetch_feed(name, url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (cyber-dashboard news fetcher)"})
     with urllib.request.urlopen(req, timeout=30) as resp:
         data = resp.read()
-    root = ET.fromstring(data)
+    try:
+        root = ET.fromstring(data)
+    except ET.ParseError:
+        # Some feeds (e.g. CyberPress) intermittently emit malformed XML:
+        # strip leading junk/invalid chars and escape bare ampersands, then retry.
+        text = data.decode("utf-8", "replace")
+        starts = [i for i in (text.find("<?xml"), text.find("<rss"), text.find("<feed")) if i >= 0]
+        text = text[min(starts) if starts else 0:]
+        text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]", "", text)
+        text = re.sub(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)", "&amp;", text)
+        root = ET.fromstring(text.encode("utf-8"))
     items = []
     entries = root.findall(".//item") or root.findall(f".//{ATOM}entry")
     for entry in entries[:10]:
