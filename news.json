@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-28T21:06:05.737214+00:00",
+  "updated": "2026-12-28T22:00:11.827850+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "pubDate": "2026-12-28T21:37:41+00:00",
+      "description": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
@@ -323,13 +330,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "pubDate": "2026-12-26T16:49:38+00:00",
       "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "pubDate": "2026-12-26T15:32:34+00:00",
-      "description": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
       "source": "BleepingComputer"
     },
     {
