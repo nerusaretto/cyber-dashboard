@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-28T09:31:16.491330+00:00",
+  "updated": "2026-12-28T10:41:12.649009+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Critical Cacti Flaw Enables Remote Admin Account Creation Without Authentication",
+      "link": "https://cyberpress.org/critical-cacti-flaw/",
+      "pubDate": "2026-12-28T10:27:39+00:00",
+      "description": "A critical authentication bypass in Cacti allows unauthenticated remote attackers to provision persistent administrator accounts on servers running nginx with PHP-FPM. Tracked as GHSA-qpc4-4j9q-wc9g and published on December 27, 2026, the flaw carries a CVSS 3.1 score of 9.8. No patched release is a",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Unleash AI Agents to Scan 9,378 Servers and Infiltrate Government Networks",
+      "link": "https://cyberpress.org/ai-agents-breach-government/",
+      "pubDate": "2026-12-28T10:04:03+00:00",
+      "description": "A threat actor tracked as CaravanCrawler used AI agents to survey Uzbekistan’s internet-facing infrastructure in about 16 hours. The agents recorded 9,378 hosts and logged access to 37 systems across government, finance, telecommunications, hosting, and other businesses. One of those systems was lat",
+      "source": "CyberPress"
+    },
+    {
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+      "pubDate": "2026-12-28T09:57:23+00:00",
+      "description": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
     {
       "title": "Blackboard Breach Triggers Global Learning Platform Outage",
       "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
@@ -81,25 +102,11 @@
       "source": "CyberPress"
     },
     {
-      "title": "HYFLOCK Ransomware Threatens Mexico’s Energy Systems as Researchers Uncover Attack Tools",
-      "link": "https://cyberpress.org/hyflock-threatens-mexicos-energy/",
-      "pubDate": "2026-12-28T06:47:16+00:00",
-      "description": "Security researchers at VECERT identified files that point to a possible intrusion targeting systems linked to Mexico’s energy sector. The material references environments labeled CNIH and SENER and includes scripts designed to map internal networks, test credentials, and list shared files. The find",
-      "source": "CyberPress"
-    },
-    {
       "title": "Free open-source scanner finds AWS roles that can make themselves admin",
       "link": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
       "pubDate": "2026-12-28T06:30:17+00:00",
       "description": "Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account’s IAM policies, ranks each risky grant by severity, and pairs every finding with the least-privilege",
       "source": "Help Net Security"
-    },
-    {
-      "title": "UAC-0184 Hackers Replace Remcos RAT With New Rust-Based ZR Agent Malware",
-      "link": "https://cyberpress.org/uac-0184-deploys-zr-agent/",
-      "pubDate": "2026-12-28T06:22:15+00:00",
-      "description": "The UAC-0184 hacking group replaced Remcos RAT with a previously undocumented Windows remote access tool in two campaigns dated December 22 and 23, 2026. Security researcher Robin Dost named the Rust-based malware ZR Agent after the ZR_ prefix in its settings. The change marks a break from four camp",
-      "source": "CyberPress"
     },
     {
       "title": "Companies give AI agents human-level access, often without a key security control",
@@ -372,13 +379,6 @@
       "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
       "pubDate": "2026-12-24T08:59:53+00:00",
       "description": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-      "pubDate": "2026-12-24T06:29:15+00:00",
-      "description": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
       "source": "SecurityWeek"
     },
     {
