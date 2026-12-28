@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:34:36.750166+00:00",
+  "updated": "2026-12-28T18:31:46.167801+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
@@ -9,6 +9,13 @@
       "pubDate": "2026-12-28T17:15:00+00:00",
       "description": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
       "source": "The Record"
+    },
+    {
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "pubDate": "2026-12-28T17:00:39+00:00",
+      "description": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started w",
+      "source": "The Hacker News"
     },
     {
       "title": "Google is putting crypto-cracking guardrails on Gemini",
@@ -317,13 +324,6 @@
       "pubDate": "2026-12-26T14:31:40+00:00",
       "description": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "pubDate": "2026-12-26T08:47:44+00:00",
-      "description": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain p",
-      "source": "The Hacker News"
     },
     {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
