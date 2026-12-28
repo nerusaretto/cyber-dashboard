@@ -1,14 +1,56 @@
 {
-  "updated": "2026-12-28T05:48:13.393458+00:00",
+  "updated": "2026-12-28T06:52:26.156833+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "HYFLOCK Ransomware Threatens Mexico’s Energy Systems as Researchers Uncover Attack Tools",
+      "link": "https://cyberpress.org/hyflock-threatens-mexicos-energy/",
+      "pubDate": "2026-12-28T06:47:16+00:00",
+      "description": "Security researchers at VECERT identified files that point to a possible intrusion targeting systems linked to Mexico’s energy sector. The material references environments labeled CNIH and SENER and includes scripts designed to map internal networks, test credentials, and list shared files. The find",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+      "link": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+      "pubDate": "2026-12-28T06:30:17+00:00",
+      "description": "Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account’s IAM policies, ranks each risky grant by severity, and pairs every finding with the least-privilege",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "UAC-0184 Hackers Replace Remcos RAT With New Rust-Based ZR Agent Malware",
+      "link": "https://cyberpress.org/uac-0184-deploys-zr-agent/",
+      "pubDate": "2026-12-28T06:22:15+00:00",
+      "description": "The UAC-0184 hacking group replaced Remcos RAT with a previously undocumented Windows remote access tool in two campaigns dated December 22 and 23, 2026. Security researcher Robin Dost named the Rust-based malware ZR Agent after the ZR_ prefix in its settings. The change marks a break from four camp",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Companies give AI agents human-level access, often without a key security control",
+      "link": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+      "pubDate": "2026-12-28T06:00:46+00:00",
+      "description": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "pubDate": "2026-12-28T05:46:55+00:00",
+      "description": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on th",
+      "source": "The Hacker News"
+    },
     {
       "title": "Axis Bank Confirms Cybersecurity Incident With No Disruption to Digital Banking Services",
       "link": "https://cyberpress.org/axis-bank-confirms-cybersecurity-incident/",
       "pubDate": "2026-12-28T05:41:35+00:00",
       "description": "Axis Bank Limited has disclosed that it detected a cyber security incident. It says digital banking and payment services are still running without interruption. The bank made the disclosure on December 27, 2026, in a filing to the National Stock Exchange of India and BSE Limited under Regulation 30 ",
       "source": "CyberPress"
+    },
+    {
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "pubDate": "2026-12-28T05:41:08+00:00",
+      "description": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
     },
     {
       "title": "Vodafone Data Breach Exposes Customers’ Bank Account Details and Partial Payment Card Information",
@@ -172,13 +214,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "pubDate": "2026-12-25T15:53:47+00:00",
-      "description": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisor",
-      "source": "The Hacker News"
-    },
-    {
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "pubDate": "2026-12-25T15:21:32+00:00",
@@ -186,25 +221,11 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Bank of India Suspends Digital Banking Services Following Cybersecurity Incident",
-      "link": "https://cyberpress.org/bank-of-india-suspends-digital-banking-services/",
-      "pubDate": "2026-12-25T13:00:05+00:00",
-      "description": "Bank of India temporarily suspended several digital banking services on December 24 after detecting a suspected cybersecurity incident in its online banking transaction flow. The state-owned lender said login credentials belonging to a few customers may have been compromised. It halted fund transfer",
-      "source": "CyberPress"
-    },
-    {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
       "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
       "pubDate": "2026-12-25T12:33:46+00:00",
       "description": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
       "source": "SecurityWeek"
-    },
-    {
-      "title": "Lazarus Hackers Deploy New BLINDINGCAN Backdoor in Windows Attacks",
-      "link": "https://cyberpress.org/lazarus-hackers-deploy-new-blindingcan-backdoor/",
-      "pubDate": "2026-12-25T11:20:22+00:00",
-      "description": "Lazarus hackers deployed a rewritten BLINDINGCAN backdoor on a Windows machine in Japan in November 2026, using a persistent Windows service to run the malware in memory. Gen Threat Labs traced the intrusion from the service that loaded the backdoor to the tools it deployed to record keystrokes, cap",
-      "source": "CyberPress"
     },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -480,13 +501,6 @@
       "source": "Help Net Security"
     },
     {
-      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-      "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-      "pubDate": "2026-12-23T09:15:10+00:00",
-      "description": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
       "title": "Duke University and CMU Restrict Online Access After AI Attacks",
       "link": "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/",
       "pubDate": "2026-12-23T09:15:00+00:00",
@@ -498,20 +512,6 @@
       "link": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
       "pubDate": "2026-12-23T09:06:57+00:00",
       "description": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. A",
-      "source": "Help Net Security"
-    },
-    {
-      "title": "Defending against agentic attacks without replacing your security stack",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
-      "pubDate": "2026-12-23T08:08:56+00:00",
-      "description": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategies, and exploit weakn",
-      "source": "Help Net Security"
-    },
-    {
-      "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
-      "pubDate": "2026-12-23T07:00:10+00:00",
-      "description": "In this interview with Help Net Security, Chris Newton-Smith, CEO of IO, explains how security teams can deal with unapproved AI tools at work. He says companies should start with their own records when tracing what data an AI connection touched, since vendors often share little. Newton-Smith sets o",
       "source": "Help Net Security"
     },
     {
