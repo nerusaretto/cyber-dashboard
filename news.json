@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-28T22:00:11.827850+00:00",
+  "updated": "2026-12-28T23:02:46.593178+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "pubDate": "2026-12-28T22:51:08+00:00",
+      "description": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "Blackboard confirms security breach behind global LMS outage",
       "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
@@ -114,6 +121,13 @@
       "pubDate": "2026-12-28T14:39:18+00:00",
       "description": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "A Tour of Hacktivism in the United States",
+      "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "pubDate": "2026-12-28T14:30:00+00:00",
+      "description": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+      "source": "Dark Reading"
     },
     {
       "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
@@ -326,13 +340,6 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "pubDate": "2026-12-26T16:49:38+00:00",
-      "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
       "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
       "pubDate": "2026-12-25T12:33:46+00:00",
@@ -533,13 +540,6 @@
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
       "pubDate": "2026-12-22T22:27:55+00:00",
       "description": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
-      "source": "Dark Reading"
-    },
-    {
-      "title": "Identity Security 2027: Four Predictions and Recommendations",
-      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-      "pubDate": "2026-12-22T21:30:16+00:00",
-      "description": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
       "source": "Dark Reading"
     },
     {
