@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-28T14:42:29.111173+00:00",
+  "updated": "2026-12-28T15:37:14.734732+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "pubDate": "2026-12-28T15:23:54+00:00",
+      "description": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+      "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "pubDate": "2026-12-28T14:45:00+00:00",
+      "description": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
+      "source": "The Record"
+    },
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "pubDate": "2026-12-28T14:39:18+00:00",
+      "description": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "Microsoft Teams now lets admins block custom file extensions",
       "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
@@ -284,13 +305,6 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "pubDate": "2026-12-24T20:35:45+00:00",
-      "description": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "Exposed servers reveal how AI agents are going after the US government",
       "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
       "pubDate": "2026-12-24T18:55:23+00:00",
@@ -324,13 +338,6 @@
       "pubDate": "2026-12-24T14:30:00+00:00",
       "description": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
       "source": "Dark Reading"
-    },
-    {
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "pubDate": "2026-12-24T14:00:43+00:00",
-      "description": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-      "source": "BleepingComputer"
     },
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -429,13 +436,6 @@
       "pubDate": "2026-12-23T20:00:16+00:00",
       "description": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
       "source": "Dark Reading"
-    },
-    {
-      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-      "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-      "pubDate": "2026-12-23T20:00:00+00:00",
-      "description": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
-      "source": "The Record"
     },
     {
       "title": "Healthcare Gets New AI-Focused Playbooks",
