@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-29T11:36:07.159612+00:00",
-  "sources_ok": 10,
+  "updated": "2026-12-29T12:38:31.381898+00:00",
+  "sources_ok": 9,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "pubDate": "2026-12-29T12:28:42+00:00",
+      "description": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "In 2027, the hardest part of remediation will be the fix itself",
       "link": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
@@ -32,25 +39,11 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access",
-      "link": "https://cyberpress.org/halopsa-zero-day-vulnerability/",
-      "pubDate": "2026-12-29T09:18:26+00:00",
-      "description": "Halo confirmed active exploitation of a critical zero-day in unpatched, self-hosted HaloPSA installations on December 28, 2026, one day after the public release of Halo2Shell. The pre-authentication remote code execution chain reached NT AUTHORITY\\SYSTEM in testing, but Halo did not establish that a",
-      "source": "CyberPress"
-    },
-    {
       "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
       "pubDate": "2026-12-29T09:16:32+00:00",
       "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "ByteDance UI-TARS AI Agent Flaw Allows Unauthenticated Remote Code Execution",
-      "link": "https://cyberpress.org/bytedance-ui-tars-ai-agent-flaw/",
-      "pubDate": "2026-12-29T09:06:15+00:00",
-      "description": "A critical pre-authentication command injection condition in ByteDance’s open-source UI-TARS-desktop project is now under active attack. Pluto Security researchers disclosed it on December 28, 2026. It is tracked as CVE-2026-81735 and scored CVSS 3.1 10.0. CISA’s KEV catalog did not list it as of th",
-      "source": "CyberPress"
     },
     {
       "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
@@ -60,46 +53,11 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Top 10 Best AIOps Platforms in 2027",
-      "link": "https://cyberpress.org/aiops-platforms/",
-      "pubDate": "2026-12-29T08:28:20+00:00",
-      "description": "An enterprise IT estate generates more operational data in an hour than a human team can read in a year. Metrics, logs, traces, events, change records, and tickets pour in from hybrid infrastructure, and somewhere inside that flood is the one signal that explains why checkout is failing. AIOps artif",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Top 10 Best AI DevOps Tools in 2027",
-      "link": "https://cyberpress.org/ai-devops-tools/",
-      "pubDate": "2026-12-29T08:26:57+00:00",
-      "description": "DevOps promised that the people who build software would also run it. A decade on, that promise has produced an operational load few teams can carry: thousands of pipelines, sprawling infrastructure-as-code, Kubernetes clusters nobody fully understands, and an alert stream that never sleeps. Platfor",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Top 10 GitHub Copilot Alternatives in 2027",
-      "link": "https://cyberpress.org/github-copilot-alternatives/",
-      "pubDate": "2026-12-29T08:24:54+00:00",
-      "description": "GitHub Copilot made AI pair programming mainstream, and for many organisations it remains the default: it is bundled into the platform where the code already lives, it is easy to procure, and it has matured into a capable agent. But default is not the same as best fit. Teams look elsewhere for concr",
-      "source": "CyberPress"
-    },
-    {
       "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
       "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
       "pubDate": "2026-12-29T08:22:46+00:00",
       "description": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
       "source": "SecurityWeek"
-    },
-    {
-      "title": "Top 10 Best AI Pull Request and Code-Fix Tools in 2027",
-      "link": "https://cyberpress.org/ai-pull-request-and-code-fix-tools/",
-      "pubDate": "2026-12-29T08:21:49+00:00",
-      "description": "Finding problems in code was never the hard part. Scanners, monitors, and reviewers have been producing findings faster than teams can close them for a decade, and most engineering organisations carry a backlog of known bugs, vulnerable dependencies, and flagged weaknesses that nobody has time to fi",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Top 10 Best AI Code Review Tools in 2027",
-      "link": "https://cyberpress.org/ai-code-review-tools/",
-      "pubDate": "2026-12-29T08:18:13+00:00",
-      "description": "Code review used to be limited by how fast people could write code. Now it is limited by how fast people can read it. With coding agents producing pull requests around the clock, the queue of changes waiting for a human reviewer has become the slowest stage in many delivery pipelines and the stage w",
-      "source": "CyberPress"
     },
     {
       "title": "Citrix discloses breach, urges customers to rotate credentials",
@@ -109,32 +67,11 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Ansible Galaxy Breach Targets GitHub OAuth Tokens, 1,026 Collection Versions Inspected",
-      "link": "https://cyberpress.org/ansible-galaxy-registry-breach/",
-      "pubDate": "2026-12-29T08:04:51+00:00",
-      "description": "The Ansible community confirmed a security breach on December 28, 2026, affecting Ansible Galaxy, the public registry for Ansible collections and roles. The registry had been offline since December 26. As part of containment, responders rotated credentials and invalidated all Galaxy sessions. Public",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Malicious npm Packages Hide CryBound RAT Capable of Stealing Passwords and Crypto Wallets",
-      "link": "https://cyberpress.org/npm-packages-conceal-crybound/",
-      "pubDate": "2026-12-29T07:54:56+00:00",
-      "description": "A newly created npm account hid a 64 MB Windows installer inside an SVG logo as part of a campaign to deliver CryBound RAT, malware that can steal browser passwords, Discord account data, and cryptocurrency wallet information. The campaign CryRaster and flagged the two public packages on December 18",
-      "source": "CyberPress"
-    },
-    {
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
       "pubDate": "2026-12-29T07:50:25+00:00",
       "description": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could all",
       "source": "The Hacker News"
-    },
-    {
-      "title": "AI-Assisted Cyberattacks Could Turn One Server Breach Into a Companywide Cloud Intrusion",
-      "link": "https://cyberpress.org/ai-assisted-breaches-threaten-clouds/",
-      "pubDate": "2026-12-29T07:06:58+00:00",
-      "description": "A breach of one internet-facing server can spill into a company’s cloud environment if attackers steal credentials with broad permissions. In the incidents described, attackers used stolen credentials to make legitimate cloud API calls, explore infrastructure, and, in some cases, steal internal data",
-      "source": "CyberPress"
     },
     {
       "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
@@ -331,13 +268,6 @@
       "pubDate": "2026-12-28T14:00:00+00:00",
       "description": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
       "source": "Dark Reading"
-    },
-    {
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "pubDate": "2026-12-28T13:28:56+00:00",
-      "description": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-      "source": "BleepingComputer"
     },
     {
       "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
