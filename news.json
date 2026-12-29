@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-29T20:31:13.476203+00:00",
+  "updated": "2026-12-29T21:28:29.411990+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+      "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+      "pubDate": "2026-12-29T21:19:00+00:00",
+      "description": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+      "source": "The Record"
+    },
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "pubDate": "2026-12-29T20:36:45+00:00",
+      "description": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
       "link": "https://therecord.media/playstation-privacy-policy-ai",
@@ -127,13 +141,6 @@
       "link": "https://therecord.media/citrix-cyberattack-breach-cloud",
       "pubDate": "2026-12-29T13:30:00+00:00",
       "description": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
-      "source": "The Record"
-    },
-    {
-      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
-      "link": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
-      "pubDate": "2026-12-29T13:27:00+00:00",
-      "description": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private net",
       "source": "The Record"
     },
     {
@@ -365,13 +372,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
       "pubDate": "2026-12-28T22:51:08+00:00",
       "description": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "pubDate": "2026-12-28T21:37:41+00:00",
-      "description": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
       "source": "BleepingComputer"
     },
     {
