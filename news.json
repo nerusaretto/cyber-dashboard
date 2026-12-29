@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-29T06:46:22.207378+00:00",
+  "updated": "2026-12-29T07:59:50.913597+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Malicious npm Packages Hide CryBound RAT Capable of Stealing Passwords and Crypto Wallets",
+      "link": "https://cyberpress.org/npm-packages-conceal-crybound/",
+      "pubDate": "2026-12-29T07:54:56+00:00",
+      "description": "A newly created npm account hid a 64 MB Windows installer inside an SVG logo as part of a campaign to deliver CryBound RAT, malware that can steal browser passwords, Discord account data, and cryptocurrency wallet information. The campaign CryRaster and flagged the two public packages on December 18",
+      "source": "CyberPress"
+    },
+    {
+      "title": "AI-Assisted Cyberattacks Could Turn One Server Breach Into a Companywide Cloud Intrusion",
+      "link": "https://cyberpress.org/ai-assisted-breaches-threaten-clouds/",
+      "pubDate": "2026-12-29T07:06:58+00:00",
+      "description": "A breach of one internet-facing server can spill into a company’s cloud environment if attackers steal credentials with broad permissions. In the incidents described, attackers used stolen credentials to make legitimate cloud API calls, explore infrastructure, and, in some cases, steal internal data",
+      "source": "CyberPress"
+    },
+    {
+      "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+      "link": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+      "pubDate": "2026-12-29T07:00:55+00:00",
+      "description": "In this interview with Help Net Security, Simo Kohonen, CEO at Defused, explains what his company has learned from watching AI agents attack its decoys. He covers the tells that give agents away, from repeated user-agent formats to unusual timing, and why one artefact alone can mislead defenders. Ko",
+      "source": "Help Net Security"
+    },
     {
       "title": "AI is changing cybersecurity from the codebase to the factory floor",
       "link": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
@@ -291,20 +312,6 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Halo2Shell Zero-Day Lets Hackers Execute Arbitrary Code on HaloPSA Servers",
-      "link": "https://cyberpress.org/halo2shell-zero-day/",
-      "pubDate": "2026-12-28T08:54:41+00:00",
-      "description": "Halo2Shell is a reported pre-authentication remote code execution chain that gave testers a Windows NT AUTHORITY\\SYSTEM shell on a HaloPSA server and let them reset a linked HaloPSA Administrator password. The supplied proof-of-concept notes describe end-to-end validation against HaloPSA 2.250.112 w",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Samsung Semiconductor Employee Data Leaked Following Third-Party Supplier Cyberattack",
-      "link": "https://cyberpress.org/samsung-semiconductor-employee-data-leaked/",
-      "pubDate": "2026-12-28T08:25:02+00:00",
-      "description": "Samsung Electronics disclosed a personal data breach at its Device Solutions division after an attacker compromised a supplier’s source code repository and obtained an authentication certificate used to access Samsung work systems. The attacker downloaded files from an internal document-sharing plat",
-      "source": "CyberPress"
-    },
-    {
       "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
       "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
       "pubDate": "2026-12-28T07:50:08+00:00",
@@ -456,13 +463,6 @@
       "link": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
       "pubDate": "2026-12-24T06:00:09+00:00",
       "description": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infr",
-      "source": "Help Net Security"
-    },
-    {
-      "title": "Healthcare has the worst record on identity recovery testing",
-      "link": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
-      "pubDate": "2026-12-24T05:30:29+00:00",
-      "description": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys an",
       "source": "Help Net Security"
     },
     {
