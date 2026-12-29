@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-29T17:33:32.412716+00:00",
+  "updated": "2026-12-29T18:34:01.588098+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "pubDate": "2026-12-29T17:58:28+00:00",
+      "description": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+      "link": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+      "pubDate": "2026-12-29T17:37:06+00:00",
+      "description": "Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said. The post Hackers made off with Google’s AI code, company says in SEC disclosure appeared first on CyberScoop .",
+      "source": "CyberScoop"
+    },
+    {
+      "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+      "link": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+      "pubDate": "2026-12-29T17:34:19+00:00",
+      "description": "As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data. The post Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices appeared first on CyberScoop .",
+      "source": "CyberScoop"
+    },
     {
       "title": "Google Confirms Hacker Stole Gemini 4 AI Code Using Employee Credential",
       "link": "https://cyberpress.org/google-confirms-hacker-stole-gemini-4-ai-code-using-employee-credential/",
@@ -396,13 +417,6 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-      "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-      "pubDate": "2026-12-28T07:50:08+00:00",
-      "description": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
       "title": "Free open-source scanner finds AWS roles that can make themselves admin",
       "link": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
       "pubDate": "2026-12-28T06:30:17+00:00",
@@ -562,20 +576,6 @@
       "pubDate": "2026-12-23T09:15:00+00:00",
       "description": "Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks",
       "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
-      "link": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
-      "pubDate": "2026-12-22T19:43:22+00:00",
-      "description": "The post AI agents are accelerating cyberattacks against states. Can they keep up? appeared first on CyberScoop .",
-      "source": "CyberScoop"
-    },
-    {
-      "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
-      "link": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
-      "pubDate": "2026-12-22T17:49:30+00:00",
-      "description": "The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records. The post USPS confirms cyberattack after extortion group claims theft of customer, employee data appea",
-      "source": "CyberScoop"
     },
     {
       "title": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs",
