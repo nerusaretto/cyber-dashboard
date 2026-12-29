@@ -1,8 +1,71 @@
 {
-  "updated": "2026-12-29T03:11:37.518820+00:00",
+  "updated": "2026-12-29T05:21:31.484193+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Microsoft Teams Introduces Weaponizable File Protection to Block Malicious Files in Chats",
+      "link": "https://cyberpress.org/microsoft-teams-introduces-weaponizable-file/",
+      "pubDate": "2026-12-29T05:16:13+00:00",
+      "description": "Microsoft Teams now blocks messages containing attachments with potentially weaponizable file extensions before delivery to chats and channels. The control is enabled by default for all users in an organization, but it does not apply to chats users have with themselves. Teams checks attachments agai",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+      "link": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+      "pubDate": "2026-12-29T05:00:33+00:00",
+      "description": "Police, fire, EMS and 911 staff were more likely to name insider misuse than ransomware as their field’s biggest cybersecurity risk. Mark43 surveyed 472 of them across the United States. About one in five picked deliberate misuse by people who already have access. About one in ten picked ransomware.",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "pubDate": "2026-12-29T04:18:04+00:00",
+      "description": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instan",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "pubDate": "2026-12-29T04:07:44+00:00",
+      "description": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence ",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "pubDate": "2026-12-29T03:48:40+00:00",
+      "description": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the ",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "pubDate": "2026-12-29T03:36:54+00:00",
+      "description": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of ",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "pubDate": "2026-12-29T03:18:00+00:00",
+      "description": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostl",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "pubDate": "2026-12-29T03:17:05+00:00",
+      "description": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "pubDate": "2026-12-29T03:01:25+00:00",
+      "description": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the ",
+      "source": "The Hacker News"
+    },
     {
       "title": "Japan suspends some online services after My Number Portal breach",
       "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
@@ -78,20 +141,6 @@
       "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
       "pubDate": "2026-12-28T16:09:24+00:00",
       "description": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run ",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "pubDate": "2026-12-28T16:04:50+00:00",
-      "description": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single pac",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "pubDate": "2026-12-28T15:47:05+00:00",
-      "description": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI P",
       "source": "The Hacker News"
     },
     {
@@ -249,13 +298,6 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Top 10 Best AI Coding Agents in 2027",
-      "link": "https://cyberpress.org/top-10-best-ai-coding-agents/",
-      "pubDate": "2026-12-28T07:11:54+00:00",
-      "description": "Two years ago an AI coding tool finished your line. Today it reads the ticket, explores the repository, edits a dozen files, runs the tests, and opens a pull request while you review something else. That jump from autocomplete to delegated, multi-step work is what separates an AI coding agent from a",
-      "source": "CyberPress"
-    },
-    {
       "title": "Free open-source scanner finds AWS roles that can make themselves admin",
       "link": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
       "pubDate": "2026-12-28T06:30:17+00:00",
@@ -268,13 +310,6 @@
       "pubDate": "2026-12-28T06:00:46+00:00",
       "description": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold",
       "source": "Help Net Security"
-    },
-    {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "pubDate": "2026-12-28T05:46:55+00:00",
-      "description": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on th",
-      "source": "The Hacker News"
     },
     {
       "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
@@ -296,34 +331,6 @@
       "pubDate": "2026-12-28T05:00:31+00:00",
       "description": "Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others were left with a bill ",
       "source": "Help Net Security"
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "pubDate": "2026-12-28T04:34:56+00:00",
-      "description": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected ",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "pubDate": "2026-12-28T04:16:20+00:00",
-      "description": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alon",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "pubDate": "2026-12-28T03:49:24+00:00",
-      "description": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "pubDate": "2026-12-28T03:04:29+00:00",
-      "description": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it.",
-      "source": "The Hacker News"
     },
     {
       "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -527,13 +534,6 @@
       "pubDate": "2026-12-23T09:15:00+00:00",
       "description": "Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks",
       "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "Google DeepMind adds security checks between AI agents and their actions",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
-      "pubDate": "2026-12-23T09:06:57+00:00",
-      "description": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. A",
-      "source": "Help Net Security"
     },
     {
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
