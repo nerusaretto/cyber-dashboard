@@ -1,14 +1,84 @@
 {
-  "updated": "2026-12-29T12:38:31.381898+00:00",
-  "sources_ok": 9,
+  "updated": "2026-12-29T13:50:24.400801+00:00",
+  "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Citrix says breach exposed customers’ device management credentials",
+      "link": "https://therecord.media/citrix-cyberattack-breach-cloud",
+      "pubDate": "2026-12-29T13:30:00+00:00",
+      "description": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
+      "source": "The Record"
+    },
+    {
+      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+      "link": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+      "pubDate": "2026-12-29T13:27:00+00:00",
+      "description": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private net",
+      "source": "The Record"
+    },
+    {
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+      "pubDate": "2026-12-29T13:02:30+00:00",
+      "description": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+      "pubDate": "2026-12-29T13:00:19+00:00",
+      "description": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+      "link": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+      "pubDate": "2026-12-29T13:00:00+00:00",
+      "description": "Russia’s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine.",
+      "source": "The Record"
+    },
+    {
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "pubDate": "2026-12-29T12:46:39+00:00",
+      "description": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "pubDate": "2026-12-29T12:31:15+00:00",
+      "description": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77",
+      "source": "The Hacker News"
+    },
     {
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
       "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
       "pubDate": "2026-12-29T12:28:42+00:00",
       "description": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "pubDate": "2026-12-29T12:15:11+00:00",
+      "description": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "pubDate": "2026-12-29T12:03:05+00:00",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog,",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Critical SonicWall SMA 1000 Vulnerability Allows Unauthenticated Attackers to Bypass Authentication",
+      "link": "https://cyberpress.org/sonicwall-sma-1000-vulnerability/",
+      "pubDate": "2026-12-29T11:50:41+00:00",
+      "description": "A newly released emergency platform hotfix addresses CVE-2026-152654, a critical authentication bypass flaw in the management console REST API of SMA 1000 Series secure access gateways. Classified as CWE-288 (authentication bypass using an alternate path or channel), the defect carries a CVSS score ",
+      "source": "CyberPress"
     },
     {
       "title": "In 2027, the hardest part of remediation will be the fix itself",
@@ -39,11 +109,25 @@
       "source": "SecurityWeek"
     },
     {
+      "title": "Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access",
+      "link": "https://cyberpress.org/halopsa-zero-day-vulnerability/",
+      "pubDate": "2026-12-29T09:18:26+00:00",
+      "description": "Halo confirmed active exploitation of a critical zero-day in unpatched, self-hosted HaloPSA installations on December 28, 2026, one day after the public release of Halo2Shell. The pre-authentication remote code execution chain reached NT AUTHORITY\\SYSTEM in testing, but Halo did not establish that a",
+      "source": "CyberPress"
+    },
+    {
       "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
       "pubDate": "2026-12-29T09:16:32+00:00",
       "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "ByteDance UI-TARS AI Agent Flaw Allows Unauthenticated Remote Code Execution",
+      "link": "https://cyberpress.org/bytedance-ui-tars-ai-agent-flaw/",
+      "pubDate": "2026-12-29T09:06:15+00:00",
+      "description": "A critical pre-authentication command injection condition in ByteDance’s open-source UI-TARS-desktop project is now under active attack. Pluto Security researchers disclosed it on December 28, 2026. It is tracked as CVE-2026-81735 and scored CVSS 3.1 10.0. CISA’s KEV catalog did not list it as of th",
+      "source": "CyberPress"
     },
     {
       "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
@@ -53,6 +137,27 @@
       "source": "SecurityWeek"
     },
     {
+      "title": "Top 10 Best AIOps Platforms in 2027",
+      "link": "https://cyberpress.org/aiops-platforms/",
+      "pubDate": "2026-12-29T08:28:20+00:00",
+      "description": "An enterprise IT estate generates more operational data in an hour than a human team can read in a year. Metrics, logs, traces, events, change records, and tickets pour in from hybrid infrastructure, and somewhere inside that flood is the one signal that explains why checkout is failing. AIOps artif",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Top 10 Best AI DevOps Tools in 2027",
+      "link": "https://cyberpress.org/ai-devops-tools/",
+      "pubDate": "2026-12-29T08:26:57+00:00",
+      "description": "DevOps promised that the people who build software would also run it. A decade on, that promise has produced an operational load few teams can carry: thousands of pipelines, sprawling infrastructure-as-code, Kubernetes clusters nobody fully understands, and an alert stream that never sleeps. Platfor",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Top 10 GitHub Copilot Alternatives in 2027",
+      "link": "https://cyberpress.org/github-copilot-alternatives/",
+      "pubDate": "2026-12-29T08:24:54+00:00",
+      "description": "GitHub Copilot made AI pair programming mainstream, and for many organisations it remains the default: it is bundled into the platform where the code already lives, it is easy to procure, and it has matured into a capable agent. But default is not the same as best fit. Teams look elsewhere for concr",
+      "source": "CyberPress"
+    },
+    {
       "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
       "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
       "pubDate": "2026-12-29T08:22:46+00:00",
@@ -60,11 +165,39 @@
       "source": "SecurityWeek"
     },
     {
+      "title": "Top 10 Best AI Pull Request and Code-Fix Tools in 2027",
+      "link": "https://cyberpress.org/ai-pull-request-and-code-fix-tools/",
+      "pubDate": "2026-12-29T08:21:49+00:00",
+      "description": "Finding problems in code was never the hard part. Scanners, monitors, and reviewers have been producing findings faster than teams can close them for a decade, and most engineering organisations carry a backlog of known bugs, vulnerable dependencies, and flagged weaknesses that nobody has time to fi",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Top 10 Best AI Code Review Tools in 2027",
+      "link": "https://cyberpress.org/ai-code-review-tools/",
+      "pubDate": "2026-12-29T08:18:13+00:00",
+      "description": "Code review used to be limited by how fast people could write code. Now it is limited by how fast people can read it. With coding agents producing pull requests around the clock, the queue of changes waiting for a human reviewer has become the slowest stage in many delivery pipelines and the stage w",
+      "source": "CyberPress"
+    },
+    {
       "title": "Citrix discloses breach, urges customers to rotate credentials",
       "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
       "pubDate": "2026-12-29T08:14:58+00:00",
       "description": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Ansible Galaxy Breach Targets GitHub OAuth Tokens, 1,026 Collection Versions Inspected",
+      "link": "https://cyberpress.org/ansible-galaxy-registry-breach/",
+      "pubDate": "2026-12-29T08:04:51+00:00",
+      "description": "The Ansible community confirmed a security breach on December 28, 2026, affecting Ansible Galaxy, the public registry for Ansible collections and roles. The registry had been offline since December 26. As part of containment, responders rotated credentials and invalidated all Galaxy sessions. Public",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Malicious npm Packages Hide CryBound RAT Capable of Stealing Passwords and Crypto Wallets",
+      "link": "https://cyberpress.org/npm-packages-conceal-crybound/",
+      "pubDate": "2026-12-29T07:54:56+00:00",
+      "description": "A newly created npm account hid a 64 MB Windows installer inside an SVG logo as part of a campaign to deliver CryBound RAT, malware that can steal browser passwords, Discord account data, and cryptocurrency wallet information. The campaign CryRaster and flagged the two public packages on December 18",
+      "source": "CyberPress"
     },
     {
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
@@ -144,20 +277,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-      "pubDate": "2026-12-29T03:17:05+00:00",
-      "description": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-      "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-      "pubDate": "2026-12-29T03:01:25+00:00",
-      "description": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the ",
-      "source": "The Hacker News"
-    },
-    {
       "title": "Japan suspends some online services after My Number Portal breach",
       "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
       "pubDate": "2026-12-28T22:51:08+00:00",
@@ -193,39 +312,11 @@
       "source": "The Record"
     },
     {
-      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
-      "link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
-      "pubDate": "2026-12-28T17:15:00+00:00",
-      "description": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
-      "source": "The Record"
-    },
-    {
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "pubDate": "2026-12-28T17:00:39+00:00",
-      "description": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started w",
-      "source": "The Hacker News"
-    },
-    {
       "title": "Google is putting crypto-cracking guardrails on Gemini",
       "link": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
       "pubDate": "2026-12-28T16:59:13+00:00",
       "description": "Google is restricting how its newest Gemini models can be used against the cryptography that protects most of the internet. The post Google is putting crypto-cracking guardrails on Gemini appeared first on CyberScoop .",
       "source": "CyberScoop"
-    },
-    {
-      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
-      "link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
-      "pubDate": "2026-12-28T16:45:00+00:00",
-      "description": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.",
-      "source": "The Record"
-    },
-    {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "pubDate": "2026-12-28T16:27:40+00:00",
-      "description": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry ",
-      "source": "The Hacker News"
     },
     {
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
@@ -240,13 +331,6 @@
       "pubDate": "2026-12-28T15:23:54+00:00",
       "description": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
-      "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
-      "pubDate": "2026-12-28T14:45:00+00:00",
-      "description": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
-      "source": "The Record"
     },
     {
       "title": "Microsoft to disable Exchange Online basic auth by default in January",
@@ -298,13 +382,6 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-      "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-      "pubDate": "2026-12-28T07:27:09+00:00",
-      "description": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
       "title": "Free open-source scanner finds AWS roles that can make themselves admin",
       "link": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
       "pubDate": "2026-12-28T06:30:17+00:00",
@@ -317,13 +394,6 @@
       "pubDate": "2026-12-28T06:00:46+00:00",
       "description": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold",
       "source": "Help Net Security"
-    },
-    {
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-      "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-      "pubDate": "2026-12-28T05:41:08+00:00",
-      "description": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
     },
     {
       "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
