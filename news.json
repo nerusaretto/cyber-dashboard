@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-29T08:51:01.759050+00:00",
+  "updated": "2026-12-29T09:40:46.796290+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access",
+      "link": "https://cyberpress.org/halopsa-zero-day-vulnerability/",
+      "pubDate": "2026-12-29T09:18:26+00:00",
+      "description": "Halo confirmed active exploitation of a critical zero-day in unpatched, self-hosted HaloPSA installations on December 28, 2026, one day after the public release of Halo2Shell. The pre-authentication remote code execution chain reached NT AUTHORITY\\SYSTEM in testing, but Halo did not establish that a",
+      "source": "CyberPress"
+    },
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "pubDate": "2026-12-29T09:16:32+00:00",
+      "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "ByteDance UI-TARS AI Agent Flaw Allows Unauthenticated Remote Code Execution",
+      "link": "https://cyberpress.org/bytedance-ui-tars-ai-agent-flaw/",
+      "pubDate": "2026-12-29T09:06:15+00:00",
+      "description": "A critical pre-authentication command injection condition in ByteDance’s open-source UI-TARS-desktop project is now under active attack. Pluto Security researchers disclosed it on December 28, 2026. It is tracked as CVE-2026-81735 and scored CVSS 3.1 10.0. CISA’s KEV catalog did not list it as of th",
+      "source": "CyberPress"
+    },
     {
       "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
       "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
@@ -107,20 +128,6 @@
       "pubDate": "2026-12-29T06:00:41+00:00",
       "description": "Straja is a security app designed to detect phishing attempts and online fraud. It is available for iOS, iPadOS, and Android. The company also offers a Chrome extension and web-based scanning tools. I tested the iPhone app. Getting started The Home screen presents a checklist for running a first sec",
       "source": "Help Net Security"
-    },
-    {
-      "title": "13-Year-Old Linux Kernel Flaw Allows Hackers to Bypass IPv6 Firewall Restrictions",
-      "link": "https://cyberpress.org/13-year-old-linux-kernel-flaw/",
-      "pubDate": "2026-12-29T05:55:30+00:00",
-      "description": "A newly disclosed BunkerBuster on December 28, 2026, a Linux kernel packet-classification defect that can let remote attackers reach TCP services explicitly blocked by an IPv6 host firewall. Tracked as CVE-2026-157642, the flaw resides in Netfilter’s connection-tracking reassembly path. The kernel’s",
-      "source": "CyberPress"
-    },
-    {
-      "title": "GROWI Authentication Flaw Lets Suspended Users Reactivate Accounts Without Administrator Approval",
-      "link": "https://cyberpress.org/growi-authentication-flaw/",
-      "pubDate": "2026-12-29T05:50:38+00:00",
-      "description": "A broken access control defect in GROWI, the open-source enterprise wiki platform, lets restricted account holders reverse administrative enforcement and restore their own access. Tracked as CVE-2026-158844 with a CVSS score of 8.1 and published as GHSA-fv4h-6phg-fmv2, the High-severity issue affect",
-      "source": "CyberPress"
     },
     {
       "title": "Automation overtakes humans in responding to high-impact security incidents",
@@ -380,13 +387,6 @@
       "pubDate": "2026-12-28T05:00:31+00:00",
       "description": "Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others were left with a bill ",
       "source": "Help Net Security"
-    },
-    {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "pubDate": "2026-12-27T16:40:59+00:00",
-      "description": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-      "source": "BleepingComputer"
     },
     {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
