@@ -1,14 +1,49 @@
 {
-  "updated": "2026-12-29T16:37:25.314508+00:00",
+  "updated": "2026-12-29T17:33:32.412716+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Google Confirms Hacker Stole Gemini 4 AI Code Using Employee Credential",
+      "link": "https://cyberpress.org/google-confirms-hacker-stole-gemini-4-ai-code-using-employee-credential/",
+      "pubDate": "2026-12-29T17:22:53+00:00",
+      "description": "Google has confirmed that an outside attacker stole code from two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, in a breach over the Christmas holiday. The intruder exploited a weakness tied to an employee credential to enter a cloud testing environment on December 24 and 25, 2026. Google",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+      "link": "https://therecord.media/starlink-hack-vienna-students",
+      "pubDate": "2026-12-29T16:45:00+00:00",
+      "description": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+      "source": "The Record"
+    },
     {
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
       "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
       "pubDate": "2026-12-29T16:32:43+00:00",
       "description": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "pubDate": "2026-12-29T16:11:48+00:00",
+      "description": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environ",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "pubDate": "2026-12-29T16:11:45+00:00",
+      "description": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "pubDate": "2026-12-29T16:07:53+00:00",
+      "description": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host ma",
+      "source": "The Hacker News"
     },
     {
       "title": "Testing environment for two AI models penetrated by attacker, Google says",
@@ -242,13 +277,6 @@
       "source": "CyberPress"
     },
     {
-      "title": "Malicious npm Packages Hide CryBound RAT Capable of Stealing Passwords and Crypto Wallets",
-      "link": "https://cyberpress.org/npm-packages-conceal-crybound/",
-      "pubDate": "2026-12-29T07:54:56+00:00",
-      "description": "A newly created npm account hid a 64 MB Windows installer inside an SVG logo as part of a campaign to deliver CryBound RAT, malware that can steal browser passwords, Discord account data, and cryptocurrency wallet information. The campaign CryRaster and flagged the two public packages on December 18",
-      "source": "CyberPress"
-    },
-    {
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
       "pubDate": "2026-12-29T07:50:25+00:00",
@@ -305,27 +333,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "pubDate": "2026-12-29T03:48:40+00:00",
-      "description": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the ",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-      "pubDate": "2026-12-29T03:36:54+00:00",
-      "description": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of ",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-      "pubDate": "2026-12-29T03:18:00+00:00",
-      "description": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostl",
-      "source": "The Hacker News"
-    },
-    {
       "title": "Japan suspends some online services after My Number Portal breach",
       "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
       "pubDate": "2026-12-28T22:51:08+00:00",
@@ -345,13 +352,6 @@
       "pubDate": "2026-12-28T19:59:35+00:00",
       "description": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "University of Arizona delays classes after cyberattack",
-      "link": "https://therecord.media/arizona-cyberattack-university-ai",
-      "pubDate": "2026-12-28T19:15:00+00:00",
-      "description": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
-      "source": "The Record"
     },
     {
       "title": "Google is putting crypto-cracking guardrails on Gemini",
