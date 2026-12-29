@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-29T14:37:43.179044+00:00",
+  "updated": "2026-12-29T15:37:29.865982+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "pubDate": "2026-12-29T15:00:16+00:00",
+      "description": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "pubDate": "2026-12-29T14:43:10+00:00",
+      "description": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
       "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
@@ -81,7 +95,7 @@
       "source": "The Hacker News"
     },
     {
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
       "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
       "pubDate": "2026-12-29T12:03:05+00:00",
       "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog,",
@@ -337,20 +351,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "pubDate": "2026-12-28T15:45:22+00:00",
       "description": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "pubDate": "2026-12-28T15:23:54+00:00",
-      "description": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "pubDate": "2026-12-28T14:39:18+00:00",
-      "description": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
       "source": "BleepingComputer"
     },
     {
