@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-29T15:37:29.865982+00:00",
+  "updated": "2026-12-29T16:37:25.314508+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "pubDate": "2026-12-29T16:32:43+00:00",
+      "description": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Testing environment for two AI models penetrated by attacker, Google says",
+      "link": "https://therecord.media/google-gemini-cyberattack-ai",
+      "pubDate": "2026-12-29T15:45:00+00:00",
+      "description": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
+      "source": "The Record"
+    },
+    {
+      "title": "Hackers breached Citrix’s cloud service for managing work devices",
+      "link": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+      "pubDate": "2026-12-29T15:34:59+00:00",
+      "description": "The company says customers should assume their stored credentials, keys, and certificates are compromised, and replace them. The post Hackers breached Citrix’s cloud service for managing work devices appeared first on CyberScoop .",
+      "source": "CyberScoop"
+    },
     {
       "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
       "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
@@ -333,25 +354,11 @@
       "source": "The Record"
     },
     {
-      "title": "Cyberattack disrupts access to hundreds of scientific journals",
-      "link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
-      "pubDate": "2026-12-28T18:59:00+00:00",
-      "description": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
-      "source": "The Record"
-    },
-    {
       "title": "Google is putting crypto-cracking guardrails on Gemini",
       "link": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
       "pubDate": "2026-12-28T16:59:13+00:00",
       "description": "Google is restricting how its newest Gemini models can be used against the cryptography that protects most of the internet. The post Google is putting crypto-cracking guardrails on Gemini appeared first on CyberScoop .",
       "source": "CyberScoop"
-    },
-    {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "pubDate": "2026-12-28T15:45:22+00:00",
-      "description": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "source": "BleepingComputer"
     },
     {
       "title": "A Tour of Hacktivism in the United States",
@@ -568,13 +575,6 @@
       "link": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
       "pubDate": "2026-12-22T17:49:30+00:00",
       "description": "The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records. The post USPS confirms cyberattack after extortion group claims theft of customer, employee data appea",
-      "source": "CyberScoop"
-    },
-    {
-      "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
-      "link": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
-      "pubDate": "2026-12-22T17:06:17+00:00",
-      "description": "The MobileBackup zero-day may have been used in targeted attacks that leveraged spyware. The post Apple patches iPhone flaws, including one suspected in targeted attacks appeared first on CyberScoop .",
       "source": "CyberScoop"
     },
     {
