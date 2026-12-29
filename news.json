@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-29T10:40:07.493299+00:00",
+  "updated": "2026-12-29T11:36:07.159612+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "In 2027, the hardest part of remediation will be the fix itself",
+      "link": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
+      "pubDate": "2026-12-29T11:00:00+00:00",
+      "description": "AI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI model supply chains will pose the real challenge for security teams in 2027. The post In 2027, the hardest part of remediation will be the fix itself appeared first on CyberS",
+      "source": "CyberScoop"
+    },
+    {
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "pubDate": "2026-12-29T10:56:50+00:00",
+      "description": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "pubDate": "2026-12-29T10:50:00+00:00",
+      "description": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
     {
       "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
       "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
@@ -319,13 +340,6 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "pubDate": "2026-12-28T12:23:41+00:00",
-      "description": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
       "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
       "pubDate": "2026-12-28T12:15:22+00:00",
@@ -394,13 +408,6 @@
       "pubDate": "2026-12-28T05:00:31+00:00",
       "description": "Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others were left with a bill ",
       "source": "Help Net Security"
-    },
-    {
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-      "pubDate": "2026-12-25T12:33:46+00:00",
-      "description": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
-      "source": "SecurityWeek"
     },
     {
       "title": "Exposed servers reveal how AI agents are going after the US government",
@@ -561,13 +568,6 @@
       "link": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
       "pubDate": "2026-12-22T17:06:17+00:00",
       "description": "The MobileBackup zero-day may have been used in targeted attacks that leveraged spyware. The post Apple patches iPhone flaws, including one suspected in targeted attacks appeared first on CyberScoop .",
-      "source": "CyberScoop"
-    },
-    {
-      "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
-      "link": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
-      "pubDate": "2026-12-22T15:46:05+00:00",
-      "description": "The intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service. The post Ivanti takes ITSM cloud offline after automated attack using AI tools appeared first on CyberScoop .",
       "source": "CyberScoop"
     },
     {
