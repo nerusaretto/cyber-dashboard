@@ -1,8 +1,50 @@
 {
-  "updated": "2026-12-29T05:21:31.484193+00:00",
+  "updated": "2026-12-29T06:46:22.207378+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "AI is changing cybersecurity from the codebase to the factory floor",
+      "link": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+      "pubDate": "2026-12-29T06:30:18+00:00",
+      "description": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these sy",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+      "link": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
+      "pubDate": "2026-12-29T06:00:41+00:00",
+      "description": "Straja is a security app designed to detect phishing attempts and online fraud. It is available for iOS, iPadOS, and Android. The company also offers a Chrome extension and web-based scanning tools. I tested the iPhone app. Getting started The Home screen presents a checklist for running a first sec",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "13-Year-Old Linux Kernel Flaw Allows Hackers to Bypass IPv6 Firewall Restrictions",
+      "link": "https://cyberpress.org/13-year-old-linux-kernel-flaw/",
+      "pubDate": "2026-12-29T05:55:30+00:00",
+      "description": "A newly disclosed BunkerBuster on December 28, 2026, a Linux kernel packet-classification defect that can let remote attackers reach TCP services explicitly blocked by an IPv6 host firewall. Tracked as CVE-2026-157642, the flaw resides in Netfilter’s connection-tracking reassembly path. The kernel’s",
+      "source": "CyberPress"
+    },
+    {
+      "title": "GROWI Authentication Flaw Lets Suspended Users Reactivate Accounts Without Administrator Approval",
+      "link": "https://cyberpress.org/growi-authentication-flaw/",
+      "pubDate": "2026-12-29T05:50:38+00:00",
+      "description": "A broken access control defect in GROWI, the open-source enterprise wiki platform, lets restricted account holders reverse administrative enforcement and restore their own access. Tracked as CVE-2026-158844 with a CVSS score of 8.1 and published as GHSA-fv4h-6phg-fmv2, the High-severity issue affect",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Citrix Cloud Security Breach Exposes API Keys, Access Tokens and Customer Information",
+      "link": "https://cyberpress.org/citrix-cloud-security-breach/",
+      "pubDate": "2026-12-29T05:34:40+00:00",
+      "description": "An unidentified threat actor breached the production environment of the Citrix Endpoint Management (CEM) cloud service on December 24, 2026, exfiltrating customer data after weaponizing an unsafe reflection flaw in Apache Axis 1.4. Tracked as CVE-2026-90436, the defect enables unauthenticated remote",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Automation overtakes humans in responding to high-impact security incidents",
+      "link": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+      "pubDate": "2026-12-29T05:30:17+00:00",
+      "description": "The share of organizations where systems act automatically under human oversight during high-impact security incidents grew from 9% to 40% in a year, a survey of 302 U.S. cybersecurity leaders by threat intelligence company Anomali shows. Over the same period, humans went from holding primary decisi",
+      "source": "Help Net Security"
+    },
     {
       "title": "Microsoft Teams Introduces Weaponizable File Protection to Block Malicious Files in Chats",
       "link": "https://cyberpress.org/microsoft-teams-introduces-weaponizable-file/",
@@ -263,27 +305,6 @@
       "source": "CyberPress"
     },
     {
-      "title": "Hackers Use Fake Telegram Messages to Infect Windows PCs With Remote Access Malware",
-      "link": "https://cyberpress.org/fake-telegram-messages-spread-malware/",
-      "pubDate": "2026-12-28T08:24:51+00:00",
-      "description": "A phishing message sent over Telegram led to the installation of ValleyRAT on a Windows computer at an organization in Belarus. Kaspersky researchers spotted the attack in October 2026 and linked it to the Silver Fox threat group with medium confidence. The malware, also known as Winos 4.0, gives at",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Hide Android Spyware Inside Fake File Manager App to Steal SMS Verification Codes",
-      "link": "https://cyberpress.org/android-spyware-steals-otps/",
-      "pubDate": "2026-12-28T08:17:24+00:00",
-      "description": "Threat hunting uncovered Android spyware disguised as a File Manager app. The malicious installation package, named CoreServices.apk, contains a remote access trojan (RAT) that can read and send text messages. That access could expose one-time passwords (OTPs) sent by banks and other online services",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Vim Modeline Vulnerability Lets Hackers Execute Arbitrary OS Commands via Crafted Files",
-      "link": "https://cyberpress.org/vim-modeline-vulnerability/",
-      "pubDate": "2026-12-28T08:12:58+00:00",
-      "description": "The Vim project has patched a high-severity input validation flaw that allows a crafted text file to trigger arbitrary operating-system commands when opened in terminal Vim. Tracked as CVE-2026-160591, the issue affects versions before 9.2.1608 and carries a CVSS 4.0 score of 8.5. Vim published the ",
-      "source": "CyberPress"
-    },
-    {
       "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
       "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
       "pubDate": "2026-12-28T07:50:08+00:00",
@@ -445,13 +466,6 @@
       "source": "Help Net Security"
     },
     {
-      "title": "Mobile phishing on employee devices is up 380%",
-      "link": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
-      "pubDate": "2026-12-24T05:00:27+00:00",
-      "description": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company’s 2026 Global Mobile Threat Report puts the rise in phishing events detected o",
-      "source": "Help Net Security"
-    },
-    {
       "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
       "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
       "pubDate": "2026-12-23T22:51:14+00:00",
@@ -513,20 +527,6 @@
       "pubDate": "2026-12-23T10:00:00+00:00",
       "description": "Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack",
       "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
-      "pubDate": "2026-12-23T09:58:27+00:00",
-      "description": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecu",
-      "source": "Help Net Security"
-    },
-    {
-      "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
-      "pubDate": "2026-12-23T09:18:19+00:00",
-      "description": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it to their email, logi",
-      "source": "Help Net Security"
     },
     {
       "title": "Duke University and CMU Restrict Online Access After AI Attacks",
