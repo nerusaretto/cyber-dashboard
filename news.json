@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-29T09:40:46.796290+00:00",
+  "updated": "2026-12-29T10:40:07.493299+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "pubDate": "2026-12-29T10:25:43+00:00",
+      "description": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
     {
       "title": "Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access",
       "link": "https://cyberpress.org/halopsa-zero-day-vulnerability/",
@@ -429,13 +436,6 @@
       "pubDate": "2026-12-24T14:00:33+00:00",
       "description": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
       "source": "Dark Reading"
-    },
-    {
-      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-      "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-      "pubDate": "2026-12-24T12:34:14+00:00",
-      "description": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
     },
     {
       "title": "Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns",
