@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-29T13:50:24.400801+00:00",
+  "updated": "2026-12-29T14:37:43.179044+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "pubDate": "2026-12-29T14:30:00+00:00",
+      "description": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+      "source": "Dark Reading"
+    },
+    {
+      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+      "link": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+      "pubDate": "2026-12-29T14:00:00+00:00",
+      "description": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
+      "source": "Dark Reading"
+    },
     {
       "title": "Citrix says breach exposed customers’ device management credentials",
       "link": "https://therecord.media/citrix-cyberattack-breach-cloud",
@@ -541,13 +555,6 @@
       "pubDate": "2026-12-23T09:15:00+00:00",
       "description": "Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks",
       "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-      "pubDate": "2026-12-22T22:27:55+00:00",
-      "description": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
-      "source": "Dark Reading"
     },
     {
       "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
