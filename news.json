@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-30T16:14:14.130786+00:00",
+  "updated": "2026-12-30T17:10:47.334029+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "pubDate": "2026-12-30T16:31:42+00:00",
+      "description": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
       "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
@@ -345,13 +352,6 @@
       "pubDate": "2026-12-29T15:34:59+00:00",
       "description": "The company says customers should assume their stored credentials, keys, and certificates are compromised, and replace them. The post Hackers breached Citrix’s cloud service for managing work devices appeared first on CyberScoop .",
       "source": "CyberScoop"
-    },
-    {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "pubDate": "2026-12-29T15:00:16+00:00",
-      "description": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "source": "BleepingComputer"
     },
     {
       "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
