@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-30T10:35:22.751881+00:00",
+  "updated": "2026-12-30T11:29:59.724773+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Microsoft Warns iOS 27 Users of Defender Security Bypass Exposing Them to Phishing Websites",
+      "link": "https://cyberpress.org/microsoft-warns-ios-27-users/",
+      "pubDate": "2026-12-30T11:01:05+00:00",
+      "description": "Microsoft has issued an urgent advisory confirming that Apple’s iOS 27 can circumvent Microsoft Defender for Endpoint Web Protection, allowing blocklisted domains to load in the browser. Tracked as MC1603750, the advisory places phishing infrastructure, malicious hosts and organization-prohibited de",
+      "source": "CyberPress"
+    },
+    {
+      "title": "How AI can help federal cyber defenders outpace adversaries",
+      "link": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
+      "pubDate": "2026-12-30T11:00:00+00:00",
+      "description": "Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without unnecessarily shutting down critical government services. The post How AI can help federal cyber defenders outpace adversaries appeared first on Cybe",
+      "source": "CyberScoop"
+    },
+    {
+      "title": "13-Year-Old Linux Kernel Flaw Allows Hackers to Bypass IPv6 Firewall Restrictions",
+      "link": "https://cyberpress.org/13-year-old-linux-kernel-flaw-2/",
+      "pubDate": "2026-12-30T10:38:49+00:00",
+      "description": "A newly disclosed BunkerBuster on December 28, 2026, a Linux kernel packet-classification defect that can let remote attackers reach TCP services explicitly blocked by an IPv6 host firewall. Tracked as CVE-2026-157642, the flaw resides in Netfilter’s connection-tracking reassembly path. The kernel’s",
+      "source": "CyberPress"
+    },
     {
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
       "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
@@ -106,20 +127,6 @@
       "link": "https://cyberpress.org/critical-laravel-livewire-rce-vulnerability/",
       "pubDate": "2026-12-30T06:59:57+00:00",
       "description": "A critical unauthenticated remote code execution (RCE) flaw in the Livewire full-stack framework for Laravel allows remote attackers to run arbitrary PHP code on the underlying server. The defect is tracked as GHSA-cj62-77f8-5j8p, has no assigned CVE, and carries a Critical severity rating. It affec",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Researchers Reveal How ARTEX AI Hacking Tool Remembers Attacks and Targets Networks",
-      "link": "https://cyberpress.org/inside-artexs-attack-memory/",
-      "pubDate": "2026-12-30T06:54:55+00:00",
-      "description": "A source code analysis of the ARTEX AI hacking tool reveals how it keeps track of network activity across separate AI sessions. Rather than relying on one long conversation, ARTEX stores records of the systems it encounters, the actions it takes, and the results it gets. A new AI session can then pi",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Target AWS Cloud Secrets as Researchers Uncover AI Attack Server Network",
-      "link": "https://cyberpress.org/hackers-target-aws-secrets/",
-      "pubDate": "2026-12-30T06:47:07+00:00",
-      "description": "Elastic Threat Command has linked an intrusion targeting Amazon Web Services (AWS) secrets to a cluster of three servers hosted in Hong Kong. In its November 13, 2026 report, Elastic said one server used stolen credentials from eight identities across four AWS accounts. The activity spanned 16 days ",
       "source": "CyberPress"
     },
     {
@@ -547,13 +554,6 @@
       "link": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
       "pubDate": "2026-12-23T18:15:10+00:00",
       "description": "Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a \"cryptographic sprint\" toward post-quantum encryption. The post House leaders press financial industry on quantum-era encryption appeared first o",
-      "source": "CyberScoop"
-    },
-    {
-      "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
-      "link": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
-      "pubDate": "2026-12-23T16:55:31+00:00",
-      "description": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them. The post Palo Alto Networks to buy offensive AI security startup Terra Security appeared first on CyberScoop .",
       "source": "CyberScoop"
     },
     {
