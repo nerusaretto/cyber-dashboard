@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-30T19:23:23.045871+00:00",
-  "sources_ok": 10,
+  "updated": "2026-12-30T20:11:18.889675+00:00",
+  "sources_ok": 9,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Rhode Island cancels New Year court dates after cyberattack",
+      "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "pubDate": "2026-12-30T19:55:00+00:00",
+      "description": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+      "source": "The Record"
+    },
     {
       "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
       "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
@@ -60,13 +67,6 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
-      "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/",
-      "pubDate": "2026-12-30T13:51:05+00:00",
-      "description": "Ubiquiti has shipped firmware updates remediating ten security defects in UniFi OS, led by a session-isolation failure that enables remote, unauthenticated attackers to circumvent login controls and seize access to the host device. Tracked as CVE-2026-162357 and scored 9.0 under CVSS v3.1, the flaw ",
-      "source": "CyberPress"
-    },
-    {
       "title": "Slovakia confirms cyberattack on government systems",
       "link": "https://therecord.media/slovakia-cyberattack-government-office",
       "pubDate": "2026-12-30T13:15:00+00:00",
@@ -95,25 +95,11 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "RBI Orders Indian Banks to Conduct AI-Powered Cyberattack Simulations Amid Rising Security Threats",
-      "link": "https://cyberpress.org/rbi-orders-ai-powered-cyberattack-simulations/",
-      "pubDate": "2026-12-30T12:10:55+00:00",
-      "description": "The Reserve Bank of India (RBI) has directed banks to stress-test their defences against AI-enabled intrusion and fraud. The move shifts institutions from voluntary red teaming to mandated exercises with formal reporting obligations, placing adversarial resilience under direct supervisory scrutiny. ",
-      "source": "CyberPress"
-    },
-    {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
       "pubDate": "2026-12-30T11:42:48+00:00",
       "description": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and c",
       "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft Warns iOS 27 Users of Defender Security Bypass Exposing Them to Phishing Websites",
-      "link": "https://cyberpress.org/microsoft-warns-ios-27-users/",
-      "pubDate": "2026-12-30T11:01:05+00:00",
-      "description": "Microsoft has issued an urgent advisory confirming that Apple’s iOS 27 can circumvent Microsoft Defender for Endpoint Web Protection, allowing blocklisted domains to load in the browser. Tracked as MC1603750, the advisory places phishing infrastructure, malicious hosts and organization-prohibited de",
-      "source": "CyberPress"
     },
     {
       "title": "How AI can help federal cyber defenders outpace adversaries",
@@ -123,32 +109,11 @@
       "source": "CyberScoop"
     },
     {
-      "title": "13-Year-Old Linux Kernel Flaw Allows Hackers to Bypass IPv6 Firewall Restrictions",
-      "link": "https://cyberpress.org/13-year-old-linux-kernel-flaw-2/",
-      "pubDate": "2026-12-30T10:38:49+00:00",
-      "description": "A newly disclosed BunkerBuster on December 28, 2026, a Linux kernel packet-classification defect that can let remote attackers reach TCP services explicitly blocked by an IPv6 host firewall. Tracked as CVE-2026-157642, the flaw resides in Netfilter’s connection-tracking reassembly path. The kernel’s",
-      "source": "CyberPress"
-    },
-    {
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
       "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
       "pubDate": "2026-12-30T09:16:32+00:00",
       "description": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Thousands of iPhones Infected With P7 Malware Targeting Passwords and Crypto Wallets",
-      "link": "https://cyberpress.org/p7-malware-infects-iphones/",
-      "pubDate": "2026-12-30T09:15:38+00:00",
-      "description": "Thousands of iPhones across more than 90 countries and territories sent data to servers tied to the P7 malware campaign in late December. The stealer targets saved passwords, cryptocurrency wallet data and WeChat messages. Its latest version hides the addresses of servers that receive stolen data in",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Jio Payments Bank Confirms Cyber Incident at Vendor System, Reports Unauthorized Fund Transfers",
-      "link": "https://cyberpress.org/jio-payments-bank-confirms-cyber-incident/",
-      "pubDate": "2026-12-30T09:12:09+00:00",
-      "description": "Jio Financial Services has confirmed a cyber incident at its wholly owned subsidiary, Jio Payments Bank Limited, affecting a vendor system used to manage the Business Correspondence network. In a December 30 clarification to BSE and the National Stock Exchange, the company said the incident was iden",
-      "source": "CyberPress"
     },
     {
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
@@ -191,34 +156,6 @@
       "pubDate": "2026-12-30T07:23:20+00:00",
       "description": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
       "source": "SecurityWeek"
-    },
-    {
-      "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
-      "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
-      "pubDate": "2026-12-30T07:11:25+00:00",
-      "description": "PaperCut released NG/MF 26.0.8 and 25.0.15 on December 29, 2026, after receiving reports of targeted attacks against internet-facing print management servers. The vendor confirmed that attackers chained up to four security defects to achieve remote code execution on the Application Server. The incid",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Top 10 Best AI Code Security Tools in 2027",
-      "link": "https://cyberpress.org/ai-code-security-tools/",
-      "pubDate": "2026-12-30T07:05:09+00:00",
-      "description": "Software is being written faster than at any point in its history, and a growing share of it is written by machines. Coding agents produce working features in minutes, but “working” and “secure” are different properties. Studies of AI-generated code have repeatedly found injection flaws, weak authen",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Top 10 Best DevSecOps Tools in 2027",
-      "link": "https://cyberpress.org/devsecops-tools/",
-      "pubDate": "2026-12-30T07:04:21+00:00",
-      "description": "The idea behind DevSecOps is simple enough to fit on a sticker: find security problems where they are cheapest to fix, which is before the code ships. The execution has been anything but simple. A typical pipeline now runs static analysis, software composition analysis, secrets detection, infrastruc",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Top 10 Best Observability Tools in 2027",
-      "link": "https://cyberpress.org/observability-tools/",
-      "pubDate": "2026-12-30T07:03:00+00:00",
-      "description": "Monitoring tells you that something is wrong. Observability lets you ask why including questions nobody thought to prepare a dashboard for. In systems built from hundreds of services, serverless functions, and now AI agents calling large language models, that ability to interrogate behaviour from th",
-      "source": "CyberPress"
     },
     {
       "title": "Companies gave AI agents power they’re struggling to take back",
@@ -289,13 +226,6 @@
       "pubDate": "2026-12-29T20:36:45+00:00",
       "description": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-      "link": "https://therecord.media/playstation-privacy-policy-ai",
-      "pubDate": "2026-12-29T19:45:00+00:00",
-      "description": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
-      "source": "The Record"
     },
     {
       "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
