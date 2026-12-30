@@ -1,8 +1,57 @@
 {
-  "updated": "2026-12-30T05:42:16.538877+00:00",
-  "sources_ok": 9,
+  "updated": "2026-12-30T06:44:11.651588+00:00",
+  "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Hackers Breach Cybercrime Forum, Exposing 14,000 Accounts and Private Messages",
+      "link": "https://cyberpress.org/cybercrime-forum-breach/",
+      "pubDate": "2026-12-30T06:39:20+00:00",
+      "description": "A threat actor using the handle dlresv published a database dump from Voided on December 28, 2026, exposing 14,435 accounts and thousands of private messages. The archive contained 14,079 private message records, representing 10,402 unique messages sent between February 11, 2025, and December 27, 20",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Companies gave AI agents power they’re struggling to take back",
+      "link": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+      "pubDate": "2026-12-30T06:30:40+00:00",
+      "description": "AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke access, and intervene when something goes wrong. Studies show that agents can bypass security controls, misuse permissions, and carry out destructiv",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "New RPG Stealer Malware Poses as Chrome Updater to Steal Mac Passwords and Crypto Wallets",
+      "link": "https://cyberpress.org/rpg-stealer-targets-macs/",
+      "pubDate": "2026-12-30T06:16:27+00:00",
+      "description": "A new macOS threat called RPG Stealer that disguises itself as a Google Chrome updater. The malware targets saved passwords, browser cookies, Apple Keychain data and cryptocurrency wallets. It also gives attackers remote access to infected Macs, allowing them to run commands and use active browser s",
+      "source": "CyberPress"
+    },
+    {
+      "title": "14-Year-Old Linux Kernel Vulnerability Exposes IPv4 and IPv6 Servers to Remote Attacks",
+      "link": "https://cyberpress.org/14-year-old-linux-kernel-vulnerability-2/",
+      "pubDate": "2026-12-30T06:11:00+00:00",
+      "description": "A type confusion defect in the Linux TCP/IP stack, tracked as CVE-2026-157840 and nicknamed ConfusedTCP, lets a remote attacker corrupt kernel memory on default configurations. Researcher Juan Agustin Niccolini disclosed it on December 29, 2026. It carries a CVSS 3.1 score of 8.1, and it needs no ra",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Hide Banking Malware in Browser Extensions to Steal Passwords and OTP Codes",
+      "link": "https://cyberpress.org/malicious-extensions-steal-credentials/",
+      "pubDate": "2026-12-30T06:05:22+00:00",
+      "description": "A Windows malware campaign that installs a fake browser extension to steal login information, one-time passwords (OTPs), and session cookies. The extension poses as a generic viewer and comes with a separate remote access module. Researchers found that the campaign targets banking, investment, and p",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Phishers favor free services provided by Google and Cloudflare",
+      "link": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
+      "pubDate": "2026-12-30T06:00:33+00:00",
+      "description": "PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage services. Almost a third of phishing sits on free platforms (Source: PhishEye) Domains registered by a",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "Critical TP-Link Omada Controller RCE Vulnerability Allows Unauthenticated Attackers to Execute Remote Code",
+      "link": "https://cyberpress.org/tp-link-omada-controller-rce-vulnerability/",
+      "pubDate": "2026-12-30T06:00:22+00:00",
+      "description": "TP-Link has patched six security flaws in Omada Controller, led by CVE-2026-126502, a critical unsafe reflection defect that enables arbitrary code execution. The weakness carries a CVSS v4.0 score of 9.3, with a vector indicating network-based, low-complexity exploitation requiring neither privileg",
+      "source": "CyberPress"
+    },
     {
       "title": "Hottest cybersecurity open-source tools of the month: December 2026",
       "link": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
@@ -16,6 +65,13 @@
       "pubDate": "2026-12-30T05:18:45+00:00",
       "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are ",
       "source": "The Hacker News"
+    },
+    {
+      "title": "Critical 26-Year-Old glibc Vulnerability Allows Linux Users to Gain Root Access Without a Password",
+      "link": "https://cyberpress.org/26-year-old-glibc-vulnerability/",
+      "pubDate": "2026-12-30T05:09:28+00:00",
+      "description": "A local privilege escalation (LPE) in the GNU C Library (glibc) lets an unprivileged Linux user obtain a root shell before any password prompt appears. Tracked as CVE-2026-136270, the defect chains unsanitized environment-variable handling, a UTF-7 transcoding error and a format-string condition tha",
+      "source": "CyberPress"
     },
     {
       "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
@@ -93,6 +149,13 @@
       "pubDate": "2026-12-29T17:34:19+00:00",
       "description": "As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data. The post Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices appeared first on CyberScoop .",
       "source": "CyberScoop"
+    },
+    {
+      "title": "Google Confirms Hacker Stole Gemini 4 AI Code Using Employee Credential",
+      "link": "https://cyberpress.org/google-confirms-hacker-stole-gemini-4-ai-code-using-employee-credential/",
+      "pubDate": "2026-12-29T17:22:53+00:00",
+      "description": "Google has confirmed that an outside attacker stole code from two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, in a breach over the Christmas holiday. The intruder exploited a weakness tied to an employee credential to enter a cloud testing environment on December 24 and 25, 2026. Google",
+      "source": "CyberPress"
     },
     {
       "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
@@ -228,6 +291,13 @@
       "source": "The Hacker News"
     },
     {
+      "title": "Critical SonicWall SMA 1000 Vulnerability Allows Unauthenticated Attackers to Bypass Authentication",
+      "link": "https://cyberpress.org/sonicwall-sma-1000-vulnerability/",
+      "pubDate": "2026-12-29T11:50:41+00:00",
+      "description": "A newly released emergency platform hotfix addresses CVE-2026-152654, a critical authentication bypass flaw in the management console REST API of SMA 1000 Series secure access gateways. Classified as CWE-288 (authentication bypass using an alternate path or channel), the defect carries a CVSS score ",
+      "source": "CyberPress"
+    },
+    {
       "title": "In 2027, the hardest part of remediation will be the fix itself",
       "link": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
       "pubDate": "2026-12-29T11:00:00+00:00",
@@ -256,11 +326,25 @@
       "source": "SecurityWeek"
     },
     {
+      "title": "Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access",
+      "link": "https://cyberpress.org/halopsa-zero-day-vulnerability/",
+      "pubDate": "2026-12-29T09:18:26+00:00",
+      "description": "Halo confirmed active exploitation of a critical zero-day in unpatched, self-hosted HaloPSA installations on December 28, 2026, one day after the public release of Halo2Shell. The pre-authentication remote code execution chain reached NT AUTHORITY\\SYSTEM in testing, but Halo did not establish that a",
+      "source": "CyberPress"
+    },
+    {
       "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
       "pubDate": "2026-12-29T09:16:32+00:00",
       "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "ByteDance UI-TARS AI Agent Flaw Allows Unauthenticated Remote Code Execution",
+      "link": "https://cyberpress.org/bytedance-ui-tars-ai-agent-flaw/",
+      "pubDate": "2026-12-29T09:06:15+00:00",
+      "description": "A critical pre-authentication command injection condition in ByteDance’s open-source UI-TARS-desktop project is now under active attack. Pluto Security researchers disclosed it on December 28, 2026. It is tracked as CVE-2026-81735 and scored CVSS 3.1 10.0. CISA’s KEV catalog did not list it as of th",
+      "source": "CyberPress"
     },
     {
       "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
@@ -379,20 +463,6 @@
       "link": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
       "pubDate": "2026-12-28T06:30:17+00:00",
       "description": "Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account’s IAM policies, ranks each risky grant by severity, and pairs every finding with the least-privilege",
-      "source": "Help Net Security"
-    },
-    {
-      "title": "Companies give AI agents human-level access, often without a key security control",
-      "link": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
-      "pubDate": "2026-12-28T06:00:46+00:00",
-      "description": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold",
-      "source": "Help Net Security"
-    },
-    {
-      "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
-      "link": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
-      "pubDate": "2026-12-28T05:30:31+00:00",
-      "description": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybers",
       "source": "Help Net Security"
     },
     {
