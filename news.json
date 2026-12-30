@@ -1,8 +1,71 @@
 {
-  "updated": "2026-12-30T06:44:11.651588+00:00",
+  "updated": "2026-12-30T07:55:25.321989+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "pubDate": "2026-12-30T07:23:20+00:00",
+      "description": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
+      "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
+      "pubDate": "2026-12-30T07:11:25+00:00",
+      "description": "PaperCut released NG/MF 26.0.8 and 25.0.15 on December 29, 2026, after receiving reports of targeted attacks against internet-facing print management servers. The vendor confirmed that attackers chained up to four security defects to achieve remote code execution on the Application Server. The incid",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Top 10 Best AI Code Security Tools in 2027",
+      "link": "https://cyberpress.org/ai-code-security-tools/",
+      "pubDate": "2026-12-30T07:05:09+00:00",
+      "description": "Software is being written faster than at any point in its history, and a growing share of it is written by machines. Coding agents produce working features in minutes, but “working” and “secure” are different properties. Studies of AI-generated code have repeatedly found injection flaws, weak authen",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Top 10 Best DevSecOps Tools in 2027",
+      "link": "https://cyberpress.org/devsecops-tools/",
+      "pubDate": "2026-12-30T07:04:21+00:00",
+      "description": "The idea behind DevSecOps is simple enough to fit on a sticker: find security problems where they are cheapest to fix, which is before the code ships. The execution has been anything but simple. A typical pipeline now runs static analysis, software composition analysis, secrets detection, infrastruc",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Top 10 Best Observability Tools in 2027",
+      "link": "https://cyberpress.org/observability-tools/",
+      "pubDate": "2026-12-30T07:03:00+00:00",
+      "description": "Monitoring tells you that something is wrong. Observability lets you ask why including questions nobody thought to prepare a dashboard for. In systems built from hundreds of services, serverless functions, and now AI agents calling large language models, that ability to interrogate behaviour from th",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Top 10 Best AI Incident Response and Auto-Remediation Tools in 2027",
+      "link": "https://cyberpress.org/ai-incident-response-and-auto-remediation-tools/",
+      "pubDate": "2026-12-30T07:01:39+00:00",
+      "description": "At three in the morning an alert fires. An engineer wakes, opens a laptop, joins a channel, and spends the first twenty minutes working out what is broken and who else needs to be there. That opening stretch detection to understanding has always consumed most of an incident’s duration, and it is pre",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Critical Laravel Livewire RCE Vulnerability Lets Hackers Execute PHP Code Without Authentication",
+      "link": "https://cyberpress.org/critical-laravel-livewire-rce-vulnerability/",
+      "pubDate": "2026-12-30T06:59:57+00:00",
+      "description": "A critical unauthenticated remote code execution (RCE) flaw in the Livewire full-stack framework for Laravel allows remote attackers to run arbitrary PHP code on the underlying server. The defect is tracked as GHSA-cj62-77f8-5j8p, has no assigned CVE, and carries a Critical severity rating. It affec",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Researchers Reveal How ARTEX AI Hacking Tool Remembers Attacks and Targets Networks",
+      "link": "https://cyberpress.org/inside-artexs-attack-memory/",
+      "pubDate": "2026-12-30T06:54:55+00:00",
+      "description": "A source code analysis of the ARTEX AI hacking tool reveals how it keeps track of network activity across separate AI sessions. Rather than relying on one long conversation, ARTEX stores records of the systems it encounters, the actions it takes, and the results it gets. A new AI session can then pi",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Target AWS Cloud Secrets as Researchers Uncover AI Attack Server Network",
+      "link": "https://cyberpress.org/hackers-target-aws-secrets/",
+      "pubDate": "2026-12-30T06:47:07+00:00",
+      "description": "Elastic Threat Command has linked an intrusion targeting Amazon Web Services (AWS) secrets to a cluster of three servers hosted in Hong Kong. In its November 13, 2026 report, Elastic said one server used stolen credentials from eight identities across four AWS accounts. The activity spanned 16 days ",
+      "source": "CyberPress"
+    },
     {
       "title": "Hackers Breach Cybercrime Forum, Exposing 14,000 Accounts and Private Messages",
       "link": "https://cyberpress.org/cybercrime-forum-breach/",
@@ -25,32 +88,11 @@
       "source": "CyberPress"
     },
     {
-      "title": "14-Year-Old Linux Kernel Vulnerability Exposes IPv4 and IPv6 Servers to Remote Attacks",
-      "link": "https://cyberpress.org/14-year-old-linux-kernel-vulnerability-2/",
-      "pubDate": "2026-12-30T06:11:00+00:00",
-      "description": "A type confusion defect in the Linux TCP/IP stack, tracked as CVE-2026-157840 and nicknamed ConfusedTCP, lets a remote attacker corrupt kernel memory on default configurations. Researcher Juan Agustin Niccolini disclosed it on December 29, 2026. It carries a CVSS 3.1 score of 8.1, and it needs no ra",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Hide Banking Malware in Browser Extensions to Steal Passwords and OTP Codes",
-      "link": "https://cyberpress.org/malicious-extensions-steal-credentials/",
-      "pubDate": "2026-12-30T06:05:22+00:00",
-      "description": "A Windows malware campaign that installs a fake browser extension to steal login information, one-time passwords (OTPs), and session cookies. The extension poses as a generic viewer and comes with a separate remote access module. Researchers found that the campaign targets banking, investment, and p",
-      "source": "CyberPress"
-    },
-    {
       "title": "Phishers favor free services provided by Google and Cloudflare",
       "link": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
       "pubDate": "2026-12-30T06:00:33+00:00",
       "description": "PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage services. Almost a third of phishing sits on free platforms (Source: PhishEye) Domains registered by a",
       "source": "Help Net Security"
-    },
-    {
-      "title": "Critical TP-Link Omada Controller RCE Vulnerability Allows Unauthenticated Attackers to Execute Remote Code",
-      "link": "https://cyberpress.org/tp-link-omada-controller-rce-vulnerability/",
-      "pubDate": "2026-12-30T06:00:22+00:00",
-      "description": "TP-Link has patched six security flaws in Omada Controller, led by CVE-2026-126502, a critical unsafe reflection defect that enables arbitrary code execution. The weakness carries a CVSS v4.0 score of 9.3, with a vector indicating network-based, low-complexity exploitation requiring neither privileg",
-      "source": "CyberPress"
     },
     {
       "title": "Hottest cybersecurity open-source tools of the month: December 2026",
@@ -65,13 +107,6 @@
       "pubDate": "2026-12-30T05:18:45+00:00",
       "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are ",
       "source": "The Hacker News"
-    },
-    {
-      "title": "Critical 26-Year-Old glibc Vulnerability Allows Linux Users to Gain Root Access Without a Password",
-      "link": "https://cyberpress.org/26-year-old-glibc-vulnerability/",
-      "pubDate": "2026-12-30T05:09:28+00:00",
-      "description": "A local privilege escalation (LPE) in the GNU C Library (glibc) lets an unprivileged Linux user obtain a root shell before any password prompt appears. Tracked as CVE-2026-136270, the defect chains unsanitized environment-variable handling, a UTF-7 transcoding error and a format-string condition tha",
-      "source": "CyberPress"
     },
     {
       "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
@@ -149,13 +184,6 @@
       "pubDate": "2026-12-29T17:34:19+00:00",
       "description": "As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data. The post Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices appeared first on CyberScoop .",
       "source": "CyberScoop"
-    },
-    {
-      "title": "Google Confirms Hacker Stole Gemini 4 AI Code Using Employee Credential",
-      "link": "https://cyberpress.org/google-confirms-hacker-stole-gemini-4-ai-code-using-employee-credential/",
-      "pubDate": "2026-12-29T17:22:53+00:00",
-      "description": "Google has confirmed that an outside attacker stole code from two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, in a breach over the Christmas holiday. The intruder exploited a weakness tied to an employee credential to enter a cloud testing environment on December 24 and 25, 2026. Google",
-      "source": "CyberPress"
     },
     {
       "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
@@ -291,13 +319,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Critical SonicWall SMA 1000 Vulnerability Allows Unauthenticated Attackers to Bypass Authentication",
-      "link": "https://cyberpress.org/sonicwall-sma-1000-vulnerability/",
-      "pubDate": "2026-12-29T11:50:41+00:00",
-      "description": "A newly released emergency platform hotfix addresses CVE-2026-152654, a critical authentication bypass flaw in the management console REST API of SMA 1000 Series secure access gateways. Classified as CWE-288 (authentication bypass using an alternate path or channel), the defect carries a CVSS score ",
-      "source": "CyberPress"
-    },
-    {
       "title": "In 2027, the hardest part of remediation will be the fix itself",
       "link": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
       "pubDate": "2026-12-29T11:00:00+00:00",
@@ -326,25 +347,11 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access",
-      "link": "https://cyberpress.org/halopsa-zero-day-vulnerability/",
-      "pubDate": "2026-12-29T09:18:26+00:00",
-      "description": "Halo confirmed active exploitation of a critical zero-day in unpatched, self-hosted HaloPSA installations on December 28, 2026, one day after the public release of Halo2Shell. The pre-authentication remote code execution chain reached NT AUTHORITY\\SYSTEM in testing, but Halo did not establish that a",
-      "source": "CyberPress"
-    },
-    {
       "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
       "pubDate": "2026-12-29T09:16:32+00:00",
       "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "ByteDance UI-TARS AI Agent Flaw Allows Unauthenticated Remote Code Execution",
-      "link": "https://cyberpress.org/bytedance-ui-tars-ai-agent-flaw/",
-      "pubDate": "2026-12-29T09:06:15+00:00",
-      "description": "A critical pre-authentication command injection condition in ByteDance’s open-source UI-TARS-desktop project is now under active attack. Pluto Security researchers disclosed it on December 28, 2026. It is tracked as CVE-2026-81735 and scored CVSS 3.1 10.0. CISA’s KEV catalog did not list it as of th",
-      "source": "CyberPress"
     },
     {
       "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
@@ -449,13 +456,6 @@
       "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
       "pubDate": "2026-12-28T09:57:23+00:00",
       "description": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-      "pubDate": "2026-12-28T09:04:53+00:00",
-      "description": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
       "source": "SecurityWeek"
     },
     {
