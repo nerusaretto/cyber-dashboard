@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-30T18:03:30.665826+00:00",
+  "updated": "2026-12-30T19:23:23.045871+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+      "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+      "pubDate": "2026-12-30T18:30:00+00:00",
+      "description": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+      "source": "The Record"
+    },
     {
       "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
       "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
@@ -317,13 +324,6 @@
       "pubDate": "2026-12-29T17:34:19+00:00",
       "description": "As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data. The post Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices appeared first on CyberScoop .",
       "source": "CyberScoop"
-    },
-    {
-      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-      "link": "https://therecord.media/starlink-hack-vienna-students",
-      "pubDate": "2026-12-29T16:45:00+00:00",
-      "description": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
-      "source": "The Record"
     },
     {
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
