@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-30T04:43:14.303287+00:00",
+  "updated": "2026-12-30T05:42:16.538877+00:00",
   "sources_ok": 9,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Hottest cybersecurity open-source tools of the month: December 2026",
+      "link": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
+      "pubDate": "2026-12-30T05:30:31+00:00",
+      "description": "Presented here is a curated selection of noteworthy open-source cybersecurity solutions that have drawn recognition for their ability to enhance security postures across diverse settings. Issuerd: An open-source, OpenID-certified alternative to Keycloak Issuerd, an open-source identity and login ser",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "pubDate": "2026-12-30T05:18:45+00:00",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are ",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
+      "link": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+      "pubDate": "2026-12-30T05:00:04+00:00",
+      "description": "Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet ",
+      "source": "Help Net Security"
+    },
     {
       "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
       "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
@@ -305,13 +326,6 @@
       "source": "Help Net Security"
     },
     {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "pubDate": "2026-12-29T04:18:04+00:00",
-      "description": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instan",
-      "source": "The Hacker News"
-    },
-    {
       "title": "Japan suspends some online services after My Number Portal breach",
       "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
       "pubDate": "2026-12-28T22:51:08+00:00",
@@ -382,13 +396,6 @@
       "source": "Help Net Security"
     },
     {
-      "title": "The old data you delete today could be what AI needs tomorrow",
-      "link": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
-      "pubDate": "2026-12-28T05:00:31+00:00",
-      "description": "Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others were left with a bill ",
-      "source": "Help Net Security"
-    },
-    {
       "title": "Exposed servers reveal how AI agents are going after the US government",
       "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
       "pubDate": "2026-12-24T18:55:23+00:00",
@@ -443,13 +450,6 @@
       "pubDate": "2026-12-24T09:00:00+00:00",
       "description": "A fake Adobe page checked its own code before sending people to a bogus Microsoft login",
       "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "Cybercriminals find new ways to weaponize AI in Android malware",
-      "link": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
-      "pubDate": "2026-12-24T06:00:09+00:00",
-      "description": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infr",
-      "source": "Help Net Security"
     },
     {
       "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
