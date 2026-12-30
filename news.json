@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-30T17:10:47.334029+00:00",
+  "updated": "2026-12-30T18:03:30.665826+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "pubDate": "2026-12-30T17:34:33+00:00",
+      "description": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
     {
       "title": "Princess Cruises phishing emails use real customer booking data",
       "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
@@ -407,13 +414,6 @@
       "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
       "pubDate": "2026-12-29T10:25:43+00:00",
       "description": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-      "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-      "pubDate": "2026-12-29T08:42:00+00:00",
-      "description": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
       "source": "SecurityWeek"
     },
     {
