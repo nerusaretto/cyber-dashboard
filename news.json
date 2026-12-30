@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-30T13:28:22.248145+00:00",
-  "sources_ok": 10,
+  "updated": "2026-12-30T14:21:43.012559+00:00",
+  "sources_ok": 9,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+      "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+      "pubDate": "2026-12-30T14:00:00+00:00",
+      "description": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+      "source": "Dark Reading"
+    },
+    {
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "pubDate": "2026-12-30T13:58:29+00:00",
+      "description": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "Slovakia confirms cyberattack on government systems",
       "link": "https://therecord.media/slovakia-cyberattack-government-office",
@@ -32,25 +46,11 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "RBI Orders Indian Banks to Conduct AI-Powered Cyberattack Simulations Amid Rising Security Threats",
-      "link": "https://cyberpress.org/rbi-orders-ai-powered-cyberattack-simulations/",
-      "pubDate": "2026-12-30T12:10:55+00:00",
-      "description": "The Reserve Bank of India (RBI) has directed banks to stress-test their defences against AI-enabled intrusion and fraud. The move shifts institutions from voluntary red teaming to mandated exercises with formal reporting obligations, placing adversarial resilience under direct supervisory scrutiny. ",
-      "source": "CyberPress"
-    },
-    {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
       "pubDate": "2026-12-30T11:42:48+00:00",
       "description": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and c",
       "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft Warns iOS 27 Users of Defender Security Bypass Exposing Them to Phishing Websites",
-      "link": "https://cyberpress.org/microsoft-warns-ios-27-users/",
-      "pubDate": "2026-12-30T11:01:05+00:00",
-      "description": "Microsoft has issued an urgent advisory confirming that Apple’s iOS 27 can circumvent Microsoft Defender for Endpoint Web Protection, allowing blocklisted domains to load in the browser. Tracked as MC1603750, the advisory places phishing infrastructure, malicious hosts and organization-prohibited de",
-      "source": "CyberPress"
     },
     {
       "title": "How AI can help federal cyber defenders outpace adversaries",
@@ -60,32 +60,11 @@
       "source": "CyberScoop"
     },
     {
-      "title": "13-Year-Old Linux Kernel Flaw Allows Hackers to Bypass IPv6 Firewall Restrictions",
-      "link": "https://cyberpress.org/13-year-old-linux-kernel-flaw-2/",
-      "pubDate": "2026-12-30T10:38:49+00:00",
-      "description": "A newly disclosed BunkerBuster on December 28, 2026, a Linux kernel packet-classification defect that can let remote attackers reach TCP services explicitly blocked by an IPv6 host firewall. Tracked as CVE-2026-157642, the flaw resides in Netfilter’s connection-tracking reassembly path. The kernel’s",
-      "source": "CyberPress"
-    },
-    {
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
       "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
       "pubDate": "2026-12-30T09:16:32+00:00",
       "description": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Thousands of iPhones Infected With P7 Malware Targeting Passwords and Crypto Wallets",
-      "link": "https://cyberpress.org/p7-malware-infects-iphones/",
-      "pubDate": "2026-12-30T09:15:38+00:00",
-      "description": "Thousands of iPhones across more than 90 countries and territories sent data to servers tied to the P7 malware campaign in late December. The stealer targets saved passwords, cryptocurrency wallet data and WeChat messages. Its latest version hides the addresses of servers that receive stolen data in",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Jio Payments Bank Confirms Cyber Incident at Vendor System, Reports Unauthorized Fund Transfers",
-      "link": "https://cyberpress.org/jio-payments-bank-confirms-cyber-incident/",
-      "pubDate": "2026-12-30T09:12:09+00:00",
-      "description": "Jio Financial Services has confirmed a cyber incident at its wholly owned subsidiary, Jio Payments Bank Limited, affecting a vendor system used to manage the Business Correspondence network. In a December 30 clarification to BSE and the National Stock Exchange, the company said the incident was iden",
-      "source": "CyberPress"
     },
     {
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
@@ -128,41 +107,6 @@
       "pubDate": "2026-12-30T07:23:20+00:00",
       "description": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
       "source": "SecurityWeek"
-    },
-    {
-      "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
-      "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
-      "pubDate": "2026-12-30T07:11:25+00:00",
-      "description": "PaperCut released NG/MF 26.0.8 and 25.0.15 on December 29, 2026, after receiving reports of targeted attacks against internet-facing print management servers. The vendor confirmed that attackers chained up to four security defects to achieve remote code execution on the Application Server. The incid",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Top 10 Best AI Code Security Tools in 2027",
-      "link": "https://cyberpress.org/ai-code-security-tools/",
-      "pubDate": "2026-12-30T07:05:09+00:00",
-      "description": "Software is being written faster than at any point in its history, and a growing share of it is written by machines. Coding agents produce working features in minutes, but “working” and “secure” are different properties. Studies of AI-generated code have repeatedly found injection flaws, weak authen",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Top 10 Best DevSecOps Tools in 2027",
-      "link": "https://cyberpress.org/devsecops-tools/",
-      "pubDate": "2026-12-30T07:04:21+00:00",
-      "description": "The idea behind DevSecOps is simple enough to fit on a sticker: find security problems where they are cheapest to fix, which is before the code ships. The execution has been anything but simple. A typical pipeline now runs static analysis, software composition analysis, secrets detection, infrastruc",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Top 10 Best Observability Tools in 2027",
-      "link": "https://cyberpress.org/observability-tools/",
-      "pubDate": "2026-12-30T07:03:00+00:00",
-      "description": "Monitoring tells you that something is wrong. Observability lets you ask why including questions nobody thought to prepare a dashboard for. In systems built from hundreds of services, serverless functions, and now AI agents calling large language models, that ability to interrogate behaviour from th",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Top 10 Best AI Incident Response and Auto-Remediation Tools in 2027",
-      "link": "https://cyberpress.org/ai-incident-response-and-auto-remediation-tools/",
-      "pubDate": "2026-12-30T07:01:39+00:00",
-      "description": "At three in the morning an alert fires. An engineer wakes, opens a laptop, joins a channel, and spends the first twenty minutes working out what is broken and who else needs to be there. That opening stretch detection to understanding has always consumed most of an incident’s duration, and it is pre",
-      "source": "CyberPress"
     },
     {
       "title": "Companies gave AI agents power they’re struggling to take back",
@@ -368,13 +312,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "pubDate": "2026-12-29T12:28:42+00:00",
-      "description": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "A Defensive Framework to Mitigate Agentic Attacks",
       "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "pubDate": "2026-12-29T12:15:11+00:00",
@@ -540,13 +477,6 @@
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
       "pubDate": "2026-12-23T20:00:16+00:00",
       "description": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
-      "source": "Dark Reading"
-    },
-    {
-      "title": "Healthcare Gets New AI-Focused Playbooks",
-      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
-      "pubDate": "2026-12-23T18:49:38+00:00",
-      "description": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
       "source": "Dark Reading"
     },
     {
