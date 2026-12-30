@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-30T07:55:25.321989+00:00",
+  "updated": "2026-12-30T08:42:58.589191+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "pubDate": "2026-12-30T08:22:42+00:00",
+      "description": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "pubDate": "2026-12-30T08:14:11+00:00",
+      "description": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "pubDate": "2026-12-30T07:57:59+00:00",
+      "description": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal pass",
+      "source": "The Hacker News"
+    },
     {
       "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
       "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
@@ -375,13 +396,6 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "pubDate": "2026-12-29T07:50:25+00:00",
-      "description": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could all",
-      "source": "The Hacker News"
-    },
-    {
       "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
       "link": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
       "pubDate": "2026-12-29T07:00:55+00:00",
@@ -417,13 +431,6 @@
       "source": "Help Net Security"
     },
     {
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "pubDate": "2026-12-28T22:51:08+00:00",
-      "description": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "Google is putting crypto-cracking guardrails on Gemini",
       "link": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
       "pubDate": "2026-12-28T16:59:13+00:00",
@@ -449,13 +456,6 @@
       "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
       "pubDate": "2026-12-28T12:15:22+00:00",
       "description": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-      "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-      "pubDate": "2026-12-28T09:57:23+00:00",
-      "description": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
       "source": "SecurityWeek"
     },
     {
