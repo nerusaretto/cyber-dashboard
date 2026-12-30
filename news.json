@@ -1,8 +1,43 @@
 {
-  "updated": "2026-12-30T08:42:58.589191+00:00",
+  "updated": "2026-12-30T09:39:00.073503+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "pubDate": "2026-12-30T09:16:32+00:00",
+      "description": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Thousands of iPhones Infected With P7 Malware Targeting Passwords and Crypto Wallets",
+      "link": "https://cyberpress.org/p7-malware-infects-iphones/",
+      "pubDate": "2026-12-30T09:15:38+00:00",
+      "description": "Thousands of iPhones across more than 90 countries and territories sent data to servers tied to the P7 malware campaign in late December. The stealer targets saved passwords, cryptocurrency wallet data and WeChat messages. Its latest version hides the addresses of servers that receive stolen data in",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Jio Payments Bank Confirms Cyber Incident at Vendor System, Reports Unauthorized Fund Transfers",
+      "link": "https://cyberpress.org/jio-payments-bank-confirms-cyber-incident/",
+      "pubDate": "2026-12-30T09:12:09+00:00",
+      "description": "Jio Financial Services has confirmed a cyber incident at its wholly owned subsidiary, Jio Payments Bank Limited, affecting a vendor system used to manage the Business Correspondence network. In a December 30 clarification to BSE and the National Stock Exchange, the company said the incident was iden",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "pubDate": "2026-12-30T09:06:43+00:00",
+      "description": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "pubDate": "2026-12-30T09:03:21+00:00",
+      "description": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
     {
       "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
       "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
@@ -88,25 +123,11 @@
       "source": "CyberPress"
     },
     {
-      "title": "Hackers Breach Cybercrime Forum, Exposing 14,000 Accounts and Private Messages",
-      "link": "https://cyberpress.org/cybercrime-forum-breach/",
-      "pubDate": "2026-12-30T06:39:20+00:00",
-      "description": "A threat actor using the handle dlresv published a database dump from Voided on December 28, 2026, exposing 14,435 accounts and thousands of private messages. The archive contained 14,079 private message records, representing 10,402 unique messages sent between February 11, 2025, and December 27, 20",
-      "source": "CyberPress"
-    },
-    {
       "title": "Companies gave AI agents power they’re struggling to take back",
       "link": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
       "pubDate": "2026-12-30T06:30:40+00:00",
       "description": "AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke access, and intervene when something goes wrong. Studies show that agents can bypass security controls, misuse permissions, and carry out destructiv",
       "source": "Help Net Security"
-    },
-    {
-      "title": "New RPG Stealer Malware Poses as Chrome Updater to Steal Mac Passwords and Crypto Wallets",
-      "link": "https://cyberpress.org/rpg-stealer-targets-macs/",
-      "pubDate": "2026-12-30T06:16:27+00:00",
-      "description": "A new macOS threat called RPG Stealer that disguises itself as a Google Chrome updater. The malware targets saved passwords, browser cookies, Apple Keychain data and cryptocurrency wallets. It also gives attackers remote access to infected Macs, allowing them to run commands and use active browser s",
-      "source": "CyberPress"
     },
     {
       "title": "Phishers favor free services provided by Google and Cloudflare",
@@ -382,20 +403,6 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-      "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-      "pubDate": "2026-12-29T08:22:46+00:00",
-      "description": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "pubDate": "2026-12-29T08:14:58+00:00",
-      "description": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
       "link": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
       "pubDate": "2026-12-29T07:00:55+00:00",
@@ -450,13 +457,6 @@
       "pubDate": "2026-12-28T14:00:00+00:00",
       "description": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
       "source": "Dark Reading"
-    },
-    {
-      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-      "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-      "pubDate": "2026-12-28T12:15:22+00:00",
-      "description": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
     },
     {
       "title": "Free open-source scanner finds AWS roles that can make themselves admin",
