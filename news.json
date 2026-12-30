@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-30T02:39:18.281236+00:00",
+  "updated": "2026-12-30T03:41:15.271118+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "pubDate": "2026-12-30T02:38:42+00:00",
+      "description": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the int",
+      "source": "The Hacker News"
+    },
     {
       "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
       "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
@@ -372,13 +379,6 @@
       "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
       "pubDate": "2026-12-29T04:18:04+00:00",
       "description": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instan",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "pubDate": "2026-12-29T04:07:44+00:00",
-      "description": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence ",
       "source": "The Hacker News"
     },
     {
