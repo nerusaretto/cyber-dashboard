@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-30T11:29:59.724773+00:00",
+  "updated": "2026-12-30T12:08:23.285366+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "pubDate": "2026-12-30T11:42:48+00:00",
+      "description": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and c",
+      "source": "The Hacker News"
+    },
     {
       "title": "Microsoft Warns iOS 27 Users of Defender Security Bypass Exposing Them to Phishing Websites",
       "link": "https://cyberpress.org/microsoft-warns-ios-27-users/",
@@ -358,13 +365,6 @@
       "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "pubDate": "2026-12-29T12:15:11+00:00",
       "description": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "pubDate": "2026-12-29T12:03:05+00:00",
-      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog,",
       "source": "The Hacker News"
     },
     {
