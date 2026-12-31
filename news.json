@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-31T14:40:53.683248+00:00",
-  "sources_ok": 10,
+  "updated": "2026-12-31T15:37:30.775751+00:00",
+  "sources_ok": 9,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "pubDate": "2026-12-31T14:45:30+00:00",
+      "description": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "pubDate": "2026-12-31T14:37:00+00:00",
+      "description": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+      "source": "The Record"
+    },
     {
       "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
       "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
@@ -32,13 +46,6 @@
       "source": "Dark Reading"
     },
     {
-      "title": "GitHub Actions Security Flaw Could Let Hackers Compromise CI/CD Workflows",
-      "link": "https://cyberpress.org/github-actions-security-flaw/",
-      "pubDate": "2026-12-31T13:21:48+00:00",
-      "description": "GitHub patched a security flaw that could have allowed attackers to compromise certain GitHub Actions workflows, temporarily reducing service availability while engineers contained the issue and deployed a fix. Chief Technology Officer Vladimir Fedorov said patching was complete and Actions had retu",
-      "source": "CyberPress"
-    },
-    {
       "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
       "link": "https://therecord.media/spain-football-rfef-cyberattack",
       "pubDate": "2026-12-31T13:15:00+00:00",
@@ -46,53 +53,11 @@
       "source": "The Record"
     },
     {
-      "title": "ScyllaDB Third-Party Security Breach Exposes Cryptocurrency Exchange Customer Transaction Data",
-      "link": "https://cyberpress.org/scylladb-third-party-security-breach/",
-      "pubDate": "2026-12-31T12:57:39+00:00",
-      "description": "Crypto.com has warned that a supply-chain intrusion at its database provider ScyllaDB may have exposed transaction records of its Exchange customers. The exchange said it has contacted every potentially affected user and that customer funds were never at risk. ScyllaDB notified Crypto.com of the com",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Anthropic’s Claude Desktop Exposes Private Conversation Metadata to Third-Party Tracker",
-      "link": "https://cyberpress.org/anthropics-claude-desktop/",
-      "pubDate": "2026-12-31T12:46:16+00:00",
-      "description": "Anthropic’s Claude Desktop for macOS transmitted a private conversation title, chat URL, account and session identifiers, and device fingerprinting data to fraud detection provider Sift Science. According to David Bellamy the captured page-view beacon contained a readable title concerning a personal",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Android Adds Post-Quantum Cryptography to TLS 1.3 to Protect Devices Against Future Quantum Attacks",
-      "link": "https://cyberpress.org/android-adds-post-quantum-cryptography/",
-      "pubDate": "2026-12-31T12:32:40+00:00",
-      "description": "Google is upgrading the Android network stack to withstand cryptanalytically relevant quantum computers, introducing hybrid post-quantum key establishment, stricter elliptic-curve prioritization, and lattice-based authentication. Supported devices running Android 12 or higher will prefer X25519MLKEM",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Breach IT Provider, Stealing Customer Data and Impacting 30 Italian Financial Firms",
-      "link": "https://cyberpress.org/italian-financial-firms-breach/",
-      "pubDate": "2026-12-31T12:31:17+00:00",
-      "description": "MILAN, Dec 30, 2026 – A cyberattack on a shared IT services provider hit about 30 Italian financial firms. Affected companies have only recently told customers that their data was stolen. The incident exposes the concentration risk in outsourced financial IT. Italian Financial Firms Breach The breac",
-      "source": "CyberPress"
-    },
-    {
-      "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
-      "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/",
-      "pubDate": "2026-12-31T12:20:39+00:00",
-      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added eight security flaws to its Known Exploited Vulnerabilities (KEV) catalog, confirming in-the-wild exploitation across Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG/MF. The December 30, 2026, update exposes endp",
-      "source": "CyberPress"
-    },
-    {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
       "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
       "pubDate": "2026-12-31T11:54:01+00:00",
       "description": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workf",
       "source": "The Hacker News"
-    },
-    {
-      "title": "WhatsApp Mac App Tracks 198 Conversation Metadata Fields, Raising Privacy Concerns Despite End-to-End Encryption",
-      "link": "https://cyberpress.org/whatsapp-mac-198-conversation-metadata/",
-      "pubDate": "2026-12-31T11:02:15+00:00",
-      "description": "Reverse engineering of WhatsApp for Mac version 27.1.19 has exposed an extensive client-side telemetry schema capable of profiling relationships without accessing message plaintext. Researchers at Symbolic Software identified a per-conversation analytics record, thread_interaction_data_core_consumer",
-      "source": "CyberPress"
     },
     {
       "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
@@ -109,32 +74,11 @@
       "source": "The Record"
     },
     {
-      "title": "SynkLoader Malware Uses Microsoft AzCopy to Steal 43.8GB of Corporate Data",
-      "link": "https://cyberpress.org/synkloader-campaign-steals-43-8gb/",
-      "pubDate": "2026-12-31T10:48:40+00:00",
-      "description": "Attackers posing as IT support staff used Microsoft’s AzCopy utility to steal about 43.8 GB of corporate data in roughly 80 minutes. Palo Alto Networks’ Unit 42 linked the November 27, 2026, theft to a campaign that installed variants of SynkLoader, a Windows backdoor. The attackers used the malware",
-      "source": "CyberPress"
-    },
-    {
       "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
       "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
       "pubDate": "2026-12-31T10:47:21+00:00",
       "description": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWee",
       "source": "SecurityWeek"
-    },
-    {
-      "title": "DisnyLoggerr Claims Access to 20 Corporate Networks, Offers 996 C2 Sessions for Sale",
-      "link": "https://cyberpress.org/disnyloggerr-advertises-corporate-access/",
-      "pubDate": "2026-12-31T10:44:38+00:00",
-      "description": "A threat actor using the name DisnyLoggerr has advertised alleged network access to 20 organizations on BreachForums and Telegramn. The actor also offered a command-and-control (C2) panel that it claimed contained 996 sessions. Neither figure represents a confirmed tally of breaches or compromised d",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Google Ads Redirect Vulnerable iPhones to Fake Streaming Sites Loading DarkSword Exploits",
-      "link": "https://cyberpress.org/ads-deliver-darksword-exploits/",
-      "pubDate": "2026-12-31T10:36:41+00:00",
-      "description": "Attackers used Google display ads to send iPhone users to a fake streaming site that loaded DarkSword exploits. The site, called VibeShort, posed as a service for watching short dramas. On vulnerable iPhones, the attack could start as soon as the page opened in Safari, without the user pressing play",
-      "source": "CyberPress"
     },
     {
       "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
@@ -246,13 +190,6 @@
       "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
       "pubDate": "2026-12-30T22:00:00+00:00",
       "description": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
-      "source": "The Record"
-    },
-    {
-      "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
-      "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
-      "pubDate": "2026-12-30T20:52:00+00:00",
-      "description": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
       "source": "The Record"
     },
     {
@@ -415,13 +352,6 @@
       "pubDate": "2026-12-29T23:17:21+00:00",
       "description": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeb",
       "source": "Krebs on Security"
-    },
-    {
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "pubDate": "2026-12-29T20:36:45+00:00",
-      "description": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-      "source": "BleepingComputer"
     },
     {
       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
