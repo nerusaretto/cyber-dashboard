@@ -1,8 +1,36 @@
 {
-  "updated": "2026-12-31T13:49:05.614575+00:00",
+  "updated": "2026-12-31T14:40:53.683248+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "pubDate": "2026-12-31T14:30:54+00:00",
+      "description": "",
+      "source": "Dark Reading"
+    },
+    {
+      "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+      "link": "https://therecord.media/france-cyberattacks-website-offline",
+      "pubDate": "2026-12-31T14:15:00+00:00",
+      "description": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+      "source": "The Record"
+    },
+    {
+      "title": "How to decide what to patch in a same-day exploitation era",
+      "link": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/",
+      "pubDate": "2026-12-31T14:00:00+00:00",
+      "description": "Attackers weaponized new flaws within hours this year, and only a few hundred of the record disclosures were documented in attacks. Finding the next one starts with knowing what an attacker could reach. The post How to decide what to patch in a same-day exploitation era appeared first on CyberScoop ",
+      "source": "CyberScoop"
+    },
+    {
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "pubDate": "2026-12-31T14:00:00+00:00",
+      "description": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+      "source": "Dark Reading"
+    },
     {
       "title": "GitHub Actions Security Flaw Could Let Hackers Compromise CI/CD Workflows",
       "link": "https://cyberpress.org/github-actions-security-flaw/",
@@ -225,13 +253,6 @@
       "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
       "pubDate": "2026-12-30T20:52:00+00:00",
       "description": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
-      "source": "The Record"
-    },
-    {
-      "title": "Rhode Island cancels New Year court dates after cyberattack",
-      "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
-      "pubDate": "2026-12-30T19:55:00+00:00",
-      "description": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
       "source": "The Record"
     },
     {
@@ -501,13 +522,6 @@
       "source": "CyberScoop"
     },
     {
-      "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
-      "link": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
-      "pubDate": "2026-12-24T17:36:29+00:00",
-      "description": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth. The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop .",
-      "source": "CyberScoop"
-    },
-    {
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
       "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
       "pubDate": "2026-12-24T14:30:00+00:00",
@@ -541,20 +555,6 @@
       "pubDate": "2026-12-24T09:00:00+00:00",
       "description": "A fake Adobe page checked its own code before sending people to a bogus Microsoft login",
       "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
-      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
-      "pubDate": "2026-12-23T22:51:14+00:00",
-      "description": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
-      "source": "Dark Reading"
-    },
-    {
-      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-      "pubDate": "2026-12-23T20:00:16+00:00",
-      "description": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
-      "source": "Dark Reading"
     },
     {
       "title": "MOTT Botnet Targets Exposed Android Devices in 83 Countries",
