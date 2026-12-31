@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-31T18:29:57.553265+00:00",
+  "updated": "2026-12-31T19:18:02.857840+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+      "link": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+      "pubDate": "2026-12-31T18:34:16+00:00",
+      "description": "The hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known exploit chain against Apple’s iOS 27 has some unusual features appeared first on CyberScoop .",
+      "source": "CyberScoop"
+    },
     {
       "title": "P7 iPhone Malware Spreads Through Google Ads to Target Passwords and Crypto Wallets",
       "link": "https://cyberpress.org/p7-iphone-malware/",
@@ -513,13 +520,6 @@
       "pubDate": "2026-12-28T14:00:00+00:00",
       "description": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
       "source": "Dark Reading"
-    },
-    {
-      "title": "Exposed servers reveal how AI agents are going after the US government",
-      "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-      "pubDate": "2026-12-24T18:55:23+00:00",
-      "description": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers. The post Exposed servers reveal how AI agents are going after the US government appea",
-      "source": "CyberScoop"
     },
     {
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
