@@ -1,35 +1,21 @@
 {
-  "updated": "2026-12-31T07:58:19.629235+00:00",
-  "sources_ok": 10,
+  "updated": "2026-12-31T08:45:39.757143+00:00",
+  "sources_ok": 8,
   "sources_total": 10,
   "items": [
     {
-      "title": "Top 10 Best AI Security Solutions in 2027",
-      "link": "https://cyberpress.org/top-10-best-ai-security-solutions/",
-      "pubDate": "2026-12-31T07:29:50+00:00",
-      "description": "Every enterprise is now an AI company whether it planned to be or not. Employees paste data into chatbots, developers ship features backed by large language models, and autonomous agents are being connected to email, code repositories, and customer records. Each of those is a new way for data to lea",
-      "source": "CyberPress"
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "pubDate": "2026-12-31T08:33:19+00:00",
+      "description": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
     },
     {
-      "title": "Top 10 Best AI Agentic Security Solutions in 2027",
-      "link": "https://cyberpress.org/top-10-best-ai-agentic-security-solutions/",
-      "pubDate": "2026-12-31T07:25:59+00:00",
-      "description": "Security operations centres have been losing an arithmetic contest for years. Alert volumes climb, attackers automate, and the supply of experienced analysts does not keep up. The first wave of AI in the SOC chat assistants that summarised alerts and wrote queries helped at the margins. Agentic AI c",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Use Tarantula Stealer to Target Windows Passwords and Online Accounts",
-      "link": "https://cyberpress.org/tarantula-stealer-targets-credentials/",
-      "pubDate": "2026-12-31T06:29:27+00:00",
-      "description": "Tarantula Stealer targets saved passwords, browser cookies, and active app sessions on Windows 10 and 11. The malware can collect data from about 30 Chromium-based browsers, as well as Firefox profiles. It also targets Discord, Steam, Telegram, Riot Games, and Epic Games sessions. The theft puts onl",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Use ClearFake Malware to Steal Data in 57 Seconds and Launch Hidden Chrome Browser",
-      "link": "https://cyberpress.org/clearfake-steals-data-57s/",
-      "pubDate": "2026-12-31T06:21:10+00:00",
-      "description": "A ClearFake-delivered information stealer uploaded about 2.45 MB of data in 57 seconds during a controlled security test. Four more payloads appeared within roughly three minutes. The most unusual activity came 91 minutes after the test began, when a remote server sent instructions that prompted one",
-      "source": "CyberPress"
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "pubDate": "2026-12-31T08:15:23+00:00",
+      "description": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "source": "BleepingComputer"
     },
     {
       "title": "Chicane: Open-source deception proxy for AI attackers",
@@ -46,25 +32,11 @@
       "source": "Help Net Security"
     },
     {
-      "title": "NSA Highlights Emerging Cryptographic Threats as NIST Sets Deadlines to Phase Out P-256 and Ed25519",
-      "link": "https://cyberpress.org/nsa-highlights-emerging-cryptographic-threats/",
-      "pubDate": "2026-12-31T05:26:43+00:00",
-      "description": "The National Security Agency, alongside ODNI, ONCD, CISA and NIST, has issued a follow-up joint statement escalating post-quantum cryptography (PQC) migration. The directive builds on the December 2 warning that mathematical discoveries by U.S. frontier SI labs threaten certain traditional public-ke",
-      "source": "CyberPress"
-    },
-    {
       "title": "Your AI agent just went rogue, and there’s probably no incident plan",
       "link": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
       "pubDate": "2026-12-31T05:00:21+00:00",
       "description": "Ask a room full of IT leaders if they could handle an AI system going off the rails, and nearly every hand goes up. Ask who has a plan for it, and most of those hands come back down. That’s roughly what happened when HPE surveyed 2,450 of them: 93% were confident they could catch a misbehaving AI an",
       "source": "Help Net Security"
-    },
-    {
-      "title": "Zoho Confirms Data Breach After Social Engineering Attack Compromises Employee Accounts",
-      "link": "https://cyberpress.org/zoho-confirms-data-breach/",
-      "pubDate": "2026-12-31T04:58:48+00:00",
-      "description": "Zoho has confirmed a data breach in which a social engineering attack compromised the work accounts of two employees, enabling unauthorized collection of customer information. In a disclosure published on December 30, 2026, the company said one hijacked account was used to copy data from its custome",
-      "source": "CyberPress"
     },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -179,13 +151,6 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Critical UniFi OS Authentication Bypass Flaw Allows Hackers to Access Devices Without Login",
-      "link": "https://cyberpress.org/critical-unifi-os-authentication-bypass-flaw/",
-      "pubDate": "2026-12-30T13:51:05+00:00",
-      "description": "Ubiquiti has shipped firmware updates remediating ten security defects in UniFi OS, led by a session-isolation failure that enables remote, unauthenticated attackers to circumvent login controls and seize access to the host device. Tracked as CVE-2026-162357 and scored 9.0 under CVSS v3.1, the flaw ",
-      "source": "CyberPress"
-    },
-    {
       "title": "Slovakia confirms cyberattack on government systems",
       "link": "https://therecord.media/slovakia-cyberattack-government-office",
       "pubDate": "2026-12-30T13:15:00+00:00",
@@ -207,13 +172,6 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "RBI Orders Indian Banks to Conduct AI-Powered Cyberattack Simulations Amid Rising Security Threats",
-      "link": "https://cyberpress.org/rbi-orders-ai-powered-cyberattack-simulations/",
-      "pubDate": "2026-12-30T12:10:55+00:00",
-      "description": "The Reserve Bank of India (RBI) has directed banks to stress-test their defences against AI-enabled intrusion and fraud. The move shifts institutions from voluntary red teaming to mandated exercises with formal reporting obligations, placing adversarial resilience under direct supervisory scrutiny. ",
-      "source": "CyberPress"
-    },
-    {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
       "pubDate": "2026-12-30T11:42:48+00:00",
@@ -221,25 +179,11 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Microsoft Warns iOS 27 Users of Defender Security Bypass Exposing Them to Phishing Websites",
-      "link": "https://cyberpress.org/microsoft-warns-ios-27-users/",
-      "pubDate": "2026-12-30T11:01:05+00:00",
-      "description": "Microsoft has issued an urgent advisory confirming that Apple’s iOS 27 can circumvent Microsoft Defender for Endpoint Web Protection, allowing blocklisted domains to load in the browser. Tracked as MC1603750, the advisory places phishing infrastructure, malicious hosts and organization-prohibited de",
-      "source": "CyberPress"
-    },
-    {
       "title": "How AI can help federal cyber defenders outpace adversaries",
       "link": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
       "pubDate": "2026-12-30T11:00:00+00:00",
       "description": "Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without unnecessarily shutting down critical government services. The post How AI can help federal cyber defenders outpace adversaries appeared first on Cybe",
       "source": "CyberScoop"
-    },
-    {
-      "title": "13-Year-Old Linux Kernel Flaw Allows Hackers to Bypass IPv6 Firewall Restrictions",
-      "link": "https://cyberpress.org/13-year-old-linux-kernel-flaw-2/",
-      "pubDate": "2026-12-30T10:38:49+00:00",
-      "description": "A newly disclosed BunkerBuster on December 28, 2026, a Linux kernel packet-classification defect that can let remote attackers reach TCP services explicitly blocked by an IPv6 host firewall. Tracked as CVE-2026-157642, the flaw resides in Netfilter’s connection-tracking reassembly path. The kernel’s",
-      "source": "CyberPress"
     },
     {
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -340,24 +284,10 @@
       "source": "Dark Reading"
     },
     {
-      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
-      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "pubDate": "2026-12-29T23:17:21+00:00",
-      "description": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeb",
-      "source": "Krebs on Security"
-    },
-    {
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
       "pubDate": "2026-12-29T20:36:45+00:00",
       "description": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "pubDate": "2026-12-29T19:17:32+00:00",
-      "description": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
       "source": "BleepingComputer"
     },
     {
@@ -435,13 +365,6 @@
       "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
       "pubDate": "2026-12-29T10:50:00+00:00",
       "description": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-      "pubDate": "2026-12-29T10:25:43+00:00",
-      "description": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
       "source": "SecurityWeek"
     },
     {
@@ -604,69 +527,6 @@
       "pubDate": "2026-12-22T10:05:00+00:00",
       "description": "Nexthink says a quarter of Windows devices hadn’t installed patches 20 days after release",
       "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "pubDate": "2026-12-21T23:05:56+00:00",
-      "description": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today",
-      "source": "Krebs on Security"
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "pubDate": "2026-12-16T03:00:29+00:00",
-      "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercr",
-      "source": "Krebs on Security"
-    },
-    {
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "pubDate": "2026-12-11T13:07:34+00:00",
-      "description": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a",
-      "source": "Krebs on Security"
-    },
-    {
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "pubDate": "2026-12-09T00:42:14+00:00",
-      "description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v",
-      "source": "Krebs on Security"
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "pubDate": "2026-12-02T15:17:48+00:00",
-      "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile",
-      "source": "Krebs on Security"
-    },
-    {
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "pubDate": "2026-11-21T00:36:39+00:00",
-      "description": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers ",
-      "source": "Krebs on Security"
-    },
-    {
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "pubDate": "2026-11-18T02:52:04+00:00",
-      "description": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw ",
-      "source": "Krebs on Security"
-    },
-    {
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "pubDate": "2026-11-11T18:06:01+00:00",
-      "description": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over ",
-      "source": "Krebs on Security"
-    },
-    {
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "pubDate": "2026-11-10T21:55:03+00:00",
-      "description": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important s",
-      "source": "Krebs on Security"
     }
   ]
 }
