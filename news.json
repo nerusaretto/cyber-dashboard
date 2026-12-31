@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-31T06:46:09.861434+00:00",
+  "updated": "2026-12-31T07:58:19.629235+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Top 10 Best AI Security Solutions in 2027",
+      "link": "https://cyberpress.org/top-10-best-ai-security-solutions/",
+      "pubDate": "2026-12-31T07:29:50+00:00",
+      "description": "Every enterprise is now an AI company whether it planned to be or not. Employees paste data into chatbots, developers ship features backed by large language models, and autonomous agents are being connected to email, code repositories, and customer records. Each of those is a new way for data to lea",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Top 10 Best AI Agentic Security Solutions in 2027",
+      "link": "https://cyberpress.org/top-10-best-ai-agentic-security-solutions/",
+      "pubDate": "2026-12-31T07:25:59+00:00",
+      "description": "Security operations centres have been losing an arithmetic contest for years. Alert volumes climb, attackers automate, and the supply of experienced analysts does not keep up. The first wave of AI in the SOC chat assistants that summarised alerts and wrote queries helped at the margins. Agentic AI c",
+      "source": "CyberPress"
+    },
     {
       "title": "Hackers Use Tarantula Stealer to Target Windows Passwords and Online Accounts",
       "link": "https://cyberpress.org/tarantula-stealer-targets-credentials/",
@@ -233,20 +247,6 @@
       "pubDate": "2026-12-30T09:16:32+00:00",
       "description": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Thousands of iPhones Infected With P7 Malware Targeting Passwords and Crypto Wallets",
-      "link": "https://cyberpress.org/p7-malware-infects-iphones/",
-      "pubDate": "2026-12-30T09:15:38+00:00",
-      "description": "Thousands of iPhones across more than 90 countries and territories sent data to servers tied to the P7 malware campaign in late December. The stealer targets saved passwords, cryptocurrency wallet data and WeChat messages. Its latest version hides the addresses of servers that receive stolen data in",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Jio Payments Bank Confirms Cyber Incident at Vendor System, Reports Unauthorized Fund Transfers",
-      "link": "https://cyberpress.org/jio-payments-bank-confirms-cyber-incident/",
-      "pubDate": "2026-12-30T09:12:09+00:00",
-      "description": "Jio Financial Services has confirmed a cyber incident at its wholly owned subsidiary, Jio Payments Bank Limited, affecting a vendor system used to manage the Business Correspondence network. In a December 30 clarification to BSE and the National Stock Exchange, the company said the incident was iden",
-      "source": "CyberPress"
     },
     {
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
