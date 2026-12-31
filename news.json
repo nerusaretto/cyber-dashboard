@@ -1,8 +1,50 @@
 {
-  "updated": "2026-12-31T09:40:39.897535+00:00",
-  "sources_ok": 9,
+  "updated": "2026-12-31T10:39:06.894593+00:00",
+  "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Google Ads Redirect Vulnerable iPhones to Fake Streaming Sites Loading DarkSword Exploits",
+      "link": "https://cyberpress.org/ads-deliver-darksword-exploits/",
+      "pubDate": "2026-12-31T10:36:41+00:00",
+      "description": "Attackers used Google display ads to send iPhone users to a fake streaming site that loaded DarkSword exploits. The site, called VibeShort, posed as a service for watching short dramas. On vulnerable iPhones, the attack could start as soon as the page opened in Safari, without the user pressing play",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "pubDate": "2026-12-31T10:30:44+00:00",
+      "description": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Cyberattack on Third-Party IT Provider Impacts Dozens of Italian Financial Firms",
+      "link": "https://cyberpress.org/cyberattack-on-third-party-it-provider/",
+      "pubDate": "2026-12-31T10:12:29+00:00",
+      "description": "A cyberattack on Xchanging Italy, a shared IT services provider owned by DXC Technology, exposed customer data from multiple Italian financial institutions. Reuters reported on December 30 that the intrusion occurred around late September and early October 2026 and affected approximately 30 financia",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "pubDate": "2026-12-31T10:11:07+00:00",
+      "description": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Hacktivists Target Water and Power Systems as State-Backed Cyber Threats Grow",
+      "link": "https://cyberpress.org/hacktivists-target-critical-infrastructure/",
+      "pubDate": "2026-12-31T10:05:17+00:00",
+      "description": "Pro-Russian hacktivists claimed intrusions at water treatment and power generation facilities in 2026, drawing attention to the systems that keep essential services running. Many of those claims, including reports of physical effects, were not independently verified. T politically motivated groups s",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Target Anthropic in Failed Cyberattack as Google Suffers Gemini AI Model Code Theft",
+      "link": "https://cyberpress.org/anthropic-failed-cyberattack/",
+      "pubDate": "2026-12-31T09:55:07+00:00",
+      "description": "Anthropic detected and blocked attempts to break into its systems around the time an attacker stole software code from two Google Gemini models, Reuters reported on December 30. A person familiar with the matter said Anthropic found no evidence of theft or impact to source code, customer or employee",
+      "source": "CyberPress"
+    },
     {
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
       "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
@@ -39,6 +81,34 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "Top 10 Best AI Security Solutions in 2027",
+      "link": "https://cyberpress.org/top-10-best-ai-security-solutions/",
+      "pubDate": "2026-12-31T07:29:50+00:00",
+      "description": "Every enterprise is now an AI company whether it planned to be or not. Employees paste data into chatbots, developers ship features backed by large language models, and autonomous agents are being connected to email, code repositories, and customer records. Each of those is a new way for data to lea",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Top 10 Best AI Agentic Security Solutions in 2027",
+      "link": "https://cyberpress.org/top-10-best-ai-agentic-security-solutions/",
+      "pubDate": "2026-12-31T07:25:59+00:00",
+      "description": "Security operations centres have been losing an arithmetic contest for years. Alert volumes climb, attackers automate, and the supply of experienced analysts does not keep up. The first wave of AI in the SOC chat assistants that summarised alerts and wrote queries helped at the margins. Agentic AI c",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Use Tarantula Stealer to Target Windows Passwords and Online Accounts",
+      "link": "https://cyberpress.org/tarantula-stealer-targets-credentials/",
+      "pubDate": "2026-12-31T06:29:27+00:00",
+      "description": "Tarantula Stealer targets saved passwords, browser cookies, and active app sessions on Windows 10 and 11. The malware can collect data from about 30 Chromium-based browsers, as well as Firefox profiles. It also targets Discord, Steam, Telegram, Riot Games, and Epic Games sessions. The theft puts onl",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Use ClearFake Malware to Steal Data in 57 Seconds and Launch Hidden Chrome Browser",
+      "link": "https://cyberpress.org/clearfake-steals-data-57s/",
+      "pubDate": "2026-12-31T06:21:10+00:00",
+      "description": "A ClearFake-delivered information stealer uploaded about 2.45 MB of data in 57 seconds during a controlled security test. Four more payloads appeared within roughly three minutes. The most unusual activity came 91 minutes after the test began, when a remote server sent instructions that prompted one",
+      "source": "CyberPress"
+    },
+    {
       "title": "Chicane: Open-source deception proxy for AI attackers",
       "link": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
       "pubDate": "2026-12-31T06:00:49+00:00",
@@ -53,11 +123,25 @@
       "source": "Help Net Security"
     },
     {
+      "title": "NSA Highlights Emerging Cryptographic Threats as NIST Sets Deadlines to Phase Out P-256 and Ed25519",
+      "link": "https://cyberpress.org/nsa-highlights-emerging-cryptographic-threats/",
+      "pubDate": "2026-12-31T05:26:43+00:00",
+      "description": "The National Security Agency, alongside ODNI, ONCD, CISA and NIST, has issued a follow-up joint statement escalating post-quantum cryptography (PQC) migration. The directive builds on the December 2 warning that mathematical discoveries by U.S. frontier SI labs threaten certain traditional public-ke",
+      "source": "CyberPress"
+    },
+    {
       "title": "Your AI agent just went rogue, and there’s probably no incident plan",
       "link": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
       "pubDate": "2026-12-31T05:00:21+00:00",
       "description": "Ask a room full of IT leaders if they could handle an AI system going off the rails, and nearly every hand goes up. Ask who has a plan for it, and most of those hands come back down. That’s roughly what happened when HPE surveyed 2,450 of them: 93% were confident they could catch a misbehaving AI an",
       "source": "Help Net Security"
+    },
+    {
+      "title": "Zoho Confirms Data Breach After Social Engineering Attack Compromises Employee Accounts",
+      "link": "https://cyberpress.org/zoho-confirms-data-breach/",
+      "pubDate": "2026-12-31T04:58:48+00:00",
+      "description": "Zoho has confirmed a data breach in which a social engineering attack compromised the work accounts of two employees, enabling unauthorized collection of customer information. In a disclosure published on December 30, 2026, the company said one hijacked account was used to copy data from its custome",
+      "source": "CyberPress"
     },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -79,6 +163,13 @@
       "pubDate": "2026-12-31T01:14:13+00:00",
       "description": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. I",
       "source": "The Hacker News"
+    },
+    {
+      "title": "European banks shut off online services as cyberattacks surge",
+      "link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "pubDate": "2026-12-31T00:00:00+00:00",
+      "description": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+      "source": "The Record"
     },
     {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -170,13 +261,6 @@
       "pubDate": "2026-12-30T13:58:29+00:00",
       "description": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Slovakia confirms cyberattack on government systems",
-      "link": "https://therecord.media/slovakia-cyberattack-government-office",
-      "pubDate": "2026-12-30T13:15:00+00:00",
-      "description": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
-      "source": "The Record"
     },
     {
       "title": "Webinar: Why protecting passwords is no longer enough",
@@ -354,25 +438,11 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-      "pubDate": "2026-12-29T13:00:19+00:00",
-      "description": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
       "title": "In 2027, the hardest part of remediation will be the fix itself",
       "link": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
       "pubDate": "2026-12-29T11:00:00+00:00",
       "description": "AI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI model supply chains will pose the real challenge for security teams in 2027. The post In 2027, the hardest part of remediation will be the fix itself appeared first on CyberS",
       "source": "CyberScoop"
-    },
-    {
-      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-      "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-      "pubDate": "2026-12-29T10:50:00+00:00",
-      "description": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
     },
     {
       "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
