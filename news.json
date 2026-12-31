@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-31T05:41:32.429900+00:00",
+  "updated": "2026-12-31T06:46:09.861434+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Hackers Use Tarantula Stealer to Target Windows Passwords and Online Accounts",
+      "link": "https://cyberpress.org/tarantula-stealer-targets-credentials/",
+      "pubDate": "2026-12-31T06:29:27+00:00",
+      "description": "Tarantula Stealer targets saved passwords, browser cookies, and active app sessions on Windows 10 and 11. The malware can collect data from about 30 Chromium-based browsers, as well as Firefox profiles. It also targets Discord, Steam, Telegram, Riot Games, and Epic Games sessions. The theft puts onl",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Use ClearFake Malware to Steal Data in 57 Seconds and Launch Hidden Chrome Browser",
+      "link": "https://cyberpress.org/clearfake-steals-data-57s/",
+      "pubDate": "2026-12-31T06:21:10+00:00",
+      "description": "A ClearFake-delivered information stealer uploaded about 2.45 MB of data in 57 seconds during a controlled security test. Four more payloads appeared within roughly three minutes. The most unusual activity came 91 minutes after the test began, when a remote server sent instructions that prompted one",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Chicane: Open-source deception proxy for AI attackers",
+      "link": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+      "pubDate": "2026-12-31T06:00:49+00:00",
+      "description": "Manifold Security’s Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy APIs and false confirmations that their edits went through. Ordinary visitors reach the real application. A 403 response tells an agent its approach ",
+      "source": "Help Net Security"
+    },
     {
       "title": "The identity security blind spots attackers are counting on",
       "link": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
@@ -270,20 +291,6 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Hackers Exploit Critical PaperCut NG/MF Vulnerabilities to Execute Remote Code on Print Servers",
-      "link": "https://cyberpress.org/critical-papercut-ng-mf-vulnerabilities/",
-      "pubDate": "2026-12-30T07:11:25+00:00",
-      "description": "PaperCut released NG/MF 26.0.8 and 25.0.15 on December 29, 2026, after receiving reports of targeted attacks against internet-facing print management servers. The vendor confirmed that attackers chained up to four security defects to achieve remote code execution on the Application Server. The incid",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Top 10 Best AI Code Security Tools in 2027",
-      "link": "https://cyberpress.org/ai-code-security-tools/",
-      "pubDate": "2026-12-30T07:05:09+00:00",
-      "description": "Software is being written faster than at any point in its history, and a growing share of it is written by machines. Coding agents produce working features in minutes, but “working” and “secure” are different properties. Studies of AI-generated code have repeatedly found injection flaws, weak authen",
-      "source": "CyberPress"
-    },
-    {
       "title": "Companies gave AI agents power they’re struggling to take back",
       "link": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
       "pubDate": "2026-12-30T06:30:40+00:00",
@@ -456,13 +463,6 @@
       "link": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
       "pubDate": "2026-12-29T06:00:41+00:00",
       "description": "Straja is a security app designed to detect phishing attempts and online fraud. It is available for iOS, iPadOS, and Android. The company also offers a Chrome extension and web-based scanning tools. I tested the iPhone app. Getting started The Home screen presents a checklist for running a first sec",
-      "source": "Help Net Security"
-    },
-    {
-      "title": "Automation overtakes humans in responding to high-impact security incidents",
-      "link": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
-      "pubDate": "2026-12-29T05:30:17+00:00",
-      "description": "The share of organizations where systems act automatically under human oversight during high-impact security incidents grew from 9% to 40% in a year, a survey of 302 U.S. cybersecurity leaders by threat intelligence company Anomali shows. Over the same period, humans went from holding primary decisi",
       "source": "Help Net Security"
     },
     {
