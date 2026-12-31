@@ -1,8 +1,36 @@
 {
-  "updated": "2026-12-31T11:35:02.613503+00:00",
+  "updated": "2026-12-31T12:36:03.434420+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Android Adds Post-Quantum Cryptography to TLS 1.3 to Protect Devices Against Future Quantum Attacks",
+      "link": "https://cyberpress.org/android-adds-post-quantum-cryptography/",
+      "pubDate": "2026-12-31T12:32:40+00:00",
+      "description": "Google is upgrading the Android network stack to withstand cryptanalytically relevant quantum computers, introducing hybrid post-quantum key establishment, stricter elliptic-curve prioritization, and lattice-based authentication. Supported devices running Android 12 or higher will prefer X25519MLKEM",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Breach IT Provider, Stealing Customer Data and Impacting 30 Italian Financial Firms",
+      "link": "https://cyberpress.org/italian-financial-firms-breach/",
+      "pubDate": "2026-12-31T12:31:17+00:00",
+      "description": "MILAN, Dec 30, 2026 – A cyberattack on a shared IT services provider hit about 30 Italian financial firms. Affected companies have only recently told customers that their data was stolen. The incident exposes the concentration risk in outsourced financial IT. Italian Financial Firms Breach The breac",
+      "source": "CyberPress"
+    },
+    {
+      "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
+      "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/",
+      "pubDate": "2026-12-31T12:20:39+00:00",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added eight security flaws to its Known Exploited Vulnerabilities (KEV) catalog, confirming in-the-wild exploitation across Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG/MF. The December 30, 2026, update exposes endp",
+      "source": "CyberPress"
+    },
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "pubDate": "2026-12-31T11:54:01+00:00",
+      "description": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workf",
+      "source": "The Hacker News"
+    },
     {
       "title": "WhatsApp Mac App Tracks 198 Conversation Metadata Fields, Raising Privacy Concerns Despite End-to-End Encryption",
       "link": "https://cyberpress.org/whatsapp-mac-198-conversation-metadata/",
@@ -114,27 +142,6 @@
       "pubDate": "2026-12-31T08:15:23+00:00",
       "description": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Top 10 Best AI Security Solutions in 2027",
-      "link": "https://cyberpress.org/top-10-best-ai-security-solutions/",
-      "pubDate": "2026-12-31T07:29:50+00:00",
-      "description": "Every enterprise is now an AI company whether it planned to be or not. Employees paste data into chatbots, developers ship features backed by large language models, and autonomous agents are being connected to email, code repositories, and customer records. Each of those is a new way for data to lea",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Top 10 Best AI Agentic Security Solutions in 2027",
-      "link": "https://cyberpress.org/top-10-best-ai-agentic-security-solutions/",
-      "pubDate": "2026-12-31T07:25:59+00:00",
-      "description": "Security operations centres have been losing an arithmetic contest for years. Alert volumes climb, attackers automate, and the supply of experienced analysts does not keep up. The first wave of AI in the SOC chat assistants that summarised alerts and wrote queries helped at the margins. Agentic AI c",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Use Tarantula Stealer to Target Windows Passwords and Online Accounts",
-      "link": "https://cyberpress.org/tarantula-stealer-targets-credentials/",
-      "pubDate": "2026-12-31T06:29:27+00:00",
-      "description": "Tarantula Stealer targets saved passwords, browser cookies, and active app sessions on Windows 10 and 11. The malware can collect data from about 30 Chromium-based browsers, as well as Firefox profiles. It also targets Discord, Steam, Telegram, Riot Games, and Epic Games sessions. The theft puts onl",
-      "source": "CyberPress"
     },
     {
       "title": "Chicane: Open-source deception proxy for AI attackers",
@@ -338,13 +345,6 @@
       "pubDate": "2026-12-30T08:14:11+00:00",
       "description": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "pubDate": "2026-12-30T07:57:59+00:00",
-      "description": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal pass",
-      "source": "The Hacker News"
     },
     {
       "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
