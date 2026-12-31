@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-31T20:02:08.426317+00:00",
+  "updated": "2026-12-31T21:01:40.036389+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "pubDate": "2026-12-31T20:56:54+00:00",
+      "description": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
       "link": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
@@ -344,13 +351,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
       "pubDate": "2026-12-30T13:10:18+00:00",
       "description": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "pubDate": "2026-12-30T12:51:52+00:00",
-      "description": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
       "source": "BleepingComputer"
     },
     {
