@@ -1,8 +1,43 @@
 {
-  "updated": "2026-12-31T10:39:06.894593+00:00",
+  "updated": "2026-12-31T11:35:02.613503+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "WhatsApp Mac App Tracks 198 Conversation Metadata Fields, Raising Privacy Concerns Despite End-to-End Encryption",
+      "link": "https://cyberpress.org/whatsapp-mac-198-conversation-metadata/",
+      "pubDate": "2026-12-31T11:02:15+00:00",
+      "description": "Reverse engineering of WhatsApp for Mac version 27.1.19 has exposed an extensive client-side telemetry schema capable of profiling relationships without accessing message plaintext. Researchers at Symbolic Software identified a per-conversation analytics record, thread_interaction_data_core_consumer",
+      "source": "CyberPress"
+    },
+    {
+      "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
+      "link": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/",
+      "pubDate": "2026-12-31T11:00:00+00:00",
+      "description": "AI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the delayed shift to post-quantum encryption—into the defining cyber risk of the era The post The velocity gap: AI’s cybersecurity risk is hiding in plain sight appeared first ",
+      "source": "CyberScoop"
+    },
+    {
+      "title": "SynkLoader Malware Uses Microsoft AzCopy to Steal 43.8GB of Corporate Data",
+      "link": "https://cyberpress.org/synkloader-campaign-steals-43-8gb/",
+      "pubDate": "2026-12-31T10:48:40+00:00",
+      "description": "Attackers posing as IT support staff used Microsoft’s AzCopy utility to steal about 43.8 GB of corporate data in roughly 80 minutes. Palo Alto Networks’ Unit 42 linked the November 27, 2026, theft to a campaign that installed variants of SynkLoader, a Windows backdoor. The attackers used the malware",
+      "source": "CyberPress"
+    },
+    {
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "pubDate": "2026-12-31T10:47:21+00:00",
+      "description": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWee",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "DisnyLoggerr Claims Access to 20 Corporate Networks, Offers 996 C2 Sessions for Sale",
+      "link": "https://cyberpress.org/disnyloggerr-advertises-corporate-access/",
+      "pubDate": "2026-12-31T10:44:38+00:00",
+      "description": "A threat actor using the name DisnyLoggerr has advertised alleged network access to 20 organizations on BreachForums and Telegramn. The actor also offered a command-and-control (C2) panel that it claimed contained 996 sessions. Neither figure represents a confirmed tally of breaches or compromised d",
+      "source": "CyberPress"
+    },
     {
       "title": "Google Ads Redirect Vulnerable iPhones to Fake Streaming Sites Loading DarkSword Exploits",
       "link": "https://cyberpress.org/ads-deliver-darksword-exploits/",
@@ -74,7 +109,7 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
       "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "pubDate": "2026-12-31T08:15:23+00:00",
       "description": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
@@ -102,13 +137,6 @@
       "source": "CyberPress"
     },
     {
-      "title": "Hackers Use ClearFake Malware to Steal Data in 57 Seconds and Launch Hidden Chrome Browser",
-      "link": "https://cyberpress.org/clearfake-steals-data-57s/",
-      "pubDate": "2026-12-31T06:21:10+00:00",
-      "description": "A ClearFake-delivered information stealer uploaded about 2.45 MB of data in 57 seconds during a controlled security test. Four more payloads appeared within roughly three minutes. The most unusual activity came 91 minutes after the test began, when a remote server sent instructions that prompted one",
-      "source": "CyberPress"
-    },
-    {
       "title": "Chicane: Open-source deception proxy for AI attackers",
       "link": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
       "pubDate": "2026-12-31T06:00:49+00:00",
@@ -123,25 +151,11 @@
       "source": "Help Net Security"
     },
     {
-      "title": "NSA Highlights Emerging Cryptographic Threats as NIST Sets Deadlines to Phase Out P-256 and Ed25519",
-      "link": "https://cyberpress.org/nsa-highlights-emerging-cryptographic-threats/",
-      "pubDate": "2026-12-31T05:26:43+00:00",
-      "description": "The National Security Agency, alongside ODNI, ONCD, CISA and NIST, has issued a follow-up joint statement escalating post-quantum cryptography (PQC) migration. The directive builds on the December 2 warning that mathematical discoveries by U.S. frontier SI labs threaten certain traditional public-ke",
-      "source": "CyberPress"
-    },
-    {
       "title": "Your AI agent just went rogue, and there’s probably no incident plan",
       "link": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
       "pubDate": "2026-12-31T05:00:21+00:00",
       "description": "Ask a room full of IT leaders if they could handle an AI system going off the rails, and nearly every hand goes up. Ask who has a plan for it, and most of those hands come back down. That’s roughly what happened when HPE surveyed 2,450 of them: 93% were confident they could catch a misbehaving AI an",
       "source": "Help Net Security"
-    },
-    {
-      "title": "Zoho Confirms Data Breach After Social Engineering Attack Compromises Employee Accounts",
-      "link": "https://cyberpress.org/zoho-confirms-data-breach/",
-      "pubDate": "2026-12-31T04:58:48+00:00",
-      "description": "Zoho has confirmed a data breach in which a social engineering attack compromised the work accounts of two employees, enabling unauthorized collection of customer information. In a disclosure published on December 30, 2026, the company said one hijacked account was used to copy data from its custome",
-      "source": "CyberPress"
     },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -431,13 +445,6 @@
       "source": "Dark Reading"
     },
     {
-      "title": "CISO Conversations: James Blake, CISO of CISOs",
-      "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-      "pubDate": "2026-12-29T13:02:30+00:00",
-      "description": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
       "title": "In 2027, the hardest part of remediation will be the fix itself",
       "link": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
       "pubDate": "2026-12-29T11:00:00+00:00",
@@ -498,13 +505,6 @@
       "link": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
       "pubDate": "2026-12-24T17:36:29+00:00",
       "description": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth. The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop .",
-      "source": "CyberScoop"
-    },
-    {
-      "title": "Trump’s AI task force tells agencies to address risks with existing laws",
-      "link": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
-      "pubDate": "2026-12-24T14:56:44+00:00",
-      "description": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government. The post Trump’s AI task force tells agencies to address risks with existing laws appeared first on CyberScoop .",
       "source": "CyberScoop"
     },
     {
