@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T23:23:47.771602+00:00",
-  "sources_ok": 10,
+  "updated": "2026-12-31T23:55:34.485127+00:00",
+  "sources_ok": 9,
   "sources_total": 10,
   "items": [
     {
@@ -16,20 +16,6 @@
       "pubDate": "2026-12-31T18:34:16+00:00",
       "description": "The hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known exploit chain against Apple’s iOS 27 has some unusual features appeared first on CyberScoop .",
       "source": "CyberScoop"
-    },
-    {
-      "title": "P7 iPhone Malware Spreads Through Google Ads to Target Passwords and Crypto Wallets",
-      "link": "https://cyberpress.org/p7-iphone-malware/",
-      "pubDate": "2026-12-31T17:53:02+00:00",
-      "description": "Mobile security firm iVerify says a Google display ad campaign is spreading P7, an iPhone data stealer that takes passwords and crypto-wallet data. iVerify found thousands of infected iPhones in more than 90 countries sending data to P7’s servers in late December 2026. Google Ads Spread P7 iPhone Ma",
-      "source": "CyberPress"
-    },
-    {
-      "title": "State-Linked Hacktivists Target Water and Power Systems as Cyber Threats Rise Ahead of 2027",
-      "link": "https://cyberpress.org/critical-infrastructure-cyberattacks/",
-      "pubDate": "2026-12-31T17:28:22+00:00",
-      "description": "Hacktivist campaigns in 2026 tracked wars and political disputes. Flashpoint’s year-end analysis, published December 30, 2026, found that state-backed actors increasingly hid behind hacktivist personas while targeting water and energy infrastructure. Hacktivists Target Water and Power Systems Ahead ",
-      "source": "CyberPress"
     },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -95,13 +81,6 @@
       "source": "Dark Reading"
     },
     {
-      "title": "GitHub Actions Security Flaw Could Let Hackers Compromise CI/CD Workflows",
-      "link": "https://cyberpress.org/github-actions-security-flaw/",
-      "pubDate": "2026-12-31T13:21:48+00:00",
-      "description": "GitHub patched a security flaw that could have allowed attackers to compromise certain GitHub Actions workflows, temporarily reducing service availability while engineers contained the issue and deployed a fix. Chief Technology Officer Vladimir Fedorov said patching was complete and Actions had retu",
-      "source": "CyberPress"
-    },
-    {
       "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
       "link": "https://therecord.media/spain-football-rfef-cyberattack",
       "pubDate": "2026-12-31T13:15:00+00:00",
@@ -109,53 +88,11 @@
       "source": "The Record"
     },
     {
-      "title": "ScyllaDB Third-Party Security Breach Exposes Cryptocurrency Exchange Customer Transaction Data",
-      "link": "https://cyberpress.org/scylladb-third-party-security-breach/",
-      "pubDate": "2026-12-31T12:57:39+00:00",
-      "description": "Crypto.com has warned that a supply-chain intrusion at its database provider ScyllaDB may have exposed transaction records of its Exchange customers. The exchange said it has contacted every potentially affected user and that customer funds were never at risk. ScyllaDB notified Crypto.com of the com",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Anthropic’s Claude Desktop Exposes Private Conversation Metadata to Third-Party Tracker",
-      "link": "https://cyberpress.org/anthropics-claude-desktop/",
-      "pubDate": "2026-12-31T12:46:16+00:00",
-      "description": "Anthropic’s Claude Desktop for macOS transmitted a private conversation title, chat URL, account and session identifiers, and device fingerprinting data to fraud detection provider Sift Science. According to David Bellamy the captured page-view beacon contained a readable title concerning a personal",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Android Adds Post-Quantum Cryptography to TLS 1.3 to Protect Devices Against Future Quantum Attacks",
-      "link": "https://cyberpress.org/android-adds-post-quantum-cryptography/",
-      "pubDate": "2026-12-31T12:32:40+00:00",
-      "description": "Google is upgrading the Android network stack to withstand cryptanalytically relevant quantum computers, introducing hybrid post-quantum key establishment, stricter elliptic-curve prioritization, and lattice-based authentication. Supported devices running Android 12 or higher will prefer X25519MLKEM",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Breach IT Provider, Stealing Customer Data and Impacting 30 Italian Financial Firms",
-      "link": "https://cyberpress.org/italian-financial-firms-breach/",
-      "pubDate": "2026-12-31T12:31:17+00:00",
-      "description": "MILAN, Dec 30, 2026 – A cyberattack on a shared IT services provider hit about 30 Italian financial firms. Affected companies have only recently told customers that their data was stolen. The incident exposes the concentration risk in outsourced financial IT. Italian Financial Firms Breach The breac",
-      "source": "CyberPress"
-    },
-    {
-      "title": "CISA Warns of 8 Actively Exploited Flaws in Trellix, PaperCut and VMware vCenter",
-      "link": "https://cyberpress.org/cisa-warns-8-actively-exploited-flaws/",
-      "pubDate": "2026-12-31T12:20:39+00:00",
-      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added eight security flaws to its Known Exploited Vulnerabilities (KEV) catalog, confirming in-the-wild exploitation across Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG/MF. The December 30, 2026, update exposes endp",
-      "source": "CyberPress"
-    },
-    {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
       "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
       "pubDate": "2026-12-31T11:54:01+00:00",
       "description": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workf",
       "source": "The Hacker News"
-    },
-    {
-      "title": "WhatsApp Mac App Tracks 198 Conversation Metadata Fields, Raising Privacy Concerns Despite End-to-End Encryption",
-      "link": "https://cyberpress.org/whatsapp-mac-198-conversation-metadata/",
-      "pubDate": "2026-12-31T11:02:15+00:00",
-      "description": "Reverse engineering of WhatsApp for Mac version 27.1.19 has exposed an extensive client-side telemetry schema capable of profiling relationships without accessing message plaintext. Researchers at Symbolic Software identified a per-conversation analytics record, thread_interaction_data_core_consumer",
-      "source": "CyberPress"
     },
     {
       "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
@@ -170,13 +107,6 @@
       "pubDate": "2026-12-31T11:00:00+00:00",
       "description": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
       "source": "The Record"
-    },
-    {
-      "title": "SynkLoader Malware Uses Microsoft AzCopy to Steal 43.8GB of Corporate Data",
-      "link": "https://cyberpress.org/synkloader-campaign-steals-43-8gb/",
-      "pubDate": "2026-12-31T10:48:40+00:00",
-      "description": "Attackers posing as IT support staff used Microsoft’s AzCopy utility to steal about 43.8 GB of corporate data in roughly 80 minutes. Palo Alto Networks’ Unit 42 linked the November 27, 2026, theft to a campaign that installed variants of SynkLoader, a Windows backdoor. The attackers used the malware",
-      "source": "CyberPress"
     },
     {
       "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
