@@ -1,8 +1,36 @@
 {
-  "updated": "2026-12-31T12:36:03.434420+00:00",
+  "updated": "2026-12-31T13:49:05.614575+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "GitHub Actions Security Flaw Could Let Hackers Compromise CI/CD Workflows",
+      "link": "https://cyberpress.org/github-actions-security-flaw/",
+      "pubDate": "2026-12-31T13:21:48+00:00",
+      "description": "GitHub patched a security flaw that could have allowed attackers to compromise certain GitHub Actions workflows, temporarily reducing service availability while engineers contained the issue and deployed a fix. Chief Technology Officer Vladimir Fedorov said patching was complete and Actions had retu",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "link": "https://therecord.media/spain-football-rfef-cyberattack",
+      "pubDate": "2026-12-31T13:15:00+00:00",
+      "description": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+      "source": "The Record"
+    },
+    {
+      "title": "ScyllaDB Third-Party Security Breach Exposes Cryptocurrency Exchange Customer Transaction Data",
+      "link": "https://cyberpress.org/scylladb-third-party-security-breach/",
+      "pubDate": "2026-12-31T12:57:39+00:00",
+      "description": "Crypto.com has warned that a supply-chain intrusion at its database provider ScyllaDB may have exposed transaction records of its Exchange customers. The exchange said it has contacted every potentially affected user and that customer funds were never at risk. ScyllaDB notified Crypto.com of the com",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Anthropic’s Claude Desktop Exposes Private Conversation Metadata to Third-Party Tracker",
+      "link": "https://cyberpress.org/anthropics-claude-desktop/",
+      "pubDate": "2026-12-31T12:46:16+00:00",
+      "description": "Anthropic’s Claude Desktop for macOS transmitted a private conversation title, chat URL, account and session identifiers, and device fingerprinting data to fraud detection provider Sift Science. According to David Bellamy the captured page-view beacon contained a readable title concerning a personal",
+      "source": "CyberPress"
+    },
     {
       "title": "Android Adds Post-Quantum Cryptography to TLS 1.3 to Protect Devices Against Future Quantum Attacks",
       "link": "https://cyberpress.org/android-adds-post-quantum-cryptography/",
@@ -46,6 +74,13 @@
       "source": "CyberScoop"
     },
     {
+      "title": "European banks shut off online services as cyberattacks surge",
+      "link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "pubDate": "2026-12-31T11:00:00+00:00",
+      "description": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+      "source": "The Record"
+    },
+    {
       "title": "SynkLoader Malware Uses Microsoft AzCopy to Steal 43.8GB of Corporate Data",
       "link": "https://cyberpress.org/synkloader-campaign-steals-43-8gb/",
       "pubDate": "2026-12-31T10:48:40+00:00",
@@ -81,32 +116,11 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Cyberattack on Third-Party IT Provider Impacts Dozens of Italian Financial Firms",
-      "link": "https://cyberpress.org/cyberattack-on-third-party-it-provider/",
-      "pubDate": "2026-12-31T10:12:29+00:00",
-      "description": "A cyberattack on Xchanging Italy, a shared IT services provider owned by DXC Technology, exposed customer data from multiple Italian financial institutions. Reuters reported on December 30 that the intrusion occurred around late September and early October 2026 and affected approximately 30 financia",
-      "source": "CyberPress"
-    },
-    {
       "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
       "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
       "pubDate": "2026-12-31T10:11:07+00:00",
       "description": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
       "source": "SecurityWeek"
-    },
-    {
-      "title": "Hacktivists Target Water and Power Systems as State-Backed Cyber Threats Grow",
-      "link": "https://cyberpress.org/hacktivists-target-critical-infrastructure/",
-      "pubDate": "2026-12-31T10:05:17+00:00",
-      "description": "Pro-Russian hacktivists claimed intrusions at water treatment and power generation facilities in 2026, drawing attention to the systems that keep essential services running. Many of those claims, including reports of physical effects, were not independently verified. T politically motivated groups s",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Target Anthropic in Failed Cyberattack as Google Suffers Gemini AI Model Code Theft",
-      "link": "https://cyberpress.org/anthropic-failed-cyberattack/",
-      "pubDate": "2026-12-31T09:55:07+00:00",
-      "description": "Anthropic detected and blocked attempts to break into its systems around the time an attacker stole software code from two Google Gemini models, Reuters reported on December 30. A person familiar with the matter said Anthropic found no evidence of theft or impact to source code, customer or employee",
-      "source": "CyberPress"
     },
     {
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -186,13 +200,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "European banks shut off online services as cyberattacks surge",
-      "link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-      "pubDate": "2026-12-31T00:00:00+00:00",
-      "description": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
-      "source": "The Record"
-    },
-    {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
       "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
       "pubDate": "2026-12-30T22:47:28+00:00",
@@ -225,13 +232,6 @@
       "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
       "pubDate": "2026-12-30T19:55:00+00:00",
       "description": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
-      "source": "The Record"
-    },
-    {
-      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
-      "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
-      "pubDate": "2026-12-30T18:30:00+00:00",
-      "description": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
       "source": "The Record"
     },
     {
