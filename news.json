@@ -1,8 +1,36 @@
 {
-  "updated": "2026-12-31T04:42:30.622265+00:00",
+  "updated": "2026-12-31T05:41:32.429900+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "The identity security blind spots attackers are counting on",
+      "link": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+      "pubDate": "2026-12-31T05:30:46+00:00",
+      "description": "What happens when a fraudulent job candidate gets access to company systems, an AI agent has more permissions than it needs, or stolen credentials go unnoticed for months? Over the past year, we’ve covered numerous reports looking at how identity-related threats are changing, where security teams ar",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "NSA Highlights Emerging Cryptographic Threats as NIST Sets Deadlines to Phase Out P-256 and Ed25519",
+      "link": "https://cyberpress.org/nsa-highlights-emerging-cryptographic-threats/",
+      "pubDate": "2026-12-31T05:26:43+00:00",
+      "description": "The National Security Agency, alongside ODNI, ONCD, CISA and NIST, has issued a follow-up joint statement escalating post-quantum cryptography (PQC) migration. The directive builds on the December 2 warning that mathematical discoveries by U.S. frontier SI labs threaten certain traditional public-ke",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Your AI agent just went rogue, and there’s probably no incident plan",
+      "link": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+      "pubDate": "2026-12-31T05:00:21+00:00",
+      "description": "Ask a room full of IT leaders if they could handle an AI system going off the rails, and nearly every hand goes up. Ask who has a plan for it, and most of those hands come back down. That’s roughly what happened when HPE surveyed 2,450 of them: 93% were confident they could catch a misbehaving AI an",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "Zoho Confirms Data Breach After Social Engineering Attack Compromises Employee Accounts",
+      "link": "https://cyberpress.org/zoho-confirms-data-breach/",
+      "pubDate": "2026-12-31T04:58:48+00:00",
+      "description": "Zoho has confirmed a data breach in which a social engineering attack compromised the work accounts of two employees, enabling unauthorized collection of customer information. In a disclosure published on December 30, 2026, the company said one hijacked account was used to copy data from its custome",
+      "source": "CyberPress"
+    },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
       "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
@@ -256,20 +284,6 @@
       "source": "CyberPress"
     },
     {
-      "title": "Top 10 Best DevSecOps Tools in 2027",
-      "link": "https://cyberpress.org/devsecops-tools/",
-      "pubDate": "2026-12-30T07:04:21+00:00",
-      "description": "The idea behind DevSecOps is simple enough to fit on a sticker: find security problems where they are cheapest to fix, which is before the code ships. The execution has been anything but simple. A typical pipeline now runs static analysis, software composition analysis, secrets detection, infrastruc",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Top 10 Best Observability Tools in 2027",
-      "link": "https://cyberpress.org/observability-tools/",
-      "pubDate": "2026-12-30T07:03:00+00:00",
-      "description": "Monitoring tells you that something is wrong. Observability lets you ask why including questions nobody thought to prepare a dashboard for. In systems built from hundreds of services, serverless functions, and now AI agents calling large language models, that ability to interrogate behaviour from th",
-      "source": "CyberPress"
-    },
-    {
       "title": "Companies gave AI agents power they’re struggling to take back",
       "link": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
       "pubDate": "2026-12-30T06:30:40+00:00",
@@ -452,13 +466,6 @@
       "source": "Help Net Security"
     },
     {
-      "title": "Most public safety workers worry about colleagues snooping in sensitive records",
-      "link": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
-      "pubDate": "2026-12-29T05:00:33+00:00",
-      "description": "Police, fire, EMS and 911 staff were more likely to name insider misuse than ransomware as their field’s biggest cybersecurity risk. Mark43 surveyed 472 of them across the United States. About one in five picked deliberate misuse by people who already have access. About one in ten picked ransomware.",
-      "source": "Help Net Security"
-    },
-    {
       "title": "Google is putting crypto-cracking guardrails on Gemini",
       "link": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
       "pubDate": "2026-12-28T16:59:13+00:00",
@@ -478,13 +485,6 @@
       "pubDate": "2026-12-28T14:00:00+00:00",
       "description": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
       "source": "Dark Reading"
-    },
-    {
-      "title": "Free open-source scanner finds AWS roles that can make themselves admin",
-      "link": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
-      "pubDate": "2026-12-28T06:30:17+00:00",
-      "description": "Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account’s IAM policies, ranks each risky grant by severity, and pairs every finding with the least-privilege",
-      "source": "Help Net Security"
     },
     {
       "title": "Exposed servers reveal how AI agents are going after the US government",
