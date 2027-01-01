@@ -1,8 +1,15 @@
 {
-  "updated": "2027-01-01T13:46:42.912348+00:00",
+  "updated": "2027-01-01T14:39:32.971071+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Hackers Abuse Safari Security Flaws in iOS 27 to Steal iPhone Authentication Cookies via d0wnp0ur",
+      "link": "https://cyberpress.org/safari-security-flaws/",
+      "pubDate": "2027-01-01T14:14:16+00:00",
+      "description": "Attackers are building an iOS 27 exploit kit, d0wnp0ur, on live infrastructure. They are testing unfinished code on real visitors to hacked websites to steal Safari session cookies. The kit targets CVE-2026-132519, which Apple fixed two weeks before the attacks began. Safari Security Flaws Report UR",
+      "source": "CyberPress"
+    },
     {
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
       "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
@@ -212,13 +219,6 @@
       "pubDate": "2026-12-31T11:54:01+00:00",
       "description": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workf",
       "source": "The Hacker News"
-    },
-    {
-      "title": "WhatsApp Mac App Tracks 198 Conversation Metadata Fields, Raising Privacy Concerns Despite End-to-End Encryption",
-      "link": "https://cyberpress.org/whatsapp-mac-198-conversation-metadata/",
-      "pubDate": "2026-12-31T11:02:15+00:00",
-      "description": "Reverse engineering of WhatsApp for Mac version 27.1.19 has exposed an extensive client-side telemetry schema capable of profiling relationships without accessing message plaintext. Researchers at Symbolic Software identified a per-conversation analytics record, thread_interaction_data_core_consumer",
-      "source": "CyberPress"
     },
     {
       "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
