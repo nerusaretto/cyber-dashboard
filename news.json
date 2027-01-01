@@ -1,8 +1,15 @@
 {
-  "updated": "2027-01-01T01:54:30.175527+00:00",
+  "updated": "2027-01-01T02:41:21.701446+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "pubDate": "2027-01-01T02:03:26+00:00",
+      "description": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI ",
+      "source": "The Hacker News"
+    },
     {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
       "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
@@ -323,13 +330,6 @@
       "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
       "pubDate": "2026-12-30T15:18:58+00:00",
       "description": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries fo",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "pubDate": "2026-12-30T15:07:26+00:00",
-      "description": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of",
       "source": "The Hacker News"
     },
     {
