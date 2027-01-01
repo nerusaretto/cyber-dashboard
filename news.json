@@ -1,8 +1,15 @@
 {
-  "updated": "2027-01-01T19:33:50.499507+00:00",
+  "updated": "2027-01-01T20:26:37.227038+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Malicious Signed Nuclei Templates Expose Cloud Credentials in ProjectDiscovery Supply Chain Attack",
+      "link": "https://cyberpress.org/projectdiscovery-supply-chain-attack/",
+      "pubDate": "2027-01-01T20:18:59+00:00",
+      "description": "A pull request from an hour-old GitHub account ran code inside ProjectDiscovery’s nuclei-templates CI on 1 January 2027. It leaked a personal access token, and that token let the actor push signed probe templates and modified GitHub Actions across the organization. ProjectDiscovery says the activity",
+      "source": "CyberPress"
+    },
     {
       "title": "Foxit Security Breach Exposes Customer Microsoft Entra ID Apps to Unauthorized Access",
       "link": "https://cyberpress.org/foxit-security-breach/",
@@ -204,13 +211,6 @@
       "link": "https://cyberpress.org/android-adds-post-quantum-cryptography/",
       "pubDate": "2026-12-31T12:32:40+00:00",
       "description": "Google is upgrading the Android network stack to withstand cryptanalytically relevant quantum computers, introducing hybrid post-quantum key establishment, stricter elliptic-curve prioritization, and lattice-based authentication. Supported devices running Android 12 or higher will prefer X25519MLKEM",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Breach IT Provider, Stealing Customer Data and Impacting 30 Italian Financial Firms",
-      "link": "https://cyberpress.org/italian-financial-firms-breach/",
-      "pubDate": "2026-12-31T12:31:17+00:00",
-      "description": "MILAN, Dec 30, 2026 – A cyberattack on a shared IT services provider hit about 30 Italian financial firms. Affected companies have only recently told customers that their data was stolen. The incident exposes the concentration risk in outsourced financial IT. Italian Financial Firms Breach The breac",
       "source": "CyberPress"
     },
     {
