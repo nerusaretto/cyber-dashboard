@@ -1,8 +1,22 @@
 {
-  "updated": "2027-01-01T11:33:46.229391+00:00",
+  "updated": "2027-01-01T12:35:53.229973+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "pubDate": "2027-01-01T11:30:00+00:00",
+      "description": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no long",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "pubDate": "2027-01-01T11:20:28+00:00",
+      "description": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-te",
+      "source": "The Hacker News"
+    },
     {
       "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
       "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
@@ -239,20 +253,6 @@
       "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
       "pubDate": "2026-12-31T08:51:31+00:00",
       "description": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "pubDate": "2026-12-31T08:48:35+00:00",
-      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console ",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "pubDate": "2026-12-31T08:34:19+00:00",
-      "description": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ",
       "source": "The Hacker News"
     },
     {
