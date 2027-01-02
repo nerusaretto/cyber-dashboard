@@ -1,8 +1,29 @@
 {
-  "updated": "2027-01-02T12:27:41.295781+00:00",
+  "updated": "2027-01-02T13:19:22.070233+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "pubDate": "2027-01-02T12:30:52+00:00",
+      "description": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub on their own hardware a",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "pubDate": "2027-01-02T12:25:16+00:00",
+      "description": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a stolen credential lands",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "pubDate": "2027-01-02T12:00:38+00:00",
+      "description": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those users must set a new pa",
+      "source": "The Hacker News"
+    },
     {
       "title": "EtherHiding Attack Hides Malware Command-and-Control Servers Across Ethereum and Polygon",
       "link": "https://cyberpress.org/etherhiding-attack-hides-malware-command/",
@@ -116,13 +137,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "pubDate": "2027-01-01T02:03:26+00:00",
-      "description": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI ",
-      "source": "The Hacker News"
-    },
-    {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
       "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
       "pubDate": "2026-12-31T20:56:54+00:00",
@@ -163,13 +177,6 @@
       "pubDate": "2026-12-31T15:49:47+00:00",
       "description": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "pubDate": "2026-12-31T15:17:26+00:00",
-      "description": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted it",
-      "source": "The Hacker News"
     },
     {
       "title": "Zoho confirms data breach after hackers compromise employee accounts",
@@ -219,13 +226,6 @@
       "pubDate": "2026-12-31T13:15:00+00:00",
       "description": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
       "source": "The Record"
-    },
-    {
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "pubDate": "2026-12-31T11:54:01+00:00",
-      "description": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workf",
-      "source": "The Hacker News"
     },
     {
       "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
