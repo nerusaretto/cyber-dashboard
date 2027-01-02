@@ -1,8 +1,22 @@
 {
-  "updated": "2027-01-02T15:56:01.626880+00:00",
+  "updated": "2027-01-02T16:25:06.402919+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+      "link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+      "pubDate": "2027-01-02T16:04:44+00:00",
+      "description": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware. [...]",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+      "link": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+      "pubDate": "2027-01-02T15:34:53+00:00",
+      "description": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin Console. The scope of ",
+      "source": "The Hacker News"
+    },
     {
       "title": "The biggest cybersecurity and cyberattack stories of 2026",
       "link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
@@ -134,13 +148,6 @@
       "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
       "pubDate": "2027-01-01T06:54:38+00:00",
       "description": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-      "pubDate": "2027-01-01T05:47:13+00:00",
-      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vuln",
       "source": "The Hacker News"
     },
     {
@@ -337,13 +344,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
       "pubDate": "2026-12-30T16:31:42+00:00",
       "description": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "pubDate": "2026-12-30T15:26:18+00:00",
-      "description": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
       "source": "BleepingComputer"
     },
     {
