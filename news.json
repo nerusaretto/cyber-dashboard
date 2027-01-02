@@ -1,8 +1,15 @@
 {
-  "updated": "2027-01-02T02:34:51.749240+00:00",
+  "updated": "2027-01-02T03:33:19.446519+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "pubDate": "2027-01-02T01:52:58+00:00",
+      "description": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on",
+      "source": "The Hacker News"
+    },
     {
       "title": "Malicious Signed Nuclei Templates Expose Cloud Credentials in ProjectDiscovery Supply Chain Attack",
       "link": "https://cyberpress.org/projectdiscovery-supply-chain-attack/",
@@ -254,13 +261,6 @@
       "pubDate": "2026-12-31T10:11:07+00:00",
       "description": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
       "source": "SecurityWeek"
-    },
-    {
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "pubDate": "2026-12-31T08:51:31+00:00",
-      "description": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There",
-      "source": "The Hacker News"
     },
     {
       "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
