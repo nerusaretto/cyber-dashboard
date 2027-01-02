@@ -1,8 +1,15 @@
 {
-  "updated": "2027-01-02T09:06:38.074709+00:00",
+  "updated": "2027-01-02T10:00:56.089052+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "EtherHiding Attack Hides Malware Command-and-Control Servers Across Ethereum and Polygon",
+      "link": "https://cyberpress.org/etherhiding-attack-hides-malware-command/",
+      "pubDate": "2027-01-02T09:35:01+00:00",
+      "description": "Threat actors are weaponizing public smart contracts as decentralized dead-drop resolvers, allowing implants to recover replacement command-and-control (C2) endpoints after domain seizures or server takedowns. A December 31 report from Palo Alto Networks Unit 42 examines this tradecraft across Aeter",
+      "source": "CyberPress"
+    },
     {
       "title": "Microsoft MAI Cyber 2 Flash Detects 85% of Vulnerabilities at 11% of AI Model Cost",
       "link": "https://cyberpress.org/microsoft-mai-cyber-2-flash/",
@@ -207,13 +214,6 @@
       "source": "Dark Reading"
     },
     {
-      "title": "GitHub Actions Security Flaw Could Let Hackers Compromise CI/CD Workflows",
-      "link": "https://cyberpress.org/github-actions-security-flaw/",
-      "pubDate": "2026-12-31T13:21:48+00:00",
-      "description": "GitHub patched a security flaw that could have allowed attackers to compromise certain GitHub Actions workflows, temporarily reducing service availability while engineers contained the issue and deployed a fix. Chief Technology Officer Vladimir Fedorov said patching was complete and Actions had retu",
-      "source": "CyberPress"
-    },
-    {
       "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
       "link": "https://therecord.media/spain-football-rfef-cyberattack",
       "pubDate": "2026-12-31T13:15:00+00:00",
@@ -350,7 +350,7 @@
       "title": "Apache Software Foundation discloses breach, resets credentials",
       "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
       "pubDate": "2026-12-30T13:58:29+00:00",
-      "description": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "description": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
       "source": "BleepingComputer"
     },
     {
