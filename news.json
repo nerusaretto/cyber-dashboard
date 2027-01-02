@@ -1,8 +1,15 @@
 {
-  "updated": "2027-01-02T14:58:22.179175+00:00",
-  "sources_ok": 9,
+  "updated": "2027-01-02T15:25:31.856524+00:00",
+  "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "The biggest cybersecurity and cyberattack stories of 2026",
+      "link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+      "pubDate": "2027-01-02T15:11:21+00:00",
+      "description": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the mos",
+      "source": "BleepingComputer"
+    },
     {
       "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
       "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
@@ -25,11 +32,60 @@
       "source": "The Hacker News"
     },
     {
+      "title": "EtherHiding Attack Hides Malware Command-and-Control Servers Across Ethereum and Polygon",
+      "link": "https://cyberpress.org/etherhiding-attack-hides-malware-command/",
+      "pubDate": "2027-01-02T09:35:01+00:00",
+      "description": "Threat actors are weaponizing public smart contracts as decentralized dead-drop resolvers, allowing implants to recover replacement command-and-control (C2) endpoints after domain seizures or server takedowns. A December 31 report from Palo Alto Networks Unit 42 examines this tradecraft across Aeter",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Microsoft MAI Cyber 2 Flash Detects 85% of Vulnerabilities at 11% of AI Model Cost",
+      "link": "https://cyberpress.org/microsoft-mai-cyber-2-flash/",
+      "pubDate": "2027-01-02T08:38:26+00:00",
+      "description": "Microsoft has integrated MAI Cyber 2 Flash, a purpose-built security model, into MDASH, its agentic system for discovering exploitable code defects. In internal evaluations, the model achieved an 85.14% discovery task success rate against known security flaws, compared with 90.70% for GPT-6 Cyber, a",
+      "source": "CyberPress"
+    },
+    {
+      "title": "ASUS Touchpad Driver Flaw Allows Local Attackers to Execute Code With SYSTEM Privileges",
+      "link": "https://cyberpress.org/asus-touchpad-driver-flaw/",
+      "pubDate": "2027-01-02T06:41:53+00:00",
+      "description": "ASUS has disclosed a high-severity local privilege escalation (LPE) defect in legacy Windows touchpad driver packages that enables a low-privileged account to execute arbitrary code as NT AUTHORITY\\SYSTEM. Tracked as CVE-2026-137719 under advisory ASUS-SA-26-052, the flaw resides in ASGCoInstaller, ",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Michelin Confirms Cyberattack, Isolates IT Systems and Warns of Possible Service Disruptions",
+      "link": "https://cyberpress.org/michelin-confirms-cyberattack/",
+      "pubDate": "2027-01-02T06:15:35+00:00",
+      "description": "Michelin has activated containment procedures after a cybersecurity incident compromised the normal operation of part of its information systems. The French tire manufacturer disclosed the event on January 1, 2027, stating that its teams moved to isolate affected systems and deploy protective measur",
+      "source": "CyberPress"
+    },
+    {
       "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
       "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
       "pubDate": "2027-01-02T01:52:58+00:00",
       "description": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on",
       "source": "The Hacker News"
+    },
+    {
+      "title": "Malicious Signed Nuclei Templates Expose Cloud Credentials in ProjectDiscovery Supply Chain Attack",
+      "link": "https://cyberpress.org/projectdiscovery-supply-chain-attack/",
+      "pubDate": "2027-01-01T20:18:59+00:00",
+      "description": "A pull request from an hour-old GitHub account ran code inside ProjectDiscovery’s nuclei-templates CI on 1 January 2027. It leaked a personal access token, and that token let the actor push signed probe templates and modified GitHub Actions across the organization. ProjectDiscovery says the activity",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Foxit Security Breach Exposes Customer Microsoft Entra ID Apps to Unauthorized Access",
+      "link": "https://cyberpress.org/foxit-security-breach/",
+      "pubDate": "2027-01-01T17:43:27+00:00",
+      "description": "Foxit has disclosed a data security incident in its Admin Console. Attackers accessed customer integration settings and credentials, including SAML SSO credentials and some Microsoft Entra ID client secrets used for directory synchronization. Foxit also saw unauthorized sign-ins to Microsoft Entra I",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Abuse Safari Security Flaws in iOS 27 to Steal iPhone Authentication Cookies via d0wnp0ur",
+      "link": "https://cyberpress.org/safari-security-flaws/",
+      "pubDate": "2027-01-01T14:14:16+00:00",
+      "description": "Attackers are building an iOS 27 exploit kit, d0wnp0ur, on live infrastructure. They are testing unfinished code on real visitors to hacked websites to steal Safari session cookies. The kit targets CVE-2026-132519, which Apple fixed two weeks before the attacks began. Safari Security Flaws Report UR",
+      "source": "CyberPress"
     },
     {
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -58,6 +114,13 @@
       "pubDate": "2027-01-01T10:32:44+00:00",
       "description": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and ar",
       "source": "The Hacker News"
+    },
+    {
+      "title": "Zapier Discloses Security Breach Putting API Keys, Tokens and Passwords at Risk",
+      "link": "https://cyberpress.org/zapier-security-breach/",
+      "pubDate": "2027-01-01T10:09:47+00:00",
+      "description": "Zapier has disclosed that an unauthorized third party used a compromised employee account to reach its internal Looker analytics tool. The attacker queried customer records and Zap configuration data between March 30 and July 27, 2026. Zapier published the bulletin on December 31, 2026, and describe",
+      "source": "CyberPress"
     },
     {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -93,6 +156,20 @@
       "pubDate": "2026-12-31T18:34:16+00:00",
       "description": "The hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known exploit chain against Apple’s iOS 27 has some unusual features appeared first on CyberScoop .",
       "source": "CyberScoop"
+    },
+    {
+      "title": "P7 iPhone Malware Spreads Through Google Ads to Target Passwords and Crypto Wallets",
+      "link": "https://cyberpress.org/p7-iphone-malware/",
+      "pubDate": "2026-12-31T17:53:02+00:00",
+      "description": "Mobile security firm iVerify says a Google display ad campaign is spreading P7, an iPhone data stealer that takes passwords and crypto-wallet data. iVerify found thousands of infected iPhones in more than 90 countries sending data to P7’s servers in late December 2026. Google Ads Spread P7 iPhone Ma",
+      "source": "CyberPress"
+    },
+    {
+      "title": "State-Linked Hacktivists Target Water and Power Systems as Cyber Threats Rise Ahead of 2027",
+      "link": "https://cyberpress.org/critical-infrastructure-cyberattacks/",
+      "pubDate": "2026-12-31T17:28:22+00:00",
+      "description": "Hacktivist campaigns in 2026 tracked wars and political disputes. Flashpoint’s year-end analysis, published December 30, 2026, found that state-backed actors increasingly hid behind hacktivist personas while targeting water and energy infrastructure. Hacktivists Target Water and Power Systems Ahead ",
+      "source": "CyberPress"
     },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -275,13 +352,6 @@
       "pubDate": "2026-12-30T14:00:00+00:00",
       "description": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
       "source": "Dark Reading"
-    },
-    {
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "pubDate": "2026-12-30T13:58:29+00:00",
-      "description": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
-      "source": "BleepingComputer"
     },
     {
       "title": "How AI can help federal cyber defenders outpace adversaries",
