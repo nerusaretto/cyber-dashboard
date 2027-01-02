@@ -1,8 +1,15 @@
 {
-  "updated": "2027-01-02T08:14:18.082577+00:00",
+  "updated": "2027-01-02T09:06:38.074709+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Microsoft MAI Cyber 2 Flash Detects 85% of Vulnerabilities at 11% of AI Model Cost",
+      "link": "https://cyberpress.org/microsoft-mai-cyber-2-flash/",
+      "pubDate": "2027-01-02T08:38:26+00:00",
+      "description": "Microsoft has integrated MAI Cyber 2 Flash, a purpose-built security model, into MDASH, its agentic system for discovering exploitable code defects. In internal evaluations, the model achieved an 85.14% discovery task success rate against known security flaws, compared with 90.70% for GPT-6 Cyber, a",
+      "source": "CyberPress"
+    },
     {
       "title": "ASUS Touchpad Driver Flaw Allows Local Attackers to Execute Code With SYSTEM Privileges",
       "link": "https://cyberpress.org/asus-touchpad-driver-flaw/",
@@ -212,13 +219,6 @@
       "pubDate": "2026-12-31T13:15:00+00:00",
       "description": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
       "source": "The Record"
-    },
-    {
-      "title": "ScyllaDB Third-Party Security Breach Exposes Cryptocurrency Exchange Customer Transaction Data",
-      "link": "https://cyberpress.org/scylladb-third-party-security-breach/",
-      "pubDate": "2026-12-31T12:57:39+00:00",
-      "description": "Crypto.com has warned that a supply-chain intrusion at its database provider ScyllaDB may have exposed transaction records of its Exchange customers. The exchange said it has contacted every potentially affected user and that customer funds were never at risk. ScyllaDB notified Crypto.com of the com",
-      "source": "CyberPress"
     },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
