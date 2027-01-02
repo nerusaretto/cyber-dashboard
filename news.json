@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T05:29:55.168601+00:00",
-  "sources_ok": 9,
+  "updated": "2027-01-02T06:08:40.923751+00:00",
+  "sources_ok": 10,
   "sources_total": 10,
   "items": [
     {
@@ -9,6 +9,27 @@
       "pubDate": "2027-01-02T01:52:58+00:00",
       "description": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on",
       "source": "The Hacker News"
+    },
+    {
+      "title": "Malicious Signed Nuclei Templates Expose Cloud Credentials in ProjectDiscovery Supply Chain Attack",
+      "link": "https://cyberpress.org/projectdiscovery-supply-chain-attack/",
+      "pubDate": "2027-01-01T20:18:59+00:00",
+      "description": "A pull request from an hour-old GitHub account ran code inside ProjectDiscovery’s nuclei-templates CI on 1 January 2027. It leaked a personal access token, and that token let the actor push signed probe templates and modified GitHub Actions across the organization. ProjectDiscovery says the activity",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Foxit Security Breach Exposes Customer Microsoft Entra ID Apps to Unauthorized Access",
+      "link": "https://cyberpress.org/foxit-security-breach/",
+      "pubDate": "2027-01-01T17:43:27+00:00",
+      "description": "Foxit has disclosed a data security incident in its Admin Console. Attackers accessed customer integration settings and credentials, including SAML SSO credentials and some Microsoft Entra ID client secrets used for directory synchronization. Foxit also saw unauthorized sign-ins to Microsoft Entra I",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Abuse Safari Security Flaws in iOS 27 to Steal iPhone Authentication Cookies via d0wnp0ur",
+      "link": "https://cyberpress.org/safari-security-flaws/",
+      "pubDate": "2027-01-01T14:14:16+00:00",
+      "description": "Attackers are building an iOS 27 exploit kit, d0wnp0ur, on live infrastructure. They are testing unfinished code on real visitors to hacked websites to steal Safari session cookies. The kit targets CVE-2026-132519, which Apple fixed two weeks before the attacks began. Safari Security Flaws Report UR",
+      "source": "CyberPress"
     },
     {
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -37,6 +58,13 @@
       "pubDate": "2027-01-01T10:32:44+00:00",
       "description": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and ar",
       "source": "The Hacker News"
+    },
+    {
+      "title": "Zapier Discloses Security Breach Putting API Keys, Tokens and Passwords at Risk",
+      "link": "https://cyberpress.org/zapier-security-breach/",
+      "pubDate": "2027-01-01T10:09:47+00:00",
+      "description": "Zapier has disclosed that an unauthorized third party used a compromised employee account to reach its internal Looker analytics tool. The attacker queried customer records and Zap configuration data between March 30 and July 27, 2026. Zapier published the bulletin on December 31, 2026, and describe",
+      "source": "CyberPress"
     },
     {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -79,6 +107,20 @@
       "pubDate": "2026-12-31T18:34:16+00:00",
       "description": "The hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known exploit chain against Apple’s iOS 27 has some unusual features appeared first on CyberScoop .",
       "source": "CyberScoop"
+    },
+    {
+      "title": "P7 iPhone Malware Spreads Through Google Ads to Target Passwords and Crypto Wallets",
+      "link": "https://cyberpress.org/p7-iphone-malware/",
+      "pubDate": "2026-12-31T17:53:02+00:00",
+      "description": "Mobile security firm iVerify says a Google display ad campaign is spreading P7, an iPhone data stealer that takes passwords and crypto-wallet data. iVerify found thousands of infected iPhones in more than 90 countries sending data to P7’s servers in late December 2026. Google Ads Spread P7 iPhone Ma",
+      "source": "CyberPress"
+    },
+    {
+      "title": "State-Linked Hacktivists Target Water and Power Systems as Cyber Threats Rise Ahead of 2027",
+      "link": "https://cyberpress.org/critical-infrastructure-cyberattacks/",
+      "pubDate": "2026-12-31T17:28:22+00:00",
+      "description": "Hacktivist campaigns in 2026 tracked wars and political disputes. Flashpoint’s year-end analysis, published December 30, 2026, found that state-backed actors increasingly hid behind hacktivist personas while targeting water and energy infrastructure. Hacktivists Target Water and Power Systems Ahead ",
+      "source": "CyberPress"
     },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -144,11 +186,39 @@
       "source": "Dark Reading"
     },
     {
+      "title": "GitHub Actions Security Flaw Could Let Hackers Compromise CI/CD Workflows",
+      "link": "https://cyberpress.org/github-actions-security-flaw/",
+      "pubDate": "2026-12-31T13:21:48+00:00",
+      "description": "GitHub patched a security flaw that could have allowed attackers to compromise certain GitHub Actions workflows, temporarily reducing service availability while engineers contained the issue and deployed a fix. Chief Technology Officer Vladimir Fedorov said patching was complete and Actions had retu",
+      "source": "CyberPress"
+    },
+    {
       "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
       "link": "https://therecord.media/spain-football-rfef-cyberattack",
       "pubDate": "2026-12-31T13:15:00+00:00",
       "description": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
       "source": "The Record"
+    },
+    {
+      "title": "ScyllaDB Third-Party Security Breach Exposes Cryptocurrency Exchange Customer Transaction Data",
+      "link": "https://cyberpress.org/scylladb-third-party-security-breach/",
+      "pubDate": "2026-12-31T12:57:39+00:00",
+      "description": "Crypto.com has warned that a supply-chain intrusion at its database provider ScyllaDB may have exposed transaction records of its Exchange customers. The exchange said it has contacted every potentially affected user and that customer funds were never at risk. ScyllaDB notified Crypto.com of the com",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Anthropic’s Claude Desktop Exposes Private Conversation Metadata to Third-Party Tracker",
+      "link": "https://cyberpress.org/anthropics-claude-desktop/",
+      "pubDate": "2026-12-31T12:46:16+00:00",
+      "description": "Anthropic’s Claude Desktop for macOS transmitted a private conversation title, chat URL, account and session identifiers, and device fingerprinting data to fraud detection provider Sift Science. According to David Bellamy the captured page-view beacon contained a readable title concerning a personal",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Android Adds Post-Quantum Cryptography to TLS 1.3 to Protect Devices Against Future Quantum Attacks",
+      "link": "https://cyberpress.org/android-adds-post-quantum-cryptography/",
+      "pubDate": "2026-12-31T12:32:40+00:00",
+      "description": "Google is upgrading the Android network stack to withstand cryptanalytically relevant quantum computers, introducing hybrid post-quantum key establishment, stricter elliptic-curve prioritization, and lattice-based authentication. Supported devices running Android 12 or higher will prefer X25519MLKEM",
+      "source": "CyberPress"
     },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
